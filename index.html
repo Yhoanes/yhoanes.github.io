@@ -251,12 +251,14 @@
                 <span class="tech-tag">Live Voice WebRTC</span>
               </div>
             </div>
-            <a class="mini-workbench" href="antigravity-android/" aria-label="Inspect Antigravity live runtime">
-              <div class="mw-bar"><span class="mw-dots"><i></i><i></i><i></i></span><span>com.agy &middot; :45157</span><span class="mw-status">● EXECVE LIVE</span></div>
-              <div class="mw-line"><span class="mw-cmd">$ agy-box</span> execve &rarr; language_server (Gemini 4 Carbon)</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> craft-anything: <span class="mw-hi">335 Rust MCP tools</span> + Ghidra 12.1.4</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> UFS 4.0 Seq Read: <span class="mw-hi">1,222.17 MB/s</span> &middot; WebRTC 18 ms</div>
-              <div class="mw-meter"><span></span></div>
+            <a class="app-ui-preview app-ui-agy" href="antigravity-android/" aria-label="Antigravity live chat interface">
+              <div class="aui-top"><span>☰ antigravity-android</span><span class="aui-pill" style="color:#60a5fa;">Gemini 4 Carbon ▾</span></div>
+              <div class="aui-bubble-user">Decompile libengine.so &amp; patch ARM64 atomics</div>
+              <div class="aui-card">
+                <span style="color:#34d399;">✓ Triage ELF64 (335 Craft Anything MCP)</span>
+                <span style="color:#34d399;">✓ Ghidra 12.1.4 sleigh decompile (48 ms)</span>
+              </div>
+              <div class="aui-composer"><span>🎙️ Live Voice WebRTC active…</span><span class="aui-voice-bars"><i></i><i></i><i></i><i></i></span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="antigravity-android/">Explore Docs</a>
@@ -288,12 +290,14 @@
                 <span class="tech-tag">Hot-Reload Extensions</span>
               </div>
             </div>
-            <a class="mini-workbench" href="opencode-android/" aria-label="Inspect OpenCode live runtime">
-              <div class="mw-bar"><span class="mw-dots"><i></i><i></i><i></i></span><span>com.oc.ide &middot; :45167</span><span class="mw-status">● PURE BIONIC</span></div>
-              <div class="mw-line"><span class="mw-cmd">$ /system/bin/linker64</span> &rarr; opencode serve (0 Glibc)</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> CookieManager paired in <span class="mw-hi">142 ms</span> &middot; 75+ AI providers</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> opencode-pty v8 (<span class="mw-hi">2 MiB ring</span>) + hot-reload MCP</div>
-              <div class="mw-meter"><span></span></div>
+            <a class="app-ui-preview app-ui-oc" href="opencode-android/" aria-label="OpenCode diff and chat interface">
+              <div class="aui-top"><span>DIFF src/bionic_exec.rs</span><span class="aui-pill" style="color:#38bdf8;">75+ Providers</span></div>
+              <div class="aui-card">
+                <span class="aui-diff-del">- Command::new("proot-distro")</span>
+                <span class="aui-diff-add">+ execve("/system/bin/linker64", args)</span>
+                <span style="color:#94a3b8;">  opencode-pty v8 ring (2 MiB) &middot; 15 MCP ON</span>
+              </div>
+              <div class="aui-composer"><span>[Tab: Plan/Build] Type a prompt…</span><span class="aui-send">&uarr;</span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="opencode-android/">Explore Page</a>
@@ -325,12 +329,14 @@
                 <span class="tech-tag">Skills &amp; MCP Hub</span>
               </div>
             </div>
-            <a class="mini-workbench" href="claude-android/" aria-label="Inspect Claude Code live runtime">
-              <div class="mw-bar"><span class="mw-dots"><i></i><i></i><i></i></span><span>com.cc.ide &middot; :45177</span><span class="mw-status">● KEYSTORE GCM</span></div>
-              <div class="mw-line"><span class="mw-cmd">$ claude.elf</span> --full-editor-ui &rarr; thinking + diffs</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> SecretStore: <span class="mw-hi">AndroidKeyStore AES-256-GCM</span> RAM key</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> Docked xterm.js Bionic PTY + 7 official skills</div>
-              <div class="mw-meter"><span></span></div>
+            <a class="app-ui-preview app-ui-cc" href="claude-android/" aria-label="Claude Code warm Full-Editor chat interface">
+              <div class="aui-top"><span style="color:#faf9f5;">✻ How can I help, Yhoanes?</span><span class="aui-pill" style="color:#e07a5f;">Keystore GCM</span></div>
+              <div class="aui-card" style="background:#1e1d1b; border-color:rgba(217,119,87,0.35);">
+                <span style="color:#e07a5f;">✻ Thinking deeply…</span>
+                <span style="color:#d6d3d1;">● Bash(cargo build --release) &rarr; 3.14s</span>
+                <span style="color:#a8a29e;">TERMINAL &middot; Esc | Tab | Ctrl+C | bash</span>
+              </div>
+              <div class="aui-composer" style="border-color:rgba(217,119,87,0.5);"><span>Claude Opus 5.5 ▾ &middot; Reply or 🎙️…</span><span class="aui-send">&uarr;</span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="claude-android/">Explore Page</a>
@@ -362,12 +368,13 @@
                 <span class="tech-tag">HMAC Loopback Security</span>
               </div>
             </div>
-            <a class="mini-workbench" href="codex-android/" aria-label="Inspect Codex live runtime">
-              <div class="mw-bar"><span class="mw-dots"><i></i><i></i><i></i></span><span>com.ce.ide &middot; :45197</span><span class="mw-status">● O(1) PAK 1.4MS</span></div>
-              <div class="mw-line"><span class="mw-cmd">$ codex.elf</span> + codex-code-mode-host (GPT-6 Astra)</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> webview-bundle.pak: <span class="mw-hi">15,350 modules</span> in 1.4 ms</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> grpc+stdio:// MCP cell executed in <span class="mw-hi">28 ms</span></div>
-              <div class="mw-meter"><span></span></div>
+            <a class="app-ui-preview app-ui-ce" href="codex-android/" aria-label="OpenAI Codex inline composer interface">
+              <div class="aui-top"><span style="color:#ffffff;">GPT-6 Astra &middot; Code Mode</span><span class="aui-pill" style="color:#34d399;">pak: 1.4 ms</span></div>
+              <div class="aui-card">
+                <span style="color:#2dd4bf;">⚡ grpc+stdio:// craft.target_open (28 ms)</span>
+                <span>Updated 4 files <strong style="color:#34d399;">+214</strong> <strong style="color:#f87171;">-19</strong></span>
+              </div>
+              <div class="aui-composer"><span style="color:#fbbf24;">! Full access</span><span style="color:#2dd4bf;">📁 codex-app ▾</span><span class="aui-send">&uarr;</span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="codex-android/">Explore Page</a>
@@ -399,12 +406,13 @@
                 <span class="tech-tag">SenseVoice Offline STT</span>
               </div>
             </div>
-            <a class="mini-workbench" href="deepseek-android/" aria-label="Inspect DeepSeek live runtime">
-              <div class="mw-bar"><span class="mw-dots"><i></i><i></i><i></i></span><span>com.ds.ide &middot; :45187</span><span class="mw-status">● ZSTD 2.46S</span></div>
-              <div class="mw-line"><span class="mw-cmd">$ libds_bootstrap.so</span> &rarr; mmap .tar.zst + 31B ELF fix</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> @deepseek-ai/dsh + <span class="mw-hi">Cordis HMR</span> (0 server restart)</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> sherpa-onnx <span class="mw-hi">SenseVoice</span> offline STT + PKCE OAuth</div>
-              <div class="mw-meter"><span></span></div>
+            <a class="app-ui-preview app-ui-ds" href="deepseek-android/" aria-label="DeepSeek Desktop Cordis chat interface">
+              <div class="aui-top"><span style="color:#93c5fd;">🐋 DeepSeek Harness Desktop</span><span class="aui-pill" style="background:#4d6bfe;color:#fff;">Creator &middot; Cordis</span></div>
+              <div class="aui-card" style="background:rgba(16,25,46,0.9);">
+                <span style="color:#6ea8fe;">🧠 DeepThink Reasoning &middot; Goal Mode</span>
+                <span style="color:#34d399;">✓ dsh-hmr mounted 15 ARM64 plugins (2.46s boot)</span>
+              </div>
+              <div class="aui-composer"><span style="color:#dbeafe;">⚛ DeepThink &middot; 🎙️ SenseVoice STT</span><span class="aui-send" style="color:#fff;">&uarr;</span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="deepseek-android/">Explore Page</a>
@@ -436,12 +444,13 @@
                 <span class="tech-tag">Live GitHub Marketplace</span>
               </div>
             </div>
-            <a class="mini-workbench" href="zcode-android/" aria-label="Inspect ZCode live runtime">
-              <div class="mw-bar"><span class="mw-dots"><i></i><i></i><i></i></span><span>com.zc.ide &middot; :45207</span><span class="mw-status">● GLM-5.4 MAX</span></div>
-              <div class="mw-line"><span class="mw-cmd">$ libzc_bootstrap.so</span> &rarr; @zcode/server (React 19 + Hono)</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> Hardware <span class="mw-hi">Keystore AES-256-GCM</span> + Pure Black OLED</div>
-              <div class="mw-line"><span class="mw-ok">✓</span> Live SHA-256 sync: <span class="mw-hi">15 ARM64 MCP plugins</span></div>
-              <div class="mw-meter"><span></span></div>
+            <a class="app-ui-preview app-ui-zc" href="zcode-android/" aria-label="ZCode Pure Black OLED chat approval interface">
+              <div class="aui-top"><span style="color:#ffffff;">ZCode v4.0 &middot; OLED #000000</span><span class="aui-pill" style="color:#c084fc;">glm-5.4 Max</span></div>
+              <div class="aui-card" style="background:#09090d; border-color:rgba(168,85,247,0.5);">
+                <span style="color:#e879f9;">🛡️ Permission Required &middot; ARM64 MCP</span>
+                <div class="aui-btn-row"><span class="aui-btn-allow">✓ Allow &amp; Execute</span><span class="aui-btn-sec">Always Allow</span></div>
+              </div>
+              <div class="aui-composer" style="border-color:rgba(168,85,247,0.45);"><span>🟣 glm-5.4 Max ▾ &middot; Autonomous…</span><span class="aui-send" style="color:#fff;">&uarr;</span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="zcode-android/">Explore Page</a>
