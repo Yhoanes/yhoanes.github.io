@@ -52,3 +52,9 @@ Repository: https://github.com/Yhoanes/antigravity-android-plugins
 13. **Chrome DevTools (Android) (`v1.10.4-android`)** — Headless ARM64 Chromium (`--no-sandbox`) MCP launcher + 6 official DOM, network, memory-leak, LCP, and accessibility skills.
 14. **Android CLI (On-Device) (`v1.0.16-android`)** — On-device `android` CLI bridge (`status`, `devices`, `layout`, `screen capture`, `install`, `shell` via `rish`) + official Android & Jetpack Compose skills.
 15. **Science (Android Clean) (`v1.3.2-android`)** — 28 official scientific computing skills (AlphaFold, ChEMBL, PubMed, RDKit, genomics) pre-cleaned for Android ARM64 without desktop sidecars.
+
+## Support & Open-Source Sponsorship
+- Official Support Page: https://yhoanes.github.io/#support
+- Binance Pay ID / UID (0% Fee): `391355570`
+- USDT — Tron (`TRC20`): `TPvYveBT3WxUiY4MphELkuvFrC2KLhLPEJ`
+- USDT — BNB Smart Chain (`BEP20` / `ERC20` / `Arbitrum` / `Polygon`): `0x58e5810bfb07bf2bb2c7f4ef22766743082a6354`

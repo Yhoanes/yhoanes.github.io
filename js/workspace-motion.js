@@ -368,10 +368,70 @@ function initGitHubReleases() {
   }
 }
 
+function copyTextSafe(val) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    return navigator.clipboard.writeText(val);
+  }
+  return new Promise((resolve) => {
+    const ta = document.createElement('textarea');
+    ta.value = val;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (_) {}
+    document.body.removeChild(ta);
+    resolve();
+  });
+}
+
+function initSupportWidget() {
+  document.querySelectorAll('[data-copy-val]').forEach((btn) => {
+    const orig = btn.innerHTML;
+    btn.addEventListener('click', () => {
+      const val = btn.getAttribute('data-copy-val');
+      if (!val) return;
+      copyTextSafe(val).then(() => {
+        btn.classList.add('is-copied');
+        btn.textContent = 'Copied';
+        setTimeout(() => {
+          btn.classList.remove('is-copied');
+          btn.innerHTML = orig;
+        }, 1600);
+      });
+    });
+  });
+
+  const qrTriggers = Array.from(document.querySelectorAll('[data-qr-target]'));
+  const qrPanels = Array.from(document.querySelectorAll('[data-qr-panel]'));
+  const qrLabel = document.getElementById('support-qr-caption');
+  const labels = {
+    trc20: 'USDT · Tron (TRC20)',
+    bep20: 'USDT · BNB Smart Chain (BEP20)',
+    bpay: 'Binance Pay UID · 391355570'
+  };
+
+  qrTriggers.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const target = btn.getAttribute('data-qr-target');
+      qrTriggers.forEach((b) => b.setAttribute('aria-pressed', String(b.getAttribute('data-qr-target') === target)));
+      qrPanels.forEach((p) => {
+        if (p.getAttribute('data-qr-panel') === target) {
+          p.removeAttribute('hidden');
+        } else {
+          p.setAttribute('hidden', '');
+        }
+      });
+      if (qrLabel && labels[target]) qrLabel.textContent = labels[target];
+    });
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   const stage = document.getElementById('seamless-workspace');
   const ideKey = document.body.getAttribute('data-ide-key') || 'antigravity';
   const isHub = !document.body.getAttribute('data-github-repo');
   mountSeamlessWorkspace(stage, ideKey, isHub);
   initGitHubReleases();
+  initSupportWidget();
 });
