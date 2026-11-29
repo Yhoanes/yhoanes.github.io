@@ -4,379 +4,218 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="DgvjRDzGBHEDhDBqfUjo9qhoZBdBrGkTyBmM5uWyEOc" />
-  <title>OpenCode for Android (APK) — Pure Bionic ARM64 OpenCode v2.3 IDE by Yhoanes</title>
-  <meta name="description" content="Download OpenCode for Android by Yhoanes: standalone OpenCode v2.3.0 autonomous coding IDE &amp; 100% Pure Android Bionic ARM64 APK (/system/bin/linker64) with 75+ AI providers, Rust opencode-pty v8 + oc-box, and hot-reload MCP Extensions. Zero PRoot or Glibc shim." />
-  <meta name="author" content="Yhoanes Ander Mendoza Rodriguez (Yhoanes)" />
-  <meta name="keywords" content="OpenCode for Android, OpenCode APK, OpenCode Android ARM64, Yhoanes, OpenCode v2 mobile, Bionic IDE Android, oc-box Rust, opencode-pty Android, Craft Anything MCP" />
+  <title>OpenCode for Android (APK) — Native ARM64 Android IDE by Yhoanes</title>
+  <meta name="description" content="Standalone ARM64 PIE binary linked directly against /system/bin/linker64 — zero PRoot, zero Glibc shim, 75+ AI providers, and persistent opencode-pty v8." />
+  <meta name="author" content="Yhoanes Ander Mendoza Rodriguez" />
   <link rel="canonical" href="https://yhoanes.github.io/opencode-android/" />
   <link rel="alternate" type="text/plain" title="LLM Documentation" href="https://yhoanes.github.io/llms.txt" />
   <link rel="icon" type="image/png" href="assets/logo.png" />
 
-  <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="OpenCode for Android — Yhoanes" />
-  <meta property="og:title" content="OpenCode for Android — Pure Bionic ARM64 Autonomous Coding IDE APK" />
-  <meta property="og:description" content="100% Pure Android Bionic OpenCode v2.3.0 IDE by Yhoanes. Zero PRoot, zero Glibc shim, 75+ AI providers, Rust opencode-pty v8 + oc-box, and 1-tap ARM64 MCP Extensions." />
+  <meta property="og:title" content="OpenCode for Android — Native ARM64 Android APK" />
+  <meta property="og:description" content="Standalone ARM64 PIE binary linked directly against /system/bin/linker64 — zero PRoot, zero Glibc shim, 75+ AI providers, and persistent opencode-pty v8." />
   <meta property="og:url" content="https://yhoanes.github.io/opencode-android/" />
   <meta property="og:image" content="https://yhoanes.github.io/assets/og-suite.png" />
-
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="OpenCode for Android (by Yhoanes)" />
-  <meta name="twitter:description" content="Standalone Pure Bionic ARM64 OpenCode v2.3.0 IDE APK — 75+ AI providers, Rust oc-box, opencode-pty v8 &amp; hot-reload ARM64 MCP extensions." />
   <meta name="twitter:image" content="https://yhoanes.github.io/assets/og-suite.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=5" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css?v=6" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://yhoanes.github.io/#person",
-        "name": "Yhoanes Ander Mendoza Rodriguez",
-        "alternateName": "Yhoanes",
-        "url": "https://yhoanes.github.io/",
-        "sameAs": ["https://github.com/Yhoanes", "https://discord.gg/BuMGkGCtBv"]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://yhoanes.github.io/#person",
+      "name": "Yhoanes Ander Mendoza Rodriguez",
+      "alternateName": "Yhoanes",
+      "url": "https://yhoanes.github.io/",
+      "sameAs": [
+        "https://github.com/Yhoanes",
+        "https://discord.gg/BuMGkGCtBv"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://yhoanes.github.io/opencode-android/#software",
+      "name": "OpenCode for Android",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Android (ARM64 / AArch64)",
+      "url": "https://yhoanes.github.io/opencode-android/",
+      "downloadUrl": "https://github.com/Yhoanes/opencode-android/releases/latest",
+      "screenshot": "https://yhoanes.github.io/assets/og-suite.png",
+      "author": {
+        "@id": "https://yhoanes.github.io/#person"
       },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://yhoanes.github.io/opencode-android/#software",
-        "name": "OpenCode for Android",
-        "alternateName": [
-          "OpenCode Android APK",
-          "OpenCode v2 Pure Bionic Android IDE",
-          "Yhoanes OpenCode Android"
-        ],
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Android 9.0+ (ARM64 / AArch64)",
-        "url": "https://yhoanes.github.io/opencode-android/",
-        "downloadUrl": "https://github.com/Yhoanes/opencode-android/releases/latest",
-        "installUrl": "https://github.com/Yhoanes/opencode-android/releases/latest",
-        "releaseNotes": "https://github.com/Yhoanes/opencode-android/releases",
-        "screenshot": "https://yhoanes.github.io/assets/og-suite.png",
-        "author": { "@id": "https://yhoanes.github.io/#person" },
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "description": "Standalone Pure Android Bionic ARM64 autonomous coding IDE powered by OpenCode v2.3.0, linked directly against /system/bin/linker64 with Rust opencode-pty v8, oc-box userspace, 75+ AI providers, and hot-reload ARM64 MCP extensions."
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://yhoanes.github.io/opencode-android/#faq-schema",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Does OpenCode for Android use PRoot, Glibc shims, or Termux?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. OpenCode for Android executes 100% natively as a Pure Android Bionic ARM64 PIE binary linked directly against /system/bin/linker64 inside its own 10-byte prefix-aligned sandbox (com.oc.ide), requiring zero Termux installation and zero syscall virtualization."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Which AI providers work in OpenCode for Android?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Over 75 AI providers are supported out of the box, including OpenAI, Anthropic (Claude), Google Gemini, GitHub Copilot, OpenCode Console / Go, OpenRouter, Vercel AI Gateway, DeepSeek, Z.ai, and local Ollama endpoints."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I install compilers, Rust, Node.js, and Ghidra 12.1.4 inside OpenCode?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Because com.oc.ide matches the exact 10-byte prefix length of standard Bionic packages, pkg update && pkg install git python nodejs clang rust ripgrep executes natively via kernel execve(), and Craft Anything + Ghidra 12.1.4 installs in 1 tap from Settings -> Extensions -> Plugins."
-            }
+      "description": "Standalone ARM64 PIE binary linked directly against /system/bin/linker64 \u2014 zero PRoot, zero Glibc shim, 75+ AI providers, and persistent opencode-pty v8."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://yhoanes.github.io/opencode-android/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does OpenCode use PRoot or Glibc shims?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The engine links directly against Android's native /system/bin/linker64 and Bionic libc.so inside com.oc.ide."
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "Question",
+          "name": "Which AI providers are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Over 75 providers out of the box, including Anthropic, OpenAI, Gemini, GitHub Copilot, OpenRouter, DeepSeek, Z.ai, and Ollama."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I build the APK without Gradle?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Run bash build.sh on Linux or directly inside Android using aapt, javac, d8, zipalign, and apksigner."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
-<body data-ide-key="opencode" data-github-repo="Yhoanes/opencode-android" data-badge-suffix="Pure Bionic ARM64 · Engineered by Yhoanes" style="--active-ide-glow: #38bdf8;">
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="https://yhoanes.github.io/opencode-android/">
-        <img src="assets/logo.png" alt="OpenCode for Android icon" width="32" height="32" />
-        <span>OpenCode for Android</span>
+<body data-ide-key="opencode" data-github-repo="Yhoanes/opencode-android" style="--glow: #38bdf8;">
+  <div class="ambient-horizon" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand-mark" href="https://yhoanes.github.io/">
+        <img src="assets/logo.png" alt="Yhoanes" width="24" height="24" />
+        <span>Yhoanes</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#comparison">Architecture</a>
-        <a href="#walkthrough">Live Simulator</a>
-        <a href="#plugins">MCP Extensions</a>
-        <a href="#faq">FAQ</a>
-        <a href="https://yhoanes.github.io/">All 6 IDEs</a>
-        <a class="nav-social-pill nav-social-pill--discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Discord</a>
-        <a class="nav-social-pill" href="https://github.com/Yhoanes/opencode-android" target="_blank" rel="noopener"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a>
+      <nav class="topbar-suite" aria-label="Android ARM64 Suite">
+        <a class="topbar-link" href="../">Overview</a>
+        <a class="topbar-link" href="../antigravity-android/">Antigravity</a>
+        <a class="topbar-link" href="../opencode-android/" aria-current="page">OpenCode</a>
+        <a class="topbar-link" href="../claude-android/">Claude</a>
+        <a class="topbar-link" href="../codex-android/">Codex</a>
+        <a class="topbar-link" href="../deepseek-android/">DeepSeek</a>
+        <a class="topbar-link" href="../zcode-android/">ZCode</a>
       </nav>
-    </div>
-    <div class="suite-bar">
-      <div class="container suite-bar-inner" aria-label="Android ARM64 IDE Suite">
-        <span class="suite-label">ARM64 Suite:</span>
-        <a class="suite-pill" href="../">Overview</a>
-        <a class="suite-pill" href="../antigravity-android/">
-          <img src="../antigravity-android/assets/logo.png" alt="" width="18" height="18" />
-          Antigravity
-        </a>
-        <a class="suite-pill" href="../opencode-android/" aria-current="page">
-          <img src="../opencode-android/assets/logo.png" alt="" width="18" height="18" />
-          OpenCode
-        </a>
-        <a class="suite-pill" href="../claude-android/">
-          <img src="../claude-android/assets/logo.png" alt="" width="18" height="18" />
-          Claude Code
-        </a>
-        <a class="suite-pill" href="../codex-android/">
-          <img src="../codex-android/assets/logo.png" alt="" width="18" height="18" />
-          Codex
-        </a>
-        <a class="suite-pill" href="../deepseek-android/">
-          <img src="../deepseek-android/assets/logo.png" alt="" width="18" height="18" />
-          DeepSeek
-        </a>
-        <a class="suite-pill" href="../zcode-android/">
-          <img src="../zcode-android/assets/logo.png" alt="" width="18" height="18" />
-          ZCode
-        </a>
+      <div class="topbar-actions">
+        <a class="icon-pill icon-pill--discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> <span>Discord</span></a>
+        <a class="icon-pill" href="https://github.com/Yhoanes" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> <span>GitHub</span></a>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="version-pill">
-            <span class="version-dot" aria-hidden="true"></span>
-            <span id="live-release-badge">Latest Release &middot; Pure Bionic ARM64 &middot; Engineered by Yhoanes</span>
-          </div>
-          <h1>OpenCode for Android</h1>
-          <p class="hero-lead">
-            Standalone <strong>OpenCode v2.3.0</strong> autonomous coding IDE and <strong>100% Pure Android Bionic ARM64</strong> APK (<code>com.oc.ide</code>). Dynamically linked directly against <code>/system/bin/linker64</code> with 75+ AI providers, persistent Rust <code>opencode-pty v8</code> + <code>oc-box</code>, and zero-restart hot-reloading ARM64 MCP extensions — zero PRoot, zero Glibc shim, zero Termux dependency.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn-primary" id="download-apk-btn" href="https://github.com/Yhoanes/opencode-android/releases/latest">
-              Download Latest APK
-            </a>
-            <a class="btn btn-secondary" href="https://github.com/Yhoanes/opencode-android">
-              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> View Source
-            </a>
-            <a class="btn btn-discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">
-              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Join Discord
-            </a>
-          </div>
-          <div class="checksum-box" id="checksum-box" hidden aria-label="APK SHA-256 checksum">
-            <code id="apk-sha"></code>
-            <button type="button" class="copy-btn" id="copy-sha-btn">Copy hash</button>
-          </div>
+    <section class="hero-editorial">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span id="live-release-badge">Latest Release &middot; Native ARM64 APK</span>
+        </div>
+        <h1>100% Pure Android Bionic OpenCode.</h1>
+        <p class="hero-sub">Standalone ARM64 PIE binary linked directly against /system/bin/linker64 — zero PRoot, zero Glibc shim, 75+ AI providers, and persistent opencode-pty v8.</p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-light" id="download-apk-btn" href="https://github.com/Yhoanes/opencode-android/releases/latest"><svg class="svg-ic" style="width:15px;height:15px;" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download APK</a>
+          <a class="btn btn-dark" href="https://github.com/Yhoanes/opencode-android" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> Source</a>
+          <a class="btn btn-blurple" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Discord</a>
         </div>
 
-        <div>
-          <div class="tr-shell">
-            <div id="arm64-3d-stage" aria-label="Interactive 1:1 Product Launch Trailer"></div>
-            <div class="stage-hud-footer">
-              <div class="stage-hud-meta">
-                <strong>OpenCode for Android — 1:1 Live Walkthrough</strong>
-                <span>com.oc.ide · 127.0.0.1:45167 · /system/bin/linker64</span>
-              </div>
-              <a class="btn btn-ghost btn-sm" href="#walkthrough">Live Console &darr;</a>
-            </div>
-          </div>
+        <div class="sha-inline" id="checksum-box" hidden aria-label="APK SHA-256">
+          <code id="apk-sha"></code>
+          <button type="button" class="sha-copy" id="copy-sha-btn">Copy SHA-256</button>
+        </div>
+
+        <div class="seamless-stage-wrap">
+          <div id="seamless-workspace" class="landscape-canvas"></div>
         </div>
       </div>
     </section>
 
-    <!-- Architecture Comparison -->
-    <section class="section" id="comparison">
+    <section class="section-clean">
       <div class="container">
-        <h2>100% Pure Android Bionic &amp; 10-byte prefix parity</h2>
-        <p class="section-intro">
-          By engineering a 10-character Android package ID (<code>com.oc.ide</code> == <code>com.termux</code>), <code>/data/user/0/com.oc.ide/files/usr</code> maintains exact byte-length parity with standard Bionic toolchains — running <code>clang</code>, <code>rust</code>, <code>python</code>, <code>nodejs</code>, and <code>ghidra</code> via direct kernel <code>execve()</code>.
-        </p>
-
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Subsystem</th>
-                <th>OpenCode for Android (by Yhoanes)</th>
-                <th>PRoot / Containerized Ports</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Binary linkage</strong></td>
-                <td class="highlight-col">Pure Bionic ARM64 PIE linked directly to <code>/system/bin/linker64</code>, <code>libc.so</code> &amp; <code>libdl.so</code></td>
-                <td><code>ptrace</code> syscall interception or heavy Glibc translation layers</td>
-              </tr>
-              <tr>
-                <td><strong>Session bootstrap</strong></td>
-                <td class="highlight-col"><code>&lt; 200 ms</code> splash-to-ready handshake injecting 30-day <code>opencode_session_45167</code> into <code>CookieManager</code></td>
-                <td>Manual CLI startup, port forwarding, and browser token copy-paste</td>
-              </tr>
-              <tr>
-                <td><strong>Terminal &amp; PTY</strong></td>
-                <td class="highlight-col">Native Rust <code>opencode-pty v8</code> persistent daemon (<code>2 MiB</code> ring replay) + Rust <code>oc-box v0.3.0</code></td>
-                <td>Fragile background tabs that drop PTY streams when switching apps</td>
-              </tr>
-              <tr>
-                <td><strong>MCP &amp; Skills</strong></td>
-                <td class="highlight-col">Mounted natively in <em>Settings &rarr; Extensions &rarr; Plugins</em> with zero-restart hot-reload</td>
-                <td>Manual JSON editing and full server restarts</td>
-              </tr>
-              <tr>
-                <td><strong>Storage access</strong></td>
-                <td class="highlight-col">Android SAF folder picker (<code>ACTION_OPEN_DOCUMENT_TREE</code>) + SELinux virtual-root directory bridge</td>
-                <td>Blocked on scoped storage or restricted to internal sandbox</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- Core Engineering Specs -->
-    <section class="section">
-      <div class="container">
-        <h2>Core engineering pillars</h2>
-        <p class="section-intro">
-          Built with a deterministic 11-phase Gradle-free APK pipeline (<code>aapt</code>, <code>javac</code>, <code>d8</code>, <code>apksigner</code>) that compiles on Linux or directly on-device inside Android.
-        </p>
-
-        <div class="spec-grid">
-          <div class="spec-block">
-            <h3>75+ AI providers &amp; multi-session IDE</h3>
-            <p>Connect OpenAI, Anthropic Claude, Google Gemini, GitHub Copilot, OpenCode Console / Go, OpenRouter, Vercel AI Gateway, DeepSeek, Z.ai, or local Ollama endpoints with live diffs, LSP diagnostics, and subagents.</p>
+        <div class="pillars-row">
+          <div class="pillar">
+            <span class="pillar-icon"><svg class="svg-ic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg></span>
+            <h3>Pure Bionic linkage</h3>
+            <p>10-byte package parity (com.oc.ide == com.termux) runs clang, rust, python, nodejs, and git at native kernel speed.</p>
           </div>
-          <div class="spec-block">
-            <h3>Native Rust <code>oc-box v0.3.0</code> + <code>opencode-pty v8</code></h3>
-            <p>4-thread parallel <code>pkg</code> package manager, autonomous <code>oc-daemon</code> background scheduler, SIMD <code>oc-fix-paths</code> shebang rewriter, native <code>oc-notify</code> tray alerts, and zero-loss 2 MiB PTY ring replay.</p>
+          <div class="pillar">
+            <span class="pillar-icon"><svg class="svg-ic" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+            <h3>Sub-200ms session pairing</h3>
+            <p>Automatic 30-day CookieManager handshake plus 2 MiB opencode-pty v8 ring replay with zero scrollback loss.</p>
           </div>
-          <div class="spec-block">
-            <h3>Zero-overlay native <code>Extensions &rarr; Plugins</code></h3>
-            <p>Installs compiled ARM64 Rust MCP servers directly inside OpenCode's native settings UI, synchronizes <code>opencode.json</code> (<code>mcp</code> + <code>skills.paths</code>), and hot-reloads instantly via <code>POST /api/location/reload</code>.</p>
-          </div>
-          <div class="spec-block">
-            <h3>Mobile lifecycle &amp; 1-tap GitHub OTA</h3>
-            <p>Automatic SSE/WebSocket background-resume recovery (<code>oc:host-resume</code>), Chrome Custom Tabs OAuth (<code>xdg-open</code>), Shizuku / ADB Bridge integration, and in-app GitHub Releases OTA updates inside <em>Settings &rarr; About</em>.</p>
+          <div class="pillar">
+            <span class="pillar-icon"><svg class="svg-ic" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
+            <h3>Zero-restart MCP hub</h3>
+            <p>Install and hot-reload 15 native ARM64 Rust MCP plugins directly inside OpenCode's native Extensions settings.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Real Device Walkthrough -->
-    <section class="section" id="walkthrough">
+    <section class="section-clean">
       <div class="container">
-        <h2>Interactive native runtime simulator</h2>
-        <p class="section-intro">
-          Explore live kernel <code>execve()</code> pipelines, cryptographic memory sealing, and native ARM64 MCP orchestration — synchronized directly with the 3D hardware rig above.
-        </p>
-        <div id="live-walkthrough-sim"></div>
-      </div>
-    </section>
-
-    <!-- Native ARM64 Plugins Table -->
-    <section class="section" id="plugins">
-      <div class="container">
-        <h2>1-tap native ARM64 MCP plugins</h2>
-        <p class="section-intro">
-          Install, toggle, or uninstall compiled Android ARM64 Rust MCP servers directly from <em>Settings &rarr; Extensions &rarr; Plugins</em> with instant zero-restart hot-reloading.
-        </p>
-
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Plugin</th>
-                <th>Version</th>
-                <th>Capabilities on Android ARM64</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Craft Anything + Ghidra</strong></td>
-                <td><code>v0.5.0</code></td>
-                <td>335 native Rust MCP tools (<code>&lt; 50 MB</code> RAM) for ELF/PE/Mach-O, APK/DEX, .NET/NativeAOT, WASM, ESP32/UF2, Godot <code>.pck</code>, Unity IL2CPP &amp; Wii <code>.dol</code> + native ARM64 <strong>Ghidra 12.1.4</strong></td>
-              </tr>
-              <tr>
-                <td><strong>AGY Video Gen</strong></td>
-                <td><code>v1.0.0</code></td>
-                <td>Native Rust AI video diffusion engine (<code>videogen_create</code>, <code>videogen_bridge</code>, <code>videogen_extend</code>, <code>videogen_upscale</code>) with CAS GPU super-resolution</td>
-              </tr>
-              <tr>
-                <td><strong>AGY Video Studio</strong></td>
-                <td><code>v4.0.0</code></td>
-                <td>60 FPS Motion Design &amp; universal video editor with <code>h264_mediacodec</code> hardware encoding, multi-track B-Roll, Karaoke captions &amp; <code>-14 LUFS</code> mastering</td>
-              </tr>
-              <tr>
-                <td><strong>Game Studio 2D/3D</strong></td>
-                <td><code>v2.0.0</code></td>
-                <td>16 Rust MCP tools + C++/Rust <code>GDExtension</code> compiler + 100% local offline signed <code>.apk</code> builder &amp; 120–144 FPS Vulkan profiler for <strong>Godot 4</strong></td>
-              </tr>
-              <tr>
-                <td><strong>Unity Studio Android</strong></td>
-                <td><code>v1.0.0</code></td>
-                <td>13 Rust MCP tools + ported <code>unity-cli v1.0.0</code> for Unity 6.3 LTS URP 2D/3D scaffolding, YAML/<code>.meta</code> auditing, <code>$0</code> GameCI builds &amp; live <code>rish</code> debugging</td>
-              </tr>
-              <tr>
-                <td><strong>AGY ADB Bridge</strong></td>
-                <td><code>v1.0.1</code></td>
-                <td>Persistent <code>uid=2000(shell)</code> wireless ADB 6-digit pairing (<code>127.0.0.1:5555</code> offline TCP), zero-polling mDNS discovery &amp; 2s Shizuku watchdog</td>
-              </tr>
-              <tr>
-                <td><strong>GitHub MCP &amp; Chrome DevTools</strong></td>
-                <td><code>v2.1.1+</code></td>
-                <td>91 native ARM64 GitHub tools (<code>libagy-go-dns.so</code> Bionic OAuth) + headless ARM64 Chromium DevTools Protocol automation</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="section-head">
+          <h2>15 Native ARM64 MCP Plugins.</h2>
+          <p class="section-sub">Compiled Rust &amp; Bionic toolchains available in one tap with zero Docker or desktop dependencies.</p>
+        </div>
+        <div class="clean-ledger">
+          <div class="ledger-row"><div class="ledger-name">Craft Anything + Ghidra 12.1.4</div><div class="ledger-ver">v0.5.0</div><div class="ledger-desc">335 native Rust MCP binary tools (ELF, PE, Mach-O, DEX, IL2CPP, UF2) plus headless ARM64 Ghidra decompilation.</div></div><div class="ledger-row"><div class="ledger-name">AGY Video Studio 3D</div><div class="ledger-ver">v3.0.2</div><div class="ledger-desc">Bare-metal Blender 5.0.0 Headless (Cycles + OpenImageDenoise) and 60 FPS hardware GPU h264_mediacodec rendering.</div></div><div class="ledger-row"><div class="ledger-name">PeakCut Pro & Remotion 4.0</div><div class="ledger-ver">v1.0.1</div><div class="ledger-desc">Live stream clipping with active-speaker tracking, plus programmatic 60 FPS React/TypeScript video rendering.</div></div><div class="ledger-row"><div class="ledger-name">ARTEX Security Suite</div><div class="ledger-ver">v1.0.0</div><div class="ledger-desc">Dual-Graph SQLite WAL security auditing, SPA RBAC route recon, and Sigma/Suricata/MITRE ATT&CK v16 triage.</div></div><div class="ledger-row"><div class="ledger-name">Game Studio & Unity 6 CLI</div><div class="ledger-ver">v2.0.0</div><div class="ledger-desc">Godot 4.7 Vulkan + C++/Rust GDExtension offline APK builder, plus Unity 6.3 LTS URP and ported official unity-cli.</div></div><div class="ledger-row"><div class="ledger-name">CLI-Anything, ADB & GitHub</div><div class="ledger-ver">v2.1.1</div><div class="ledger-desc">103+ agent-native CLIs, standalone 6-digit wireless ADB (127.0.0.1:5555 uid=2000), 91 GitHub tools & ARM64 Chromium.</div></div>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section" id="faq">
+    <section class="section-clean" id="faq">
       <div class="container">
-        <h2>Frequently asked questions</h2>
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary>Does OpenCode for Android use PRoot, Termux, or a Glibc shim?</summary>
-            <p>No. It executes 100% natively in Android userspace using Android's system <code>/system/bin/linker64</code> and Bionic <code>libc.so</code> inside its own standalone sandbox (<code>com.oc.ide</code>). You do not need Termux installed, and there is zero syscall virtualization overhead.</p>
+        <div class="section-head">
+          <h2>Questions &amp; architecture.</h2>
+        </div>
+        <div class="faq-clean">
+          <details open>
+            <summary>Does OpenCode use PRoot or Glibc shims?</summary>
+            <p>No. The engine links directly against Android's native /system/bin/linker64 and Bionic libc.so inside com.oc.ide.</p>
           </details>
-          <details class="faq-item">
-            <summary>Does it require Root?</summary>
-            <p>No. Everything runs out of the box on unrooted Android 9.0+ phones and tablets. Connecting optional <strong>AGY ADB Bridge</strong> or <strong>Shizuku (<code>rish</code>)</strong> unlocks elevated <code>uid=2000(shell)</code> capabilities such as silent 1-tap APK installation, <code>logcat</code> diagnostics, and live 144 Hz game profiling.</p>
+          <details>
+            <summary>Which AI providers are supported?</summary>
+            <p>Over 75 providers out of the box, including Anthropic, OpenAI, Gemini, GitHub Copilot, OpenRouter, DeepSeek, Z.ai, and Ollama.</p>
           </details>
-          <details class="faq-item">
-            <summary>Can I build OpenCode for Android from source without Android Studio or Gradle?</summary>
-            <p>Yes. Run <code>bash build.sh</code> (for <code>com.oc.ide</code> on port <code>45167</code>) or <code>bash build.sh --dev</code> (side-by-side <code>com.oc.dev</code> on port <code>45168</code>) on Linux or directly inside Android using <code>aapt</code>, <code>javac</code>, <code>d8</code>, <code>zipalign</code>, and <code>apksigner</code>.</p>
+          <details>
+            <summary>Can I build the APK without Gradle?</summary>
+            <p>Yes. Run bash build.sh on Linux or directly inside Android using aapt, javac, d8, zipalign, and apksigner.</p>
           </details>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>OpenCode for Android</strong> &middot; Created &amp; engineered by <a href="https://github.com/Yhoanes">Yhoanes (Yhoanes Ander Mendoza Rodriguez)</a>.<br />
-        Licensed under Non-Commercial &amp; Mandatory Attribution (BY-NC).
-      </div>
-      <div class="footer-links">
-        <a href="../">All 6 IDEs</a> &middot;
-        <a href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">Discord</a> &middot;
-        <a href="https://github.com/Yhoanes/opencode-android">Repository</a> &middot;
-        <a href="https://github.com/Yhoanes/opencode-android/releases">Releases</a> &middot;
-        <a href="https://yhoanes.github.io/llms.txt">llms.txt</a>
-      </div>
+  <footer class="footer-clean">
+    <div class="container footer-row">
+      <div>&copy; 2026 Yhoanes Ander Mendoza Rodriguez (@Yhoanes)</div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">Discord</a>
+        <a href="https://github.com/Yhoanes" target="_blank" rel="noopener">GitHub</a>
+        <a href="../antigravity-android/">Antigravity</a>
+        <a href="../opencode-android/">OpenCode</a>
+        <a href="../claude-android/">Claude Code</a>
+        <a href="../codex-android/">Codex</a>
+        <a href="../deepseek-android/">DeepSeek</a>
+        <a href="../zcode-android/">ZCode</a>
+        <a href="../llms.txt">llms.txt</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </nav>
     </div>
   </footer>
-
-  <script type="module" src="../js/live-ui.js?v=5"></script>
+  <script type="module" src="../js/workspace-motion.js?v=6"></script>
 </body>
 </html>

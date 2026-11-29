@@ -4,369 +4,218 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="DgvjRDzGBHEDhDBqfUjo9qhoZBdBrGkTyBmM5uWyEOc" />
-  <title>DeepSeek for Android (APK) — Native DeepSeek Harness Desktop IDE on ARM64 by Yhoanes</title>
-  <meta name="description" content="Download DeepSeek for Android by Yhoanes: standalone DeepSeek Harness Desktop (@deepseek-ai/dsh) autonomous coding IDE &amp; native ARM64 Android APK with ~2.5s Rust Zstandard JNI bootstrap (libds_bootstrap.so), ds-box v0.3.1, PKCE OAuth, offline SenseVoice STT, and Cordis HMR MCP Plugins." />
-  <meta name="author" content="Yhoanes Ander Mendoza Rodriguez (Yhoanes)" />
-  <meta name="keywords" content="DeepSeek for Android, DeepSeek Desktop Android APK, DeepSeek Harness Desktop ARM64, @deepseek-ai/dsh Android, Yhoanes, ds-box Rust, libds_bootstrap, Craft Anything MCP" />
+  <title>DeepSeek for Android (APK) — Native ARM64 Android IDE by Yhoanes</title>
+  <meta name="description" content="Authentic @deepseek-ai/dsh workspace in a compact APK — featuring a ~2.5s Rust Zstandard mmap JNI bootstrap, PKCE OAuth, offline SenseVoice STT, and Cordis HMR." />
+  <meta name="author" content="Yhoanes Ander Mendoza Rodriguez" />
   <link rel="canonical" href="https://yhoanes.github.io/deepseek-android/" />
   <link rel="alternate" type="text/plain" title="LLM Documentation" href="https://yhoanes.github.io/llms.txt" />
   <link rel="icon" type="image/png" href="assets/logo.png" />
 
-  <!-- Open Graph / Social -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="DeepSeek for Android — Yhoanes" />
-  <meta property="og:title" content="DeepSeek for Android — Standalone DeepSeek Harness Desktop IDE &amp; ARM64 APK" />
-  <meta property="og:description" content="Authentic DeepSeek Harness Desktop (@deepseek-ai/dsh) running natively on Android ARM64 by Yhoanes. ~2.5s Rust Zstd JNI bootstrap, Cordis HMR plugins, offline SenseVoice STT &amp; zero PRoot." />
+  <meta property="og:title" content="DeepSeek for Android — Native ARM64 Android APK" />
+  <meta property="og:description" content="Authentic @deepseek-ai/dsh workspace in a compact APK — featuring a ~2.5s Rust Zstandard mmap JNI bootstrap, PKCE OAuth, offline SenseVoice STT, and Cordis HMR." />
   <meta property="og:url" content="https://yhoanes.github.io/deepseek-android/" />
   <meta property="og:image" content="https://yhoanes.github.io/assets/og-suite.png" />
-
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="DeepSeek for Android (by Yhoanes)" />
-  <meta name="twitter:description" content="Standalone DeepSeek Harness Desktop (@deepseek-ai/dsh) autonomous IDE &amp; native ARM64 Android APK — ~2.5s Rust Zstd bootstrap, ds-box &amp; 1-Tap ARM64 MCP Plugins." />
   <meta name="twitter:image" content="https://yhoanes.github.io/assets/og-suite.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=5" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css?v=6" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://yhoanes.github.io/#person",
-        "name": "Yhoanes Ander Mendoza Rodriguez",
-        "alternateName": "Yhoanes",
-        "url": "https://yhoanes.github.io/",
-        "sameAs": ["https://github.com/Yhoanes", "https://discord.gg/BuMGkGCtBv"]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://yhoanes.github.io/#person",
+      "name": "Yhoanes Ander Mendoza Rodriguez",
+      "alternateName": "Yhoanes",
+      "url": "https://yhoanes.github.io/",
+      "sameAs": [
+        "https://github.com/Yhoanes",
+        "https://discord.gg/BuMGkGCtBv"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://yhoanes.github.io/deepseek-android/#software",
+      "name": "DeepSeek for Android",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Android (ARM64 / AArch64)",
+      "url": "https://yhoanes.github.io/deepseek-android/",
+      "downloadUrl": "https://github.com/Yhoanes/deepseek-android/releases/latest",
+      "screenshot": "https://yhoanes.github.io/assets/og-suite.png",
+      "author": {
+        "@id": "https://yhoanes.github.io/#person"
       },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://yhoanes.github.io/deepseek-android/#software",
-        "name": "DeepSeek for Android",
-        "alternateName": [
-          "DeepSeek Harness Desktop for Android APK",
-          "DeepSeek Desktop Android Native IDE",
-          "Yhoanes DeepSeek Android"
-        ],
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Android 9.0+ (ARM64 / AArch64)",
-        "url": "https://yhoanes.github.io/deepseek-android/",
-        "downloadUrl": "https://github.com/Yhoanes/deepseek-android/releases/latest",
-        "installUrl": "https://github.com/Yhoanes/deepseek-android/releases/latest",
-        "releaseNotes": "https://github.com/Yhoanes/deepseek-android/releases",
-        "screenshot": "https://yhoanes.github.io/assets/og-suite.png",
-        "author": { "@id": "https://yhoanes.github.io/#person" },
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "description": "Standalone DeepSeek Harness Desktop (@deepseek-ai/dsh) autonomous coding IDE and native ARM64 Android APK with ~2.5s Rust + Zstandard mmap JNI bootstrap (libds_bootstrap.so), ds-box v0.3.1 Bionic userspace, PKCE OAuth, offline SenseVoice speech, and Cordis HMR ARM64 MCP plugins."
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "FAQPage",
-        "@id": "https://yhoanes.github.io/deepseek-android/#faq-schema",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How does DeepSeek for Android extract its full ARM64 desktop runtime in ~2.5 seconds?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "DeepSeek for Android uses a custom Native Rust + Zstandard JNI bootstrap engine (libds_bootstrap.so) that memory-maps (mmap + MADV_SEQUENTIAL) ZIP_STORED .tar.zst archives directly from the APK, verifies SHA-256 in RAM, streams Zstandard decompression, and performs in-place 31-byte ELF prefix fixups in ~2.5s (<1 ms on subsequent launches)."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does DeepSeek for Android require Root, Termux, or an external cloud relay?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. The authentic @deepseek-ai/dsh server and Cordis plugin runtime execute locally on 127.0.0.1:45187 inside com.ds.ide on unrooted Android 9.0+ devices with zero PRoot and zero cloud relay."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I need the external Shizuku app for elevated ADB commands?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Installing the AGY ADB Bridge plugin directly inside DeepSeek (Plugins -> Android Native Plugins) lets you pair once via Android's 6-digit Wireless Debugging code for persistent 127.0.0.1:5555 uid=2000(shell) access, while external Shizuku is also supported automatically."
-            }
+      "description": "Authentic @deepseek-ai/dsh workspace in a compact APK \u2014 featuring a ~2.5s Rust Zstandard mmap JNI bootstrap, PKCE OAuth, offline SenseVoice STT, and Cordis HMR."
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://yhoanes.github.io/deepseek-android/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does DeepSeek for Android rely on a cloud relay?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The full @deepseek-ai/dsh Node v24.22.3 server and Cordis runtime run locally on 127.0.0.1:45187 inside com.ds.ide."
           }
-        ]
-      }
-    ]
-  }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need an external Shizuku app for ADB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Install AGY ADB Bridge from Plugins, pair once with Android's 6-digit Wireless Debugging code, and run uid=2000 commands offline."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are sessions preserved across updates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. RSA-4096 verified GitHub Releases OTA updates install in-place while keeping all workspaces, accounts, and packages."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
-<body data-ide-key="deepseek" data-github-repo="Yhoanes/deepseek-android" data-badge-suffix="DeepSeek Desktop ARM64 · Engineered by Yhoanes" style="--active-ide-glow: #6ea8fe;">
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="https://yhoanes.github.io/deepseek-android/">
-        <img src="assets/logo.png" alt="DeepSeek for Android icon" width="32" height="32" />
-        <span>DeepSeek for Android</span>
+<body data-ide-key="deepseek" data-github-repo="Yhoanes/deepseek-android" style="--glow: #4d6bfe;">
+  <div class="ambient-horizon" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand-mark" href="https://yhoanes.github.io/">
+        <img src="assets/logo.png" alt="Yhoanes" width="24" height="24" />
+        <span>Yhoanes</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#comparison">Architecture</a>
-        <a href="#walkthrough">Live Simulator</a>
-        <a href="#plugins">Cordis &amp; MCP</a>
-        <a href="#faq">FAQ</a>
-        <a href="https://yhoanes.github.io/">All 6 IDEs</a>
-        <a class="nav-social-pill nav-social-pill--discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Discord</a>
-        <a class="nav-social-pill" href="https://github.com/Yhoanes/deepseek-android" target="_blank" rel="noopener"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a>
+      <nav class="topbar-suite" aria-label="Android ARM64 Suite">
+        <a class="topbar-link" href="../">Overview</a>
+        <a class="topbar-link" href="../antigravity-android/">Antigravity</a>
+        <a class="topbar-link" href="../opencode-android/">OpenCode</a>
+        <a class="topbar-link" href="../claude-android/">Claude</a>
+        <a class="topbar-link" href="../codex-android/">Codex</a>
+        <a class="topbar-link" href="../deepseek-android/" aria-current="page">DeepSeek</a>
+        <a class="topbar-link" href="../zcode-android/">ZCode</a>
       </nav>
-    </div>
-    <div class="suite-bar">
-      <div class="container suite-bar-inner" aria-label="Android ARM64 IDE Suite">
-        <span class="suite-label">ARM64 Suite:</span>
-        <a class="suite-pill" href="../">Overview</a>
-        <a class="suite-pill" href="../antigravity-android/">
-          <img src="../antigravity-android/assets/logo.png" alt="" width="18" height="18" />
-          Antigravity
-        </a>
-        <a class="suite-pill" href="../opencode-android/">
-          <img src="../opencode-android/assets/logo.png" alt="" width="18" height="18" />
-          OpenCode
-        </a>
-        <a class="suite-pill" href="../claude-android/">
-          <img src="../claude-android/assets/logo.png" alt="" width="18" height="18" />
-          Claude Code
-        </a>
-        <a class="suite-pill" href="../codex-android/">
-          <img src="../codex-android/assets/logo.png" alt="" width="18" height="18" />
-          Codex
-        </a>
-        <a class="suite-pill" href="../deepseek-android/" aria-current="page">
-          <img src="../deepseek-android/assets/logo.png" alt="" width="18" height="18" />
-          DeepSeek
-        </a>
-        <a class="suite-pill" href="../zcode-android/">
-          <img src="../zcode-android/assets/logo.png" alt="" width="18" height="18" />
-          ZCode
-        </a>
+      <div class="topbar-actions">
+        <a class="icon-pill icon-pill--discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> <span>Discord</span></a>
+        <a class="icon-pill" href="https://github.com/Yhoanes" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> <span>GitHub</span></a>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="version-pill">
-            <span class="version-dot" aria-hidden="true"></span>
-            <span id="live-release-badge">Latest Release &middot; DeepSeek Harness Desktop ARM64 &middot; Engineered by Yhoanes</span>
-          </div>
-          <h1>DeepSeek for Android</h1>
-          <p class="hero-lead">
-            Standalone <strong>DeepSeek Harness Desktop (<code>@deepseek-ai/dsh</code>)</strong> autonomous coding IDE and native <strong>ARM64 Android</strong> APK (<code>com.ds.ide</code>). Combines a <code>~2.5s</code> Rust + Zstandard <code>mmap</code> JNI bootstrap engine (<code>libds_bootstrap.so</code>), Node <code>v24.22.3 LTS</code>, <code>ds-box v0.3.1</code>, PKCE OAuth, offline SenseVoice speech input, and zero-restart Cordis HMR MCP plugins.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn-primary" id="download-apk-btn" href="https://github.com/Yhoanes/deepseek-android/releases/latest">
-              Download Latest APK
-            </a>
-            <a class="btn btn-secondary" href="https://github.com/Yhoanes/deepseek-android">
-              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> View Source
-            </a>
-            <a class="btn btn-discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">
-              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Join Discord
-            </a>
-          </div>
-          <div class="checksum-box" id="checksum-box" hidden aria-label="APK SHA-256 checksum">
-            <code id="apk-sha"></code>
-            <button type="button" class="copy-btn" id="copy-sha-btn">Copy hash</button>
-          </div>
+    <section class="hero-editorial">
+      <div class="container">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span id="live-release-badge">Latest Release &middot; Native ARM64 APK</span>
+        </div>
+        <h1>DeepSeek Harness Desktop, locally on ARM64.</h1>
+        <p class="hero-sub">Authentic @deepseek-ai/dsh workspace in a compact APK — featuring a ~2.5s Rust Zstandard mmap JNI bootstrap, PKCE OAuth, offline SenseVoice STT, and Cordis HMR.</p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-light" id="download-apk-btn" href="https://github.com/Yhoanes/deepseek-android/releases/latest"><svg class="svg-ic" style="width:15px;height:15px;" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download APK</a>
+          <a class="btn btn-dark" href="https://github.com/Yhoanes/deepseek-android" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> Source</a>
+          <a class="btn btn-blurple" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Discord</a>
         </div>
 
-        <div>
-          <div class="tr-shell">
-            <div id="arm64-3d-stage" aria-label="Interactive 1:1 Product Launch Trailer"></div>
-            <div class="stage-hud-footer">
-              <div class="stage-hud-meta">
-                <strong>DeepSeek for Android — 1:1 Live Walkthrough</strong>
-                <span>com.ds.ide · 127.0.0.1:45187 · Rust Zstd JNI + Cordis</span>
-              </div>
-              <a class="btn btn-ghost btn-sm" href="#walkthrough">Live Console &darr;</a>
-            </div>
-          </div>
+        <div class="sha-inline" id="checksum-box" hidden aria-label="APK SHA-256">
+          <code id="apk-sha"></code>
+          <button type="button" class="sha-copy" id="copy-sha-btn">Copy SHA-256</button>
+        </div>
+
+        <div class="seamless-stage-wrap">
+          <div id="seamless-workspace" class="landscape-canvas"></div>
         </div>
       </div>
     </section>
 
-    <!-- Architecture Comparison -->
-    <section class="section" id="comparison">
+    <section class="section-clean">
       <div class="container">
-        <h2>Native Rust Zstandard bootstrap &amp; desktop parity</h2>
-        <p class="section-intro">
-          Executes the authentic <code>@deepseek-ai/dsh-web-app</code> and Cordis plugin runtime locally on mobile silicon via Linux kernel <code>execve()</code> with 10-byte Bionic prefix alignment (<code>com.ds.ide</code> == <code>com.termux</code>).
-        </p>
-
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Subsystem</th>
-                <th>DeepSeek for Android (by Yhoanes)</th>
-                <th>PRoot / Remote Desktop Setups</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Cold install bootstrap</strong></td>
-                <td class="highlight-col">Native Rust JNI <code>libds_bootstrap.so</code>: <code>mmap</code> <code>ZIP_STORED</code> <code>.tar.zst</code> + SHA-256 + 31-byte ELF fixups in <strong>~2.5s</strong> (<code>&lt; 1 ms</code> daily boot)</td>
-                <td>30–90s shell tar extraction + slow userspace <code>ptrace</code></td>
-              </tr>
-              <tr>
-                <td><strong>Desktop feature parity</strong></td>
-                <td class="highlight-col">Multi-session threads, Standard &amp; Creator (<code>cordis</code>) modes, subagents, Goal Mode, background jobs, diffs, PTY &amp; Office/PDF skills</td>
-                <td>Web chat only — no local filesystem, git worktrees, or PTY</td>
-              </tr>
-              <tr>
-                <td><strong>Voice &amp; OAuth</strong></td>
-                <td class="highlight-col">1-click DeepSeek Account PKCE OAuth (<code>deepseek://oauth-success</code>) + offline <code>sherpa-onnx</code> <strong>SenseVoice</strong> STT</td>
-                <td>Manual API key setup; no offline speech engine</td>
-              </tr>
-              <tr>
-                <td><strong>Host security &amp; IPC</strong></td>
-                <td class="highlight-col">256-bit constant-time <code>bridgeAuthToken</code>, randomized bindings, <code>0%</code> idle CPU <code>inotify</code> queues &amp; 2.5s MIUI-safe <code>rish</code> watchdog</td>
-                <td>Polling loops draining mobile battery</td>
-              </tr>
-              <tr>
-                <td><strong>Plugin hot-mounting</strong></td>
-                <td class="highlight-col">1-tap ARM64 Rust MCP servers hot-mounted into <code>~/.dsh/cordis.patch.yml</code> via <code>dsh-hmr</code> with zero restart</td>
-                <td>Unsupported on mobile</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- Core Engineering Pillars -->
-    <section class="section">
-      <div class="container">
-        <h2>Core engineering pillars</h2>
-        <p class="section-intro">
-          Built with a 12-phase Gradle-free deterministic pipeline (<code>clang</code>, <code>rustc</code>, <code>zstd</code>, <code>aapt</code>, <code>javac</code>, <code>d8</code>, <code>apksigner</code>) in a compact ~99 MB signed APK.
-        </p>
-
-        <div class="spec-grid">
-          <div class="spec-block">
-            <h3><code>libds_bootstrap.so</code> Rust JNI engine</h3>
-            <p>Streams Zstandard decompression directly from memory-mapped APK offsets while rewriting 31-byte ELF interpreter/RPATH and shebang prefixes in RAM on first install.</p>
+        <div class="pillars-row">
+          <div class="pillar">
+            <span class="pillar-icon"><svg class="svg-ic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg></span>
+            <h3>2.46s Rust Zstd bootstrap</h3>
+            <p>libds_bootstrap.so memory-maps .tar.zst archives from the APK and rewrites 31-byte ELF prefixes in RAM (<1 ms warm boot).</p>
           </div>
-          <div class="spec-block">
-            <h3>Pure-Bionic Rust <code>ds-box v0.3.1</code></h3>
-            <p>Provides 4-thread parallel <code>pkg</code> (<code>apt</code>), autonomous <code>ds-daemon</code> background job scheduler, SIMD <code>ds-fix-paths</code>, and native Android <code>ds-notify</code> status alerts.</p>
+          <div class="pillar">
+            <span class="pillar-icon"><svg class="svg-ic" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+            <h3>Zero-restart Cordis HMR</h3>
+            <p>Hot-mounts 15 native ARM64 Rust MCP plugins into ~/.dsh/cordis.patch.yml with Standard & Creator agent presets.</p>
           </div>
-          <div class="spec-block">
-            <h3>Standard &amp; Creator (<code>cordis</code>) presets</h3>
-            <p>Full access to DeepSeek Desktop's agent loops, auto-review mode, Git worktrees, custom OpenAI/Anthropic-compatible providers, and dynamic Light/Dark Android status-bar sync.</p>
-          </div>
-          <div class="spec-block">
-            <h3>Zero-restart Cordis HMR &amp; GitHub OTA</h3>
-            <p>Toggle native ARM64 MCP servers live inside <em>Plugins (Complementos)</em> and receive RSA-4096 verified in-place APK upgrades from GitHub Releases without losing sessions.</p>
+          <div class="pillar">
+            <span class="pillar-icon"><svg class="svg-ic" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
+            <h3>Offline SenseVoice & PKCE</h3>
+            <p>Includes 1-click DeepSeek PKCE OAuth, local sherpa-onnx speech input, and 0% idle CPU FileObserver IPC.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Real Device Walkthrough -->
-    <section class="section" id="walkthrough">
+    <section class="section-clean">
       <div class="container">
-        <h2>Interactive native runtime simulator</h2>
-        <p class="section-intro">
-          Explore live kernel <code>execve()</code> pipelines, cryptographic memory sealing, and native ARM64 MCP orchestration — synchronized directly with the 3D hardware rig above.
-        </p>
-        <div id="live-walkthrough-sim"></div>
-      </div>
-    </section>
-
-    <!-- Native ARM64 Plugins Table -->
-    <section class="section" id="plugins">
-      <div class="container">
-        <h2>1-tap Cordis HMR native ARM64 plugins</h2>
-        <p class="section-intro">
-          Hot-mounted into <code>~/.dsh/cordis.patch.yml</code> via <code>dsh-hmr</code> directly from <em>Plugins &rarr; Android Native Plugins</em> without restarting the server.
-        </p>
-
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Plugin</th>
-                <th>Version</th>
-                <th>Capabilities on Android ARM64</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>Craft Anything + Ghidra</strong></td>
-                <td><code>v0.5.0</code></td>
-                <td>335 native Rust MCP tools (<code>&lt; 50 MB</code> RAM) for ELF/PE/Mach-O, APK/DEX, .NET/NativeAOT, WASM, ESP32/UF2, Godot <code>.pck</code>, Unity IL2CPP &amp; Wii <code>.dol</code> + native ARM64 <strong>Ghidra 12.1.4</strong></td>
-              </tr>
-              <tr>
-                <td><strong>AGY Video Gen &amp; Video Studio</strong></td>
-                <td><code>v1.0 / v4.0</code></td>
-                <td>Native Rust AI video generation (Text/Image-to-Video, First-Last Frame, Lip-Sync) + 60 FPS <code>h264_mediacodec</code> GPU studio &amp; <code>-14 LUFS</code> mastering</td>
-              </tr>
-              <tr>
-                <td><strong>Game Studio 2D/3D &amp; Unity Studio</strong></td>
-                <td><code>v2.0 / v1.0</code></td>
-                <td>16 Rust MCP tools + C++/Rust <code>GDExtension</code> + local signed Godot 4 <code>.apk</code> builder, plus 13 Rust tools + ported <code>unity-cli v1.0.0</code> for Unity 6.3 LTS</td>
-              </tr>
-              <tr>
-                <td><strong>AGY ADB Bridge</strong></td>
-                <td><code>v1.0.1</code></td>
-                <td>Standalone Rust wireless ADB 6-digit pairing (<code>127.0.0.1:5555</code> offline TCP mode — immune to MIUI/HyperOS sleep) + 2s Shizuku fallback</td>
-              </tr>
-              <tr>
-                <td><strong>GitHub MCP, Chromium &amp; Science</strong></td>
-                <td><code>v2.1.1+</code></td>
-                <td>91 native ARM64 GitHub tools + headless ARM64 Chromium CDP automation + native ARM64 scientific stack (<code>numpy</code>, <code>scipy</code>, <code>sympy</code>, <code>pandas</code>)</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="section-head">
+          <h2>15 Native ARM64 MCP Plugins.</h2>
+          <p class="section-sub">Compiled Rust &amp; Bionic toolchains available in one tap with zero Docker or desktop dependencies.</p>
+        </div>
+        <div class="clean-ledger">
+          <div class="ledger-row"><div class="ledger-name">Craft Anything + Ghidra 12.1.4</div><div class="ledger-ver">v0.5.0</div><div class="ledger-desc">335 native Rust MCP binary tools (ELF, PE, Mach-O, DEX, IL2CPP, UF2) plus headless ARM64 Ghidra decompilation.</div></div><div class="ledger-row"><div class="ledger-name">AGY Video Studio 3D</div><div class="ledger-ver">v3.0.2</div><div class="ledger-desc">Bare-metal Blender 5.0.0 Headless (Cycles + OpenImageDenoise) and 60 FPS hardware GPU h264_mediacodec rendering.</div></div><div class="ledger-row"><div class="ledger-name">PeakCut Pro & Remotion 4.0</div><div class="ledger-ver">v1.0.1</div><div class="ledger-desc">Live stream clipping with active-speaker tracking, plus programmatic 60 FPS React/TypeScript video rendering.</div></div><div class="ledger-row"><div class="ledger-name">ARTEX Security Suite</div><div class="ledger-ver">v1.0.0</div><div class="ledger-desc">Dual-Graph SQLite WAL security auditing, SPA RBAC route recon, and Sigma/Suricata/MITRE ATT&CK v16 triage.</div></div><div class="ledger-row"><div class="ledger-name">Game Studio & Unity 6 CLI</div><div class="ledger-ver">v2.0.0</div><div class="ledger-desc">Godot 4.7 Vulkan + C++/Rust GDExtension offline APK builder, plus Unity 6.3 LTS URP and ported official unity-cli.</div></div><div class="ledger-row"><div class="ledger-name">CLI-Anything, ADB & GitHub</div><div class="ledger-ver">v2.1.1</div><div class="ledger-desc">103+ agent-native CLIs, standalone 6-digit wireless ADB (127.0.0.1:5555 uid=2000), 91 GitHub tools & ARM64 Chromium.</div></div>
         </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section" id="faq">
+    <section class="section-clean" id="faq">
       <div class="container">
-        <h2>Frequently asked questions</h2>
-        <div class="faq-list">
-          <details class="faq-item" open>
-            <summary>Does DeepSeek for Android require Root, Termux, or PRoot?</summary>
-            <p>No. It runs 100% natively in Android userspace inside its own standalone sandbox (<code>com.ds.ide</code>) with zero Termux dependency and zero <code>PRoot</code> overhead.</p>
+        <div class="section-head">
+          <h2>Questions &amp; architecture.</h2>
+        </div>
+        <div class="faq-clean">
+          <details open>
+            <summary>Does DeepSeek for Android rely on a cloud relay?</summary>
+            <p>No. The full @deepseek-ai/dsh Node v24.22.3 server and Cordis runtime run locally on 127.0.0.1:45187 inside com.ds.ide.</p>
           </details>
-          <details class="faq-item">
-            <summary>Do I need the external Shizuku app for elevated uid=2000(shell) ADB features?</summary>
-            <p>No. Install the <strong>AGY ADB Bridge</strong> plugin directly inside DeepSeek, pair once with Android's 6-digit Wireless Debugging code, and enjoy persistent <code>127.0.0.1:5555</code> shell access even offline. External Shizuku is also supported automatically.</p>
+          <details>
+            <summary>Do I need an external Shizuku app for ADB?</summary>
+            <p>No. Install AGY ADB Bridge from Plugins, pair once with Android's 6-digit Wireless Debugging code, and run uid=2000 commands offline.</p>
           </details>
-          <details class="faq-item">
-            <summary>How do OTA updates work?</summary>
-            <p>Official releases on GitHub Releases are signed with the dedicated DeepSeek Android production RSA-4096 certificate and install in-place without losing accounts, sessions, installed packages, or workspaces.</p>
+          <details>
+            <summary>Are sessions preserved across updates?</summary>
+            <p>Yes. RSA-4096 verified GitHub Releases OTA updates install in-place while keeping all workspaces, accounts, and packages.</p>
           </details>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        <strong>DeepSeek for Android</strong> &middot; Created &amp; engineered by <a href="https://github.com/Yhoanes">Yhoanes (Yhoanes Ander Mendoza Rodriguez)</a>.<br />
-        Licensed under Non-Commercial &amp; Mandatory Attribution (BY-NC).
-      </div>
-      <div class="footer-links">
-        <a href="../">All 6 IDEs</a> &middot;
-        <a href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">Discord</a> &middot;
-        <a href="https://github.com/Yhoanes/deepseek-android">Repository</a> &middot;
-        <a href="https://github.com/Yhoanes/deepseek-android/releases">Releases</a> &middot;
-        <a href="https://yhoanes.github.io/llms.txt">llms.txt</a>
-      </div>
+  <footer class="footer-clean">
+    <div class="container footer-row">
+      <div>&copy; 2026 Yhoanes Ander Mendoza Rodriguez (@Yhoanes)</div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">Discord</a>
+        <a href="https://github.com/Yhoanes" target="_blank" rel="noopener">GitHub</a>
+        <a href="../antigravity-android/">Antigravity</a>
+        <a href="../opencode-android/">OpenCode</a>
+        <a href="../claude-android/">Claude Code</a>
+        <a href="../codex-android/">Codex</a>
+        <a href="../deepseek-android/">DeepSeek</a>
+        <a href="../zcode-android/">ZCode</a>
+        <a href="../llms.txt">llms.txt</a>
+        <a href="../sitemap.xml">Sitemap</a>
+      </nav>
     </div>
   </footer>
-
-  <script type="module" src="../js/live-ui.js?v=5"></script>
+  <script type="module" src="../js/workspace-motion.js?v=6"></script>
 </body>
 </html>

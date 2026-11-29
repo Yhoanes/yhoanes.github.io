@@ -4,611 +4,358 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="DgvjRDzGBHEDhDBqfUjo9qhoZBdBrGkTyBmM5uWyEOc" />
-  <title>Yhoanes — Native ARM64 Android Agentic IDEs (Antigravity, OpenCode, Claude Code, Codex, DeepSeek &amp; ZCode)</title>
-  <meta name="description" content="Official engineering hub of Yhoanes (Yhoanes Ander Mendoza Rodriguez): creator of 6 standalone Native ARM64 Android APKs for Google Antigravity, OpenCode, Anthropic Claude Code, OpenAI Codex, DeepSeek Harness Desktop, and ZCode — zero PRoot, Rust Bionic runtimes, 15 ARM64 plugins &amp; Ghidra 12.1.4." />
-  <meta name="keywords" content="Yhoanes, Antigravity for Android, OpenCode for Android, Claude Code for Android, Codex for Android, DeepSeek for Android, ZCode for Android, Native ARM64 IDE APK, Bionic Linux Android, Ghidra 12.1.4 Android, Blender 5.0 Android, Craft Anything MCP" />
+  <title>Yhoanes — Native ARM64 Android Agentic IDEs</title>
+  <meta name="description" content="Six standalone bare-metal Android ARM64 coding IDEs engineered by Yhoanes: Antigravity, OpenCode, Claude Code, Codex, DeepSeek, and ZCode. Zero PRoot, Rust Bionic runtimes, and 15 ARM64 MCP plugins." />
   <meta name="author" content="Yhoanes Ander Mendoza Rodriguez" />
   <link rel="canonical" href="https://yhoanes.github.io/" />
   <link rel="alternate" type="text/plain" title="LLM Documentation" href="https://yhoanes.github.io/llms.txt" />
   <link rel="icon" type="image/png" href="antigravity-android/assets/logo.png" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Yhoanes · Native ARM64 Systems &amp; AI Engineering" />
-  <meta property="og:title" content="Yhoanes — 6 Native ARM64 Android IDEs: Antigravity, OpenCode, Claude Code, Codex, DeepSeek &amp; ZCode" />
-  <meta property="og:description" content="Six standalone bare-metal Android ARM64 autonomous coding IDEs engineered without PRoot or Electron: Rust Bionic runtimes, 15 ARM64 MCP plugins, Blender 5.0 3D, Ghidra 12.1.4 &amp; 1-tap OTA APKs." />
+  <meta property="og:title" content="Yhoanes — Native ARM64 Android Agentic IDEs" />
+  <meta property="og:description" content="Standalone Android ARM64 APKs for Antigravity, OpenCode, Claude Code, Codex, DeepSeek &amp; ZCode. Direct kernel execve() with zero PRoot." />
   <meta property="og:url" content="https://yhoanes.github.io/" />
   <meta property="og:image" content="https://yhoanes.github.io/assets/og-suite.png" />
-
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Yhoanes — Native ARM64 Android Agentic IDE Suite (6 APKs)" />
-  <meta name="twitter:description" content="Standalone native ARM64 Android APKs for Google Antigravity, OpenCode, Claude Code, OpenAI Codex, DeepSeek Desktop &amp; ZCode. Zero PRoot overhead." />
   <meta name="twitter:image" content="https://yhoanes.github.io/assets/og-suite.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=5" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=6" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Person",
-        "@id": "https://yhoanes.github.io/#person",
-        "name": "Yhoanes Ander Mendoza Rodriguez",
-        "alternateName": "Yhoanes",
-        "url": "https://yhoanes.github.io/",
-        "sameAs": [
-          "https://github.com/Yhoanes",
-          "https://discord.gg/BuMGkGCtBv"
-        ],
-        "jobTitle": "Software & AI Systems Engineer",
-        "knowsAbout": [
-          "Google Antigravity",
-          "OpenCode",
-          "Anthropic Claude Code",
-          "OpenAI Codex",
-          "DeepSeek Harness Desktop",
-          "ZCode (zai-org/ZCode)",
-          "Android ARM64 Bionic Systems",
-          "AI Agent Orchestration & Model Context Protocol (MCP)",
-          "Binary Reverse Engineering (Ghidra 12.1.4 & Rust)",
-          "Django & PostgreSQL",
-          "Kotlin & Java Android Engineering"
-        ]
-      },
-      {
-        "@type": "ItemList",
-        "name": "Native ARM64 Android IDEs & Open-Source Software by Yhoanes",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "url": "https://yhoanes.github.io/antigravity-android/", "name": "Antigravity for Android" },
-          { "@type": "ListItem", "position": 2, "url": "https://yhoanes.github.io/opencode-android/", "name": "OpenCode for Android" },
-          { "@type": "ListItem", "position": 3, "url": "https://yhoanes.github.io/claude-android/", "name": "Claude Code for Android" },
-          { "@type": "ListItem", "position": 4, "url": "https://yhoanes.github.io/codex-android/", "name": "Codex for Android" },
-          { "@type": "ListItem", "position": 5, "url": "https://yhoanes.github.io/deepseek-android/", "name": "DeepSeek for Android (Harness Desktop)" },
-          { "@type": "ListItem", "position": 6, "url": "https://yhoanes.github.io/zcode-android/", "name": "ZCode for Android" },
-          { "@type": "ListItem", "position": 7, "url": "https://github.com/Yhoanes/antigravity-android-plugins", "name": "Android Native ARM64 MCP Plugins Marketplace (15 Plugins)" },
-          { "@type": "ListItem", "position": 8, "url": "https://github.com/Yhoanes/ai-engineering-harness", "name": "AI Engineering Harness" },
-          { "@type": "ListItem", "position": 9, "url": "https://github.com/Yhoanes/ferreteria-7-hermanos", "name": "Ferretería 7 Hermanos Retail POS & Inventory ERP" },
-          { "@type": "ListItem", "position": 10, "url": "https://github.com/Yhoanes/albion-flip-finder", "name": "Albion Online Flip Finder for Android" }
-        ]
-      }
-    ]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://yhoanes.github.io/#person",
+      "name": "Yhoanes Ander Mendoza Rodriguez",
+      "alternateName": "Yhoanes",
+      "url": "https://yhoanes.github.io/",
+      "sameAs": [
+        "https://github.com/Yhoanes",
+        "https://discord.gg/BuMGkGCtBv"
+      ],
+      "jobTitle": "Software & AI Systems Engineer"
+    },
+    {
+      "@type": "ItemList",
+      "name": "Native ARM64 Android IDEs by Yhoanes",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "url": "https://yhoanes.github.io/antigravity-android/",
+          "name": "Antigravity for Android"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "url": "https://yhoanes.github.io/opencode-android/",
+          "name": "OpenCode for Android"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "url": "https://yhoanes.github.io/claude-android/",
+          "name": "Claude Code for Android"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "url": "https://yhoanes.github.io/codex-android/",
+          "name": "Codex for Android"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "url": "https://yhoanes.github.io/deepseek-android/",
+          "name": "DeepSeek for Android"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "url": "https://yhoanes.github.io/zcode-android/",
+          "name": "ZCode for Android"
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
-
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="https://yhoanes.github.io/">
-        <img src="antigravity-android/assets/logo.png" alt="Yhoanes Engineering" width="32" height="32" />
-        <span>Yhoanes &middot; Systems &amp; AI Engineering</span>
+  <div class="ambient-horizon" aria-hidden="true"></div>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand-mark" href="https://yhoanes.github.io/">
+        <img src="antigravity-android/assets/logo.png" alt="Yhoanes" width="24" height="24" />
+        <span>Yhoanes</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#android-ides">6 ARM64 IDEs</a>
-        <a href="#architecture-matrix">Matrix</a>
-        <a href="#community">Community</a>
-        <a class="nav-social-pill nav-social-pill--discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">
-          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Discord
-        </a>
-        <a class="nav-social-pill" href="https://github.com/Yhoanes" target="_blank" rel="noopener">
-          <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub
-        </a>
+      <nav class="topbar-suite" aria-label="Android ARM64 Suite">
+        <a class="topbar-link" href="https://yhoanes.github.io/" aria-current="page">Overview</a>
+        <a class="topbar-link" href="antigravity-android/">Antigravity</a>
+        <a class="topbar-link" href="opencode-android/">OpenCode</a>
+        <a class="topbar-link" href="claude-android/">Claude</a>
+        <a class="topbar-link" href="codex-android/">Codex</a>
+        <a class="topbar-link" href="deepseek-android/">DeepSeek</a>
+        <a class="topbar-link" href="zcode-android/">ZCode</a>
       </nav>
-    </div>
-    <div class="suite-bar">
-      <div class="container suite-bar-inner" aria-label="Android ARM64 IDE Suite">
-        <span class="suite-label">ARM64 Suite:</span>
-        <a class="suite-pill" href="https://yhoanes.github.io/" aria-current="page">Overview</a>
-        <a class="suite-pill" href="antigravity-android/">
-          <img src="antigravity-android/assets/logo.png" alt="" width="18" height="18" />
-          Antigravity
-        </a>
-        <a class="suite-pill" href="opencode-android/">
-          <img src="opencode-android/assets/logo.png" alt="" width="18" height="18" />
-          OpenCode
-        </a>
-        <a class="suite-pill" href="claude-android/">
-          <img src="claude-android/assets/logo.png" alt="" width="18" height="18" />
-          Claude Code
-        </a>
-        <a class="suite-pill" href="codex-android/">
-          <img src="codex-android/assets/logo.png" alt="" width="18" height="18" />
-          Codex
-        </a>
-        <a class="suite-pill" href="deepseek-android/">
-          <img src="deepseek-android/assets/logo.png" alt="" width="18" height="18" />
-          DeepSeek
-        </a>
-        <a class="suite-pill" href="zcode-android/">
-          <img src="zcode-android/assets/logo.png" alt="" width="18" height="18" />
-          ZCode
-        </a>
+      <div class="topbar-actions">
+        <a class="icon-pill icon-pill--discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> <span>Discord</span></a>
+        <a class="icon-pill" href="https://github.com/Yhoanes" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> <span>GitHub</span></a>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="version-pill">
-            <span class="version-dot" aria-hidden="true"></span>
-            <span>Native ARM64 Android Suite &middot; 6 Standalone Agentic IDEs &middot; Zero PRoot</span>
-          </div>
-          <h1>Yhoanes Ander Mendoza Rodriguez</h1>
-          <p class="hero-lead">
-            Software &amp; AI Systems Engineer building bare-metal <strong>Android ARM64 (<code>Bionic</code>)</strong> autonomous coding environments. Creator of standalone native Android APKs for <a href="antigravity-android/"><strong>Google Antigravity</strong></a>, <a href="opencode-android/"><strong>OpenCode</strong></a>, <a href="claude-android/"><strong>Claude Code</strong></a>, <a href="codex-android/"><strong>OpenAI Codex</strong></a>, <a href="deepseek-android/"><strong>DeepSeek Harness Desktop</strong></a>, and <a href="zcode-android/"><strong>ZCode</strong></a> — executing directly via Linux kernel <code>execve()</code> with Rust userspace engines, 15 ARM64 MCP plugins, headless <strong>Blender 5.0 3D</strong>, and <strong>Ghidra 12.1.4</strong>.
-          </p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="#android-ides">
-              Explore All 6 Android IDEs
-            </a>
-            <a class="btn btn-discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">
-              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Join Discord Lab
-            </a>
-            <a class="btn btn-secondary" href="https://github.com/Yhoanes" target="_blank" rel="noopener">
-              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub (@Yhoanes)
-            </a>
-          </div>
-
-          <div class="stats-strip" aria-label="Suite engineering highlights">
-            <div class="stat-chip">
-              <strong>6 Native IDEs</strong>
-              <span>Standalone ARM64 APKs</span>
-            </div>
-            <div class="stat-chip">
-              <strong>15 ARM64 Plugins</strong>
-              <span>Blender 5, Ghidra &amp; ARTEX</span>
-            </div>
-            <div class="stat-chip">
-              <strong>335+ MCP Tools</strong>
-              <span>Pure Rust &amp; Bionic</span>
-            </div>
-            <div class="stat-chip">
-              <strong>1,222 MB/s</strong>
-              <span>Native UFS Storage I/O</span>
-            </div>
-          </div>
-        </div>
-
-        <div>
-          <div class="hero-preview-tabs" role="tablist" aria-label="Switch live 3D Android IDE">
-            <button type="button" class="preview-pill" role="tab" aria-selected="true" data-select-ide="antigravity">
-              <img src="antigravity-android/assets/logo.png" alt="" width="15" height="15" /> Antigravity
-            </button>
-            <button type="button" class="preview-pill" role="tab" aria-selected="false" data-select-ide="opencode">
-              <img src="opencode-android/assets/logo.png" alt="" width="15" height="15" /> OpenCode
-            </button>
-            <button type="button" class="preview-pill" role="tab" aria-selected="false" data-select-ide="claude">
-              <img src="claude-android/assets/logo.png" alt="" width="15" height="15" /> Claude Code
-            </button>
-            <button type="button" class="preview-pill" role="tab" aria-selected="false" data-select-ide="codex">
-              <img src="codex-android/assets/logo.png" alt="" width="15" height="15" /> Codex
-            </button>
-            <button type="button" class="preview-pill" role="tab" aria-selected="false" data-select-ide="deepseek">
-              <img src="deepseek-android/assets/logo.png" alt="" width="15" height="15" /> DeepSeek
-            </button>
-            <button type="button" class="preview-pill" role="tab" aria-selected="false" data-select-ide="zcode">
-              <img src="zcode-android/assets/logo.png" alt="" width="15" height="15" /> ZCode
-            </button>
-          </div>
-
-          <div class="tr-shell">
-            <div id="arm64-3d-stage" aria-label="Interactive 1:1 Product Launch Trailer"></div>
-            <div class="stage-hud-footer">
-              <div class="stage-hud-meta">
-                <strong id="stage-ide-title">Antigravity for Android</strong>
-                <span id="stage-ide-meta">com.agy &middot; 127.0.0.1:45157 &middot; Rust agy-box</span>
-              </div>
-              <a class="btn btn-secondary btn-sm" id="stage-ide-link" href="antigravity-android/">Open Page &rarr;</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Flagship 6 Native ARM64 Android IDEs (Symmetrical 3x2 Studio Grid) -->
-    <section class="section" id="android-ides">
+    <!-- Centered Spacious Editorial Hero + Seamless Landscape Workspace -->
+    <section class="hero-editorial">
       <div class="container">
-        <h2>Native ARM64 Android Agentic IDE Suite</h2>
-        <p class="section-intro">
-          Six self-contained Android APKs engineered from the ground up to eliminate <code>PRoot</code>, <code>QEMU</code>, Electron bloat, and external Termux dependencies. Each IDE runs inside its own isolated Bionic Linux userspace with direct kernel <code>execve()</code>, Gradle-free deterministic builds, RSA-4096 OTA updates, and 1-tap native ARM64 Rust MCP plugins.
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>Native ARM64 Android Suite &middot; Zero PRoot</span>
+        </div>
+        <h1>Autonomous coding IDEs, native on Android silicon.</h1>
+        <p class="hero-sub">
+          Engineered by <strong>Yhoanes</strong>. Six standalone Bionic APKs executing directly via Linux kernel <code>execve()</code> with Rust userspace engines and 15 native ARM64 MCP toolchains.
         </p>
+        <div class="hero-ctas">
+          <a class="btn btn-light" href="#suite">Explore the Suite</a>
+          <a class="btn btn-blurple" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Join Discord</a>
+          <a class="btn btn-dark" href="https://github.com/Yhoanes" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> @Yhoanes</a>
+        </div>
 
-        <div class="ide-suite-grid">
-          <!-- 1. Antigravity for Android -->
-          <article class="ide-card">
+        <div class="seamless-stage-wrap">
+          <div class="ide-dock" role="tablist" aria-label="Select workspace">
+            <button type="button" class="dock-item" role="tab" aria-selected="true" data-ws-select="antigravity"><img src="antigravity-android/assets/logo.png" alt="" /> Antigravity</button>
+            <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="opencode"><img src="opencode-android/assets/logo.png" alt="" /> OpenCode</button>
+            <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="claude"><img src="claude-android/assets/logo.png" alt="" /> Claude Code</button>
+            <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="codex"><img src="codex-android/assets/logo.png" alt="" /> Codex</button>
+            <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="deepseek"><img src="deepseek-android/assets/logo.png" alt="" /> DeepSeek</button>
+            <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="zcode"><img src="zcode-android/assets/logo.png" alt="" /> ZCode</button>
+          </div>
+
+          <div id="seamless-workspace" class="landscape-canvas"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Borderless Architectural Numbers -->
+    <div class="container">
+      <div class="metrics-band">
+        <div class="metric-cell">
+          <div class="metric-num">6 IDEs</div>
+          <div class="metric-label">Standalone side-by-side ARM64 APKs</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-num">1,222 MB/s</div>
+          <div class="metric-label">Sequential UFS read throughput</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-num">15 Plugins</div>
+          <div class="metric-label">Blender 5, Ghidra 12.1 &amp; ARTEX</div>
+        </div>
+        <div class="metric-cell">
+          <div class="metric-num">0% PRoot</div>
+          <div class="metric-label">Direct Linux kernel execve()</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Clean Hairline 6-IDE Matrix -->
+    <section class="section-clean" id="suite">
+      <div class="container">
+        <div class="section-head">
+          <h2>Six environments. One bare-metal foundation.</h2>
+          <p class="section-sub">Each IDE runs in an isolated 10-byte Bionic userspace with dedicated loopback ports, RSA-4096 OTA updates, and zero Termux dependency.</p>
+        </div>
+
+        <div class="ide-matrix">
+          <article class="ide-tile">
             <div>
-              <div class="ide-card-head">
-                <div class="ide-identity">
-                  <img src="antigravity-android/assets/logo.png" alt="Antigravity for Android icon" width="48" height="48" />
-                  <div>
-                    <h3><a href="antigravity-android/">Antigravity for Android</a></h3>
-                    <span class="ide-submeta">com.agy &middot; Android 7.0+ ARM64 &middot; Google Antigravity IDE</span>
-                  </div>
-                </div>
-                <span class="release-tag" data-release-badge="Yhoanes/antigravity-android">v2.36.1</span>
+              <div class="ide-tile-top">
+                <img class="ide-tile-icon" src="antigravity-android/assets/logo.png" alt="Antigravity" width="36" height="36" />
+                <span class="ide-ver" data-release-badge="Yhoanes/antigravity-android">v2.36.1</span>
               </div>
-              <p class="ide-desc">
-                Standalone <strong>Google Antigravity</strong> autonomous coding IDE and two-tier ARM64 binary reverse-engineering suite. Binary-patched <code>liblanguage_server.so</code>, single-binary Rust <code>agy-box</code> (<code>398</code> zero-shell bridges), Gemini 4 / Claude 5.5, Live Voice WebRTC, and the fused 15-plugin <em>Built for Android</em> OTA Marketplace.
-              </p>
-              <div class="tag-row">
-                <span class="tech-tag">Rust agy-box</span>
-                <span class="tech-tag">Gemini 4 &amp; Claude 5.5</span>
-                <span class="tech-tag">335 MCP + Ghidra 12.1.4</span>
-                <span class="tech-tag">Live Voice WebRTC</span>
-              </div>
+              <h3><a href="antigravity-android/">Antigravity</a></h3>
+              <p>Google Antigravity IDE with Rust <code>agy-box</code>, Gemini 4 / Claude 5.5, WebRTC Live Voice, and headless Ghidra 12.1.4.</p>
             </div>
-            <a class="app-ui-preview app-ui-agy" style="background:#060608;" href="antigravity-android/" aria-label="Antigravity 1:1 UI">
-              <div class="aui-top"><span style="color:#f4f4f5;font-weight:600;">Antigravity App &nbsp;◫ &nbsp;⌕</span><span>⋮</span></div>
-              <div style="text-align:center;padding:8px 0 4px;color:#f4f4f5;font-weight:500;font-size:0.84rem;">Good to see you, Yhoanes. What's next?</div>
-              <div class="aui-card" style="background:#14151a;border-color:#23252d;">
-                <span style="color:#71717a;">Ask anything, @ to mention, / for actions</span>
-                <div style="display:flex;justify-content:space-between;color:#a1a1aa;font-size:0.69rem;margin-top:3px;"><span>+ &nbsp;Gemini 4 Carbon High &and;</span><span style="color:#fff;">👁 Request Review &middot; ılı</span></div>
-              </div>
-            </a>
-            <div class="ide-actions">
-              <a class="btn btn-primary btn-sm" href="antigravity-android/">Explore Docs</a>
-              <a class="btn btn-secondary btn-sm" data-release-dl="Yhoanes/antigravity-android" href="https://github.com/Yhoanes/antigravity-android/releases/latest">Download APK</a>
-              <a class="btn btn-ghost btn-sm" href="https://github.com/Yhoanes/antigravity-android">GitHub</a>
+            <div class="ide-tile-foot">
+              <a class="link-arrow" href="antigravity-android/">Explore <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+              <a class="link-muted" data-release-dl="Yhoanes/antigravity-android" href="https://github.com/Yhoanes/antigravity-android/releases/latest">Download APK</a>
             </div>
           </article>
 
-          <!-- 2. OpenCode for Android -->
-          <article class="ide-card ide-card--opencode">
+          <article class="ide-tile">
             <div>
-              <div class="ide-card-head">
-                <div class="ide-identity">
-                  <img src="opencode-android/assets/logo.png" alt="OpenCode for Android icon" width="48" height="48" />
-                  <div>
-                    <h3><a href="opencode-android/">OpenCode for Android</a></h3>
-                    <span class="ide-submeta">com.oc.ide &middot; Pure Bionic /system/bin/linker64</span>
-                  </div>
-                </div>
-                <span class="release-tag" data-release-badge="Yhoanes/opencode-android">v2.4.2-r1</span>
+              <div class="ide-tile-top">
+                <img class="ide-tile-icon" src="opencode-android/assets/logo.png" alt="OpenCode" width="36" height="36" />
+                <span class="ide-ver" data-release-badge="Yhoanes/opencode-android">v2.4.2-r1</span>
               </div>
-              <p class="ide-desc">
-                100% Pure Android Bionic <strong>OpenCode</strong> autonomous IDE with zero Glibc shim. Features <code>&lt; 200 ms</code> <code>CookieManager</code> session pairing, 75+ AI providers, persistent Rust <code>opencode-pty v8</code> + <code>oc-box</code>, and native hot-reloading <em>Settings &rarr; Extensions &rarr; Plugins</em>.
-              </p>
-              <div class="tag-row">
-                <span class="tech-tag">Pure Bionic ELF</span>
-                <span class="tech-tag">75+ AI Providers</span>
-                <span class="tech-tag">opencode-pty v8 + oc-box</span>
-                <span class="tech-tag">Hot-Reload Extensions</span>
-              </div>
+              <h3><a href="opencode-android/">OpenCode</a></h3>
+              <p>100% Pure Android Bionic <code>/system/bin/linker64</code> engine with zero Glibc shim, 75+ AI providers, and <code>opencode-pty v8</code>.</p>
             </div>
-            <a class="app-ui-preview app-ui-oc" style="background:#121214;" href="opencode-android/" aria-label="OpenCode 1:1 UI">
-              <div class="aui-top"><span style="color:#f4f4f5;"><strong>Sesión</strong> &nbsp;|&nbsp; <span style="color:#71717a;">Cambios &nbsp;|&nbsp; More...</span></span><span>com.oc.ide</span></div>
-              <div class="aui-card" style="background:#1b1b1e;border-color:#27272b;">
-                <span style="color:#f4f4f5;">📱 Android nativo ARM64, con libc Bionic (sin PRoot)</span>
-                <span style="color:#a1a1aa;">Pregunta lo que quieras, / para comandos...</span>
-              </div>
-              <div class="aui-composer" style="border-radius:8px;"><span>Build &or; &nbsp;GLM-5.3-Flash Free &or; &nbsp;Max &or;</span><span style="background:#71717a;color:#09090b;padding:2px 8px;border-radius:5px;font-weight:700;">Enviar &uarr;</span></div>
-            </a>
-            <div class="ide-actions">
-              <a class="btn btn-primary btn-sm" href="opencode-android/">Explore Page</a>
-              <a class="btn btn-secondary btn-sm" data-release-dl="Yhoanes/opencode-android" href="https://github.com/Yhoanes/opencode-android/releases/latest">Download APK</a>
-              <a class="btn btn-ghost btn-sm" href="https://github.com/Yhoanes/opencode-android">GitHub</a>
+            <div class="ide-tile-foot">
+              <a class="link-arrow" href="opencode-android/">Explore <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+              <a class="link-muted" data-release-dl="Yhoanes/opencode-android" href="https://github.com/Yhoanes/opencode-android/releases/latest">Download APK</a>
             </div>
           </article>
 
-          <!-- 3. Claude Code for Android -->
-          <article class="ide-card ide-card--claude">
+          <article class="ide-tile">
             <div>
-              <div class="ide-card-head">
-                <div class="ide-identity">
-                  <img src="claude-android/assets/logo.png" alt="Claude Code for Android icon" width="48" height="48" />
-                  <div>
-                    <h3><a href="claude-android/">Claude Code for Android</a></h3>
-                    <span class="ide-submeta">com.cc.ide &middot; Anthropic Full-Editor UI</span>
-                  </div>
-                </div>
-                <span class="release-tag" data-release-badge="Yhoanes/claude-android">v2.1.331-r2</span>
+              <div class="ide-tile-top">
+                <img class="ide-tile-icon" src="claude-android/assets/logo.png" alt="Claude Code" width="36" height="36" />
+                <span class="ide-ver" data-release-badge="Yhoanes/claude-android">v2.1.331-r2</span>
               </div>
-              <p class="ide-desc">
-                Anthropic's authentic <strong>Claude Code Full-Editor UI</strong> and native ARM64 <code>claude.elf</code> engine on Android. Includes Claude.ai OAuth + hardware-backed <code>AndroidKeyStore AES-256-GCM</code> secret vault, multi-project SAF sidebar, docked <code>xterm.js</code> PTY terminal, native voice dictation, and 1-tap ARM64 Plugins &amp; Skills Hubs.
-              </p>
-              <div class="tag-row">
-                <span class="tech-tag">Official Full-Editor UI</span>
-                <span class="tech-tag">Keystore AES-256-GCM</span>
-                <span class="tech-tag">Docked PTY + cc-box</span>
-                <span class="tech-tag">Skills &amp; MCP Hub</span>
-              </div>
+              <h3><a href="claude-android/">Claude Code</a></h3>
+              <p>Official Anthropic Full-Editor UI with hardware <code>AndroidKeyStore AES-256-GCM</code> vault, docked PTY, and Skills Hub.</p>
             </div>
-            <a class="app-ui-preview app-ui-cc" style="background:#191918;" href="claude-android/" aria-label="Claude Code 1:1 UI">
-              <div class="aui-top"><span style="color:#e7e5e4;">◫ Modelo y entorno de ejecución</span><span style="color:#a8a29e;">&gt;_</span></div>
-              <div class="aui-card" style="background:#131312;border-color:#2c2b29;">
-                <span><strong style="color:#4ade80;">● Bash</strong> Check Craft Anything &amp; Ghidra install</span>
-                <span style="color:#a8a29e;">OUT /data/user/0/com.cc.ide/files/usr/bin/craft-plus</span>
-              </div>
-              <div class="aui-composer" style="border-radius:9px;background:#1f1e1c;border:1.5px solid #8a4f34;"><span>+ &nbsp;[/] &nbsp;Opus 5.5 Medium</span><span style="color:#e7e5e4;">✋ Manual &uarr;</span></div>
-            </a>
-            <div class="ide-actions">
-              <a class="btn btn-primary btn-sm" href="claude-android/">Explore Page</a>
-              <a class="btn btn-secondary btn-sm" data-release-dl="Yhoanes/claude-android" href="https://github.com/Yhoanes/claude-android/releases/latest">Download APK</a>
-              <a class="btn btn-ghost btn-sm" href="https://github.com/Yhoanes/claude-android">GitHub</a>
+            <div class="ide-tile-foot">
+              <a class="link-arrow" href="claude-android/">Explore <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+              <a class="link-muted" data-release-dl="Yhoanes/claude-android" href="https://github.com/Yhoanes/claude-android/releases/latest">Download APK</a>
             </div>
           </article>
 
-          <!-- 4. Codex for Android -->
-          <article class="ide-card ide-card--codex">
+          <article class="ide-tile">
             <div>
-              <div class="ide-card-head">
-                <div class="ide-identity">
-                  <img src="codex-android/assets/logo.png" alt="Codex for Android icon" width="48" height="48" />
-                  <div>
-                    <h3><a href="codex-android/">Codex for Android</a></h3>
-                    <span class="ide-submeta">com.ce.ide &middot; OpenAI Codex UI + Static ARM64 CLI</span>
-                  </div>
-                </div>
-                <span class="release-tag" data-release-badge="Yhoanes/codex-android">v26.51120.1-r2</span>
+              <div class="ide-tile-top">
+                <img class="ide-tile-icon" src="codex-android/assets/logo.png" alt="Codex" width="36" height="36" />
+                <span class="ide-ver" data-release-badge="Yhoanes/codex-android">v26.51120.1-r2</span>
               </div>
-              <p class="ide-desc">
-                OpenAI's official <strong>Codex Extension UI</strong> paired with static ARM64 <code>codex.elf</code> &amp; <code>codex-code-mode-host</code>. Serves 15,350 modules in <code>&lt; 2 ms</code> from an <code>O(1) webview-bundle.pak</code>, runs GPT-6 Astra / Sol Code Mode MCP cells in <code>~30 ms</code>, and integrates an inline mobile workspace switcher.
-              </p>
-              <div class="tag-row">
-                <span class="tech-tag">GPT-6.1 / GPT-6 Astra</span>
-                <span class="tech-tag">Code Mode (~30 ms MCP)</span>
-                <span class="tech-tag">O(1) webview-bundle.pak</span>
-                <span class="tech-tag">HMAC Loopback Security</span>
-              </div>
+              <h3><a href="codex-android/">Codex</a></h3>
+              <p>OpenAI Codex UI paired with static ARM64 Code Mode (<code>~28 ms</code> MCP) and an <code>O(1) webview-bundle.pak</code> archive.</p>
             </div>
-            <a class="app-ui-preview app-ui-ce" style="background:#0e0e10;" href="codex-android/" aria-label="Codex 1:1 UI">
-              <div class="aui-top"><span style="color:#d4d4d8;">💻 Trabajar localmente</span><span style="color:#a1a1aa;">↺ &nbsp;⚙ &nbsp;✎</span></div>
-              <div class="aui-card" style="background:#19191d;border-color:#2c2c32;">
-                <span style="color:#f4f4f5;">✓ <strong>GPT-6 Astra</strong> &middot; 335 herramientas ARM64 activas</span>
-                <span style="color:#71717a;">Dime qué quieres hacer</span>
-              </div>
-              <div class="aui-composer"><span>+ &nbsp;▢ workspace &or; &nbsp;<em style="font-style:normal;color:#fb923c;">① Acceso completo</em></span><span style="color:#f4f4f5;">GPT-6 Astra &or;</span></div>
-            </a>
-            <div class="ide-actions">
-              <a class="btn btn-primary btn-sm" href="codex-android/">Explore Page</a>
-              <a class="btn btn-secondary btn-sm" data-release-dl="Yhoanes/codex-android" href="https://github.com/Yhoanes/codex-android/releases/latest">Download APK</a>
-              <a class="btn btn-ghost btn-sm" href="https://github.com/Yhoanes/codex-android">GitHub</a>
+            <div class="ide-tile-foot">
+              <a class="link-arrow" href="codex-android/">Explore <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+              <a class="link-muted" data-release-dl="Yhoanes/codex-android" href="https://github.com/Yhoanes/codex-android/releases/latest">Download APK</a>
             </div>
           </article>
 
-          <!-- 5. DeepSeek for Android -->
-          <article class="ide-card ide-card--deepseek">
+          <article class="ide-tile">
             <div>
-              <div class="ide-card-head">
-                <div class="ide-identity">
-                  <img src="deepseek-android/assets/logo.png" alt="DeepSeek for Android icon" width="48" height="48" />
-                  <div>
-                    <h3><a href="deepseek-android/">DeepSeek for Android</a></h3>
-                    <span class="ide-submeta">com.ds.ide &middot; DeepSeek Harness Desktop (@deepseek-ai/dsh)</span>
-                  </div>
-                </div>
-                <span class="release-tag" data-release-badge="Yhoanes/deepseek-android">v0.2.2-r4</span>
+              <div class="ide-tile-top">
+                <img class="ide-tile-icon" src="deepseek-android/assets/logo.png" alt="DeepSeek" width="36" height="36" />
+                <span class="ide-ver" data-release-badge="Yhoanes/deepseek-android">v0.2.2-r4</span>
               </div>
-              <p class="ide-desc">
-                Desktop-identical <strong>DeepSeek Harness Desktop</strong> autonomous IDE in a self-contained APK. Cold-extracts via a native Rust + Zstandard <code>mmap</code> JNI engine (<code>libds_bootstrap.so</code>) in <code>~2.5s</code>, supports PKCE OAuth, offline SenseVoice speech, Cordis Creator mode, and 15 ARM64 plugins.
-              </p>
-              <div class="tag-row">
-                <span class="tech-tag">Rust Zstd ~2.5s Boot</span>
-                <span class="tech-tag">@deepseek-ai/dsh Desktop</span>
-                <span class="tech-tag">Cordis HMR Plugins</span>
-                <span class="tech-tag">SenseVoice Offline STT</span>
-              </div>
+              <h3><a href="deepseek-android/">DeepSeek</a></h3>
+              <p>Authentic <code>@deepseek-ai/dsh</code> desktop workspace with a <code>2.46s</code> Rust Zstandard JNI bootstrap and Cordis HMR.</p>
             </div>
-            <a class="app-ui-preview app-ui-ds" style="background:#141416;border-color:#2c2e35;" href="deepseek-android/" aria-label="DeepSeek 1:1 UI">
-              <div style="text-align:center;padding:4px 0 2px;color:#fff;font-weight:600;font-size:0.84rem;">🐋 Hacia lo desconocido <span class="aui-pill" style="color:#93c5fd;background:rgba(77,107,254,0.2);">Vista previa</span></div>
-              <div style="font-size:0.7rem;color:#d4d4d8;">📁 Documents &or; &nbsp;&nbsp;♺ Modo estándar &or;</div>
-              <div class="aui-card" style="background:#222327;border-color:#2f3137;">
-                <span style="color:#a1a1aa;">Describe lo que quieres construir, / comandos...</span>
-                <div style="display:flex;justify-content:space-between;margin-top:3px;"><span>+ &nbsp;🛡 Acceso completo &or;</span><span style="color:#93c5fd;">DeepSeek-V4.1 High &uarr;</span></div>
-              </div>
-            </a>
-            <div class="ide-actions">
-              <a class="btn btn-primary btn-sm" href="deepseek-android/">Explore Page</a>
-              <a class="btn btn-secondary btn-sm" data-release-dl="Yhoanes/deepseek-android" href="https://github.com/Yhoanes/deepseek-android/releases/latest">Download APK</a>
-              <a class="btn btn-ghost btn-sm" href="https://github.com/Yhoanes/deepseek-android">GitHub</a>
+            <div class="ide-tile-foot">
+              <a class="link-arrow" href="deepseek-android/">Explore <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+              <a class="link-muted" data-release-dl="Yhoanes/deepseek-android" href="https://github.com/Yhoanes/deepseek-android/releases/latest">Download APK</a>
             </div>
           </article>
 
-          <!-- 6. ZCode for Android -->
-          <article class="ide-card ide-card--zcode">
+          <article class="ide-tile">
             <div>
-              <div class="ide-card-head">
-                <div class="ide-identity">
-                  <img src="zcode-android/assets/logo.png" alt="ZCode for Android icon" width="48" height="48" />
-                  <div>
-                    <h3><a href="zcode-android/">ZCode for Android</a></h3>
-                    <span class="ide-submeta">com.zc.ide &middot; ZCode v4.0 (React 19 + Hono + @zcode/cli)</span>
-                  </div>
-                </div>
-                <span class="release-tag" data-release-badge="Yhoanes/zcode-android">v4.0.0-r1</span>
+              <div class="ide-tile-top">
+                <img class="ide-tile-icon" src="zcode-android/assets/logo.png" alt="ZCode" width="36" height="36" />
+                <span class="ide-ver" data-release-badge="Yhoanes/zcode-android">v4.0.0-r1</span>
               </div>
-              <p class="ide-desc">
-                Standalone <strong>ZCode v4.0</strong> autonomous coding agent IDE in an <code>~84 MB</code> APK. Replaces desktop <code>libsecret</code> with hardware <code>AndroidKeyStore AES-256-GCM</code>, boots in <code>~2.5s</code> via Rust Zstandard JNI (<code>libzc_bootstrap.so</code>), and syncs live against the 15-plugin GitHub ARM64 Marketplace with Pure Black OLED mode.
-              </p>
-              <div class="tag-row">
-                <span class="tech-tag">GLM-5.4 &amp; BYOK</span>
-                <span class="tech-tag">Keystore AES-256-GCM</span>
-                <span class="tech-tag">Pure Black OLED</span>
-                <span class="tech-tag">Live GitHub Marketplace</span>
-              </div>
+              <h3><a href="zcode-android/">ZCode</a></h3>
+              <p>ZCode v4.0 (React 19 + Hono) with hardware Keystore secret sealing, Pure Black OLED mode, and live GitHub plugin sync.</p>
             </div>
-            <a class="app-ui-preview app-ui-zc" style="background:#141415;border-color:#2a2a2f;" href="zcode-android/" aria-label="ZCode 1:1 UI">
-              <div style="text-align:center;padding:3px 0 1px;color:#fff;font-weight:600;font-size:0.84rem;">Morning, ready when you are</div>
-              <div class="aui-card" style="background:#232326;border-color:#2e2e33;">
-                <span style="color:#d4d4d8;font-size:0.69rem;">📁 Select project &or;</span>
-                <span style="color:#a1a1aa;">Ask ZCode anything, @ to add context...</span>
-                <div style="display:flex;justify-content:space-between;margin-top:2px;"><span>+ &nbsp;✋ Ask before changes &or;</span><span style="color:#e4e4e7;">GLM-5.4 High &uarr;</span></div>
-              </div>
-            </a>
-            <div class="ide-actions">
-              <a class="btn btn-primary btn-sm" href="zcode-android/">Explore Page</a>
-              <a class="btn btn-secondary btn-sm" data-release-dl="Yhoanes/zcode-android" href="https://github.com/Yhoanes/zcode-android/releases/latest">Download APK</a>
-              <a class="btn btn-ghost btn-sm" href="https://github.com/Yhoanes/zcode-android">GitHub</a>
+            <div class="ide-tile-foot">
+              <a class="link-arrow" href="zcode-android/">Explore <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+              <a class="link-muted" data-release-dl="Yhoanes/zcode-android" href="https://github.com/Yhoanes/zcode-android/releases/latest">Download APK</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Architecture Comparison Matrix across all 6 IDEs -->
-    <section class="section" id="architecture-matrix">
+    <!-- Seamless Animated SVG Architecture Pipeline -->
+    <section class="section-clean">
       <div class="container">
-        <h2>Suite engineering &amp; runtime matrix</h2>
-        <p class="section-intro">
-          Every IDE in the suite runs independently side-by-side on unrooted Android devices with dedicated loopback ports, 10-byte Bionic prefix alignment, native Rust userspace accelerators, and shared compatibility with the 15-plugin ARM64 MCP ecosystem.
-        </p>
+        <div class="section-head">
+          <h2>Direct execution pipeline.</h2>
+          <p class="section-sub">Every compiler, binary analyzer, and MCP server runs directly on mobile ARM64 silicon without container translation layers.</p>
+        </div>
 
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Android IDE</th>
-                <th>Package &amp; Port</th>
-                <th>Core Engine &amp; UI</th>
-                <th>Rust Userspace</th>
-                <th>Key Security &amp; Runtime Highlight</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong><a href="antigravity-android/">Antigravity</a></strong></td>
-                <td><code>com.agy</code><br /><code>:45157</code></td>
-                <td>Google Antigravity <code>language_server</code> + Workbench UI</td>
-                <td><code>agy-box</code> (<code>398</code> bridges)</td>
-                <td>Binary-patched <code>seccomp</code> bypass, <code>liblse_compat.so</code> ARMv8.0-A &amp; WebRTC Live Voice</td>
-              </tr>
-              <tr>
-                <td><strong><a href="opencode-android/">OpenCode</a></strong></td>
-                <td><code>com.oc.ide</code><br /><code>:45167</code></td>
-                <td>Pure Bionic <code>opencode serve</code> (<code>/system/bin/linker64</code>)</td>
-                <td><code>oc-box v0.3.0</code> + <code>opencode-pty v8</code></td>
-                <td>Zero Glibc shim, 10-byte prefix parity &amp; <code>&lt; 200 ms</code> <code>CookieManager</code> session pairing</td>
-              </tr>
-              <tr>
-                <td><strong><a href="claude-android/">Claude Code</a></strong></td>
-                <td><code>com.cc.ide</code><br /><code>:45177</code></td>
-                <td>Anthropic Full-Editor UI + native ARM64 <code>claude.elf</code></td>
-                <td><code>cc-box</code> + docked <code>xterm.js</code> PTY</td>
-                <td>Hardware <code>AndroidKeyStore AES-256-GCM</code> secret vault &amp; 256-bit <code>CC_HOST_TOKEN</code></td>
-              </tr>
-              <tr>
-                <td><strong><a href="codex-android/">Codex</a></strong></td>
-                <td><code>com.ce.ide</code><br /><code>:45197</code></td>
-                <td>OpenAI Codex UI + static ARM64 <code>codex.elf</code> &amp; Code Mode</td>
-                <td><code>ce-box</code> + inline SAF bar</td>
-                <td><code>O(1) webview-bundle.pak</code> (<code>&lt; 2 ms</code> for 15.3k modules) &amp; <code>HMAC-SHA256</code> health auth</td>
-              </tr>
-              <tr>
-                <td><strong><a href="deepseek-android/">DeepSeek</a></strong></td>
-                <td><code>com.ds.ide</code><br /><code>:45187</code></td>
-                <td>DeepSeek Harness Desktop (<code>@deepseek-ai/dsh</code>) + Node <code>v24.22.3</code></td>
-                <td><code>ds-box v0.3.1</code> + <code>libds_bootstrap.so</code></td>
-                <td><code>~2.5s</code> Rust <code>mmap</code> Zstd cold bootstrap, PKCE OAuth &amp; Cordis HMR hot-reload</td>
-              </tr>
-              <tr>
-                <td><strong><a href="zcode-android/">ZCode</a></strong></td>
-                <td><code>com.zc.ide</code><br /><code>:45207</code></td>
-                <td>ZCode v4.0 (<code>@zcode/web</code> React 19 + Hono + <code>@zcode/cli</code>)</td>
-                <td><code>zc-box</code> + <code>libzc_bootstrap.so</code></td>
-                <td>Hardware <code>AndroidKeyStore AES-256-GCM</code> vault, Pure Black OLED &amp; live GitHub catalog sync</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="pipeline-stage">
+          <svg class="pipeline-svg" viewBox="0 0 960 150" fill="none" aria-label="Android ARM64 Direct Execution Architecture">
+            <line x1="250" y1="75" x2="365" y2="75" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+            <line x1="250" y1="75" x2="365" y2="75" stroke="#5e9eff" stroke-width="1.5" class="pulse-trace"/>
+            <line x1="595" y1="75" x2="710" y2="75" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+            <line x1="595" y1="75" x2="710" y2="75" stroke="#34d399" stroke-width="1.5" class="pulse-trace"/>
+
+            <rect x="16" y="28" width="234" height="94" rx="12" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.11)"/>
+            <text x="40" y="66" fill="#f7f8fa" font-family="Inter, sans-serif" font-size="14" font-weight="600">Linux Kernel execve()</text>
+            <text x="40" y="92" fill="#8a929e" font-family="JetBrains Mono, monospace" font-size="11.5">aarch64 · Zero PRoot</text>
+
+            <rect x="365" y="28" width="230" height="94" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(94,158,255,0.4)"/>
+            <text x="389" y="66" fill="#f7f8fa" font-family="Inter, sans-serif" font-size="14" font-weight="600">Rust Bionic Runtime</text>
+            <text x="389" y="92" fill="#8a929e" font-family="JetBrains Mono, monospace" font-size="11.5">agy/oc/cc/ce/ds/zc-box</text>
+
+            <rect x="710" y="28" width="234" height="94" rx="12" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.11)"/>
+            <text x="734" y="66" fill="#f7f8fa" font-family="Inter, sans-serif" font-size="14" font-weight="600">15 Native MCP Engines</text>
+            <text x="734" y="92" fill="#8a929e" font-family="JetBrains Mono, monospace" font-size="11.5">Ghidra · Blender 5 · Godot 4</text>
+          </svg>
         </div>
       </div>
     </section>
 
-    <!-- Ecosystems, Governance & Enterprise Open Source -->
-    <section class="section" id="projects">
+    <!-- Minimalist Hairline Ledger: Plugins & Systems -->
+    <section class="section-clean" id="ecosystem">
       <div class="container">
-        <h2>Plugin ecosystems, AI governance &amp; full-stack systems</h2>
-        <p class="section-intro">
-          Companion ARM64 marketplaces, deterministic agent validation harnesses, real-time NATS pipelines, and enterprise web platforms maintained under <a href="https://github.com/Yhoanes">github.com/Yhoanes</a>.
-        </p>
+        <div class="section-head">
+          <h2>Native ARM64 plugins &amp; systems.</h2>
+          <p class="section-sub">Live OTA toolchains and full-stack platforms maintained under <a href="https://github.com/Yhoanes" style="color:var(--fg);">github.com/Yhoanes</a>.</p>
+        </div>
 
-        <div class="spec-grid">
-          <div class="spec-block">
-            <h3><a href="https://github.com/Yhoanes/antigravity-android-plugins">15-Plugin Native ARM64 MCP Marketplace</a></h3>
-            <p>Live OTA catalog of 15 native ARM64 Rust &amp; Bionic plugins: <strong>AGY Video Studio 3D</strong> (<strong>Blender 5.0 Headless</strong> + <code>h264_mediacodec</code> GPU), <strong>PeakCut Pro Live Clipper</strong>, <strong>Remotion 4.0 Studio</strong>, <strong>Craft Anything + Ghidra 12.1.4</strong> (335 tools), <strong>ARTEX Security Suite</strong> (3 plugins), <strong>CLI-Anything Hub</strong> (103+ CLIs), <strong>Game Studio</strong> (Godot 4), <strong>Unity 6 Studio</strong>, and <strong>AGY ADB Bridge</strong>.</p>
+        <div class="clean-ledger">
+          <div class="ledger-row"><div class="ledger-name">Craft Anything + Ghidra 12.1.4</div><div class="ledger-ver">v0.5.0</div><div class="ledger-desc">335 native Rust MCP binary tools (ELF, PE, Mach-O, DEX, IL2CPP, UF2) plus headless ARM64 Ghidra decompilation.</div></div><div class="ledger-row"><div class="ledger-name">AGY Video Studio 3D</div><div class="ledger-ver">v3.0.2</div><div class="ledger-desc">Bare-metal Blender 5.0.0 Headless (Cycles + OpenImageDenoise) and 60 FPS hardware GPU h264_mediacodec rendering.</div></div><div class="ledger-row"><div class="ledger-name">PeakCut Pro & Remotion 4.0</div><div class="ledger-ver">v1.0.1</div><div class="ledger-desc">Live stream clipping with active-speaker tracking, plus programmatic 60 FPS React/TypeScript video rendering.</div></div><div class="ledger-row"><div class="ledger-name">ARTEX Security Suite</div><div class="ledger-ver">v1.0.0</div><div class="ledger-desc">Dual-Graph SQLite WAL security auditing, SPA RBAC route recon, and Sigma/Suricata/MITRE ATT&CK v16 triage.</div></div><div class="ledger-row"><div class="ledger-name">Game Studio & Unity 6 CLI</div><div class="ledger-ver">v2.0.0</div><div class="ledger-desc">Godot 4.7 Vulkan + C++/Rust GDExtension offline APK builder, plus Unity 6.3 LTS URP and ported official unity-cli.</div></div><div class="ledger-row"><div class="ledger-name">CLI-Anything, ADB & GitHub</div><div class="ledger-ver">v2.1.1</div><div class="ledger-desc">103+ agent-native CLIs, standalone 6-digit wireless ADB (127.0.0.1:5555 uid=2000), 91 GitHub tools & ARM64 Chromium.</div></div>
+          <div class="ledger-row">
+            <div class="ledger-name"><a href="https://github.com/Yhoanes/ai-engineering-harness">AI Engineering Harness</a></div>
+            <div class="ledger-ver">Python · 684 tests</div>
+            <div class="ledger-desc">Deterministic agent governance, JSON-Schema task contracts, RBAC authority matrices, and secret scanning.</div>
           </div>
-
-          <div class="spec-block">
-            <h3><a href="https://github.com/Yhoanes/ai-engineering-harness">AI Engineering Harness</a></h3>
-            <p>Deterministic agent governance, JSON-Schema Task Contracts, RBAC authority matrices, automated secret scanning, and token-budgeted context packing across 18 agent profiles (684 automated tests in Python).</p>
+          <div class="ledger-row">
+            <div class="ledger-name"><a href="https://github.com/Yhoanes/ferreteria-7-hermanos">Ferretería 7 Hermanos ERP</a></div>
+            <div class="ledger-ver">Django 6.0</div>
+            <div class="ledger-desc">Multi-warehouse inventory ledger, RBAC retail POS, PostgreSQL constraints, and automated PDF/Excel reporting.</div>
           </div>
-
-          <div class="spec-block">
-            <h3><a href="https://github.com/Yhoanes/ferreteria-7-hermanos">Ferretería 7 Hermanos ERP</a></h3>
-            <p>Full-stack retail POS and multi-warehouse inventory ERP built with Django 6.0 and PostgreSQL. Transactional stock ledgers, custom RBAC roles, ReportLab PDF receipts, and OpenPyXL analytics.</p>
-          </div>
-
-          <div class="spec-block">
-            <h3><a href="https://github.com/Yhoanes/albion-flip-finder">Albion Online Flip Finder</a></h3>
-            <p>Native Kotlin Android market arbitrage scanner streaming real-time buy/sell orders from the Albion Online Data Project NATS broker across Americas, Europe, and Asia servers.</p>
+          <div class="ledger-row">
+            <div class="ledger-name"><a href="https://github.com/Yhoanes/albion-flip-finder">Albion Online Flip Finder</a></div>
+            <div class="ledger-ver">Kotlin · NATS</div>
+            <div class="ledger-desc">Real-time Android market arbitrage scanner streaming buy/sell orders across Americas, Europe, and Asia.</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Official Discord & GitHub Community Section -->
-    <section class="section" id="community">
+    <!-- Open Community Horizon -->
+    <section class="community-band" id="community">
       <div class="container">
-        <div class="community-card">
-          <div>
-            <div class="community-badge">
-              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
-              <span>Official Community &middot; Yhoanes &middot; ARM64 &amp; AI Lab</span>
-            </div>
-            <h2>Join the Native ARM64 &amp; AI Engineering Lab</h2>
-            <p>
-              Connect directly with <strong>@Yhoanes</strong> and builders running bare-metal Android ARM64 IDEs, Rust MCP servers, Blender 5.0 3D renders, ARTEX security audits, Ghidra 12.1.4 binary analysis, and 120–144 FPS mobile game toolchains. Receive instant automated <code>#releases-ota</code> alerts whenever a new signed APK drops on GitHub.
-            </p>
-            <div class="cta-row" style="margin-bottom: 0;">
-              <a class="btn btn-discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">
-                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Join Discord Server
-              </a>
-              <a class="btn btn-secondary" href="https://github.com/Yhoanes" target="_blank" rel="noopener">
-                <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> Follow @Yhoanes on GitHub
-              </a>
-            </div>
-          </div>
-
-          <div class="channel-preview-box" aria-label="Discord server channels overview">
-            <div class="channel-preview-cat">Start Here &amp; Live OTA</div>
-            <div class="channel-preview-row"><span># 🚀・releases-ota</span><span>7 GitHub Webhooks</span></div>
-            <div class="channel-preview-row"><span># 📦・official-downloads</span><span>6 Signed APKs</span></div>
-            <div class="channel-preview-cat">Android ARM64 IDEs &amp; Studios</div>
-            <div class="channel-preview-row"><span># 🌌・antigravity &middot; 💠・opencode &middot; 💜・zcode</span><span>6 IDE Channels</span></div>
-            <div class="channel-preview-row"><span># 🧡・claude &middot; 💚・codex &middot; 💙・deepseek</span><span>Direct Support</span></div>
-            <div class="channel-preview-row"><span># 🔬・ghidra &middot; 🛡️・artex &middot; 🎬・blender-3d</span><span>15 ARM64 Plugins</span></div>
-            <div class="channel-preview-row"><span># 💬・general-en / 💬・general-es</span><span>Bilingual EN/ES</span></div>
-          </div>
+        <h2>Yhoanes &middot; ARM64 &amp; AI Lab</h2>
+        <p>Join the official engineering community for live GitHub release webhooks, ARM64 plugin releases, and direct support across all six Android IDEs.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-blurple" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Join Discord Community</a>
+          <a class="btn btn-dark" href="https://github.com/Yhoanes" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> Follow on GitHub</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div>
-        &copy; 2026 <strong>Yhoanes Ander Mendoza Rodriguez</strong> (<a href="https://github.com/Yhoanes">@Yhoanes</a>)
-      </div>
-      <div class="footer-links">
-        <a href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">Discord</a> &middot;
-        <a href="https://github.com/Yhoanes" target="_blank" rel="noopener">GitHub</a> &middot;
-        <a href="antigravity-android/">Antigravity</a> &middot;
-        <a href="opencode-android/">OpenCode</a> &middot;
-        <a href="claude-android/">Claude Code</a> &middot;
-        <a href="codex-android/">Codex</a> &middot;
-        <a href="deepseek-android/">DeepSeek</a> &middot;
-        <a href="zcode-android/">ZCode</a> &middot;
-        <a href="llms.txt">llms.txt</a> &middot;
+  <footer class="footer-clean">
+    <div class="container footer-row">
+      <div>&copy; 2026 Yhoanes Ander Mendoza Rodriguez (@Yhoanes)</div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">Discord</a>
+        <a href="https://github.com/Yhoanes" target="_blank" rel="noopener">GitHub</a>
+        <a href="antigravity-android/">Antigravity</a>
+        <a href="opencode-android/">OpenCode</a>
+        <a href="claude-android/">Claude Code</a>
+        <a href="codex-android/">Codex</a>
+        <a href="deepseek-android/">DeepSeek</a>
+        <a href="zcode-android/">ZCode</a>
+        <a href="llms.txt">llms.txt</a>
         <a href="sitemap.xml">Sitemap</a>
-      </div>
+      </nav>
     </div>
   </footer>
-
-  <script type="module" src="js/live-ui.js?v=5"></script>
+  <script type="module" src="js/workspace-motion.js?v=6"></script>
 </body>
 </html>
