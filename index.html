@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 
   <script type="application/ld+json">
   {
@@ -197,20 +197,12 @@
             </button>
           </div>
 
-          <div class="stage-shell">
-            <div class="stage-topbar">
-              <span class="stage-hint">3D WebGL &middot; Drag to Rotate</span>
-              <div class="stage-modes" role="group" aria-label="3D Hardware View Modes">
-                <button type="button" class="stage-mode-btn" data-stage-mode="workspace" aria-pressed="true">Workspace</button>
-                <button type="button" class="stage-mode-btn" data-stage-mode="exploded" aria-pressed="false">Explode ARM64</button>
-                <button type="button" class="stage-mode-btn" data-stage-mode="orbit" aria-pressed="false">360&deg; Orbit</button>
-              </div>
-            </div>
-            <div class="stage-canvas-wrap" id="arm64-3d-stage" aria-label="Interactive 3D Titanium Android device and ARM64 Bionic SoC"></div>
+          <div class="tr-shell">
+            <div id="arm64-3d-stage" aria-label="Interactive 1:1 Product Launch Trailer"></div>
             <div class="stage-hud-footer">
               <div class="stage-hud-meta">
                 <strong id="stage-ide-title">Antigravity for Android</strong>
-                <span id="stage-ide-meta">com.agy &middot; 127.0.0.1:45157 &middot; Rust agy-box &middot; 398 Bridges</span>
+                <span id="stage-ide-meta">com.agy &middot; 127.0.0.1:45157 &middot; Rust agy-box</span>
               </div>
               <a class="btn btn-secondary btn-sm" id="stage-ide-link" href="antigravity-android/">Open Page &rarr;</a>
             </div>
@@ -251,14 +243,13 @@
                 <span class="tech-tag">Live Voice WebRTC</span>
               </div>
             </div>
-            <a class="app-ui-preview app-ui-agy" href="antigravity-android/" aria-label="Antigravity live chat interface">
-              <div class="aui-top"><span>☰ antigravity-android</span><span class="aui-pill" style="color:#60a5fa;">Gemini 4 Carbon ▾</span></div>
-              <div class="aui-bubble-user">Decompile libengine.so &amp; patch ARM64 atomics</div>
-              <div class="aui-card">
-                <span style="color:#34d399;">✓ Triage ELF64 (335 Craft Anything MCP)</span>
-                <span style="color:#34d399;">✓ Ghidra 12.1.4 sleigh decompile (48 ms)</span>
+            <a class="app-ui-preview app-ui-agy" style="background:#060608;" href="antigravity-android/" aria-label="Antigravity 1:1 UI">
+              <div class="aui-top"><span style="color:#f4f4f5;font-weight:600;">Antigravity App &nbsp;◫ &nbsp;⌕</span><span>⋮</span></div>
+              <div style="text-align:center;padding:8px 0 4px;color:#f4f4f5;font-weight:500;font-size:0.84rem;">Good to see you, Yhoanes. What's next?</div>
+              <div class="aui-card" style="background:#14151a;border-color:#23252d;">
+                <span style="color:#71717a;">Ask anything, @ to mention, / for actions</span>
+                <div style="display:flex;justify-content:space-between;color:#a1a1aa;font-size:0.69rem;margin-top:3px;"><span>+ &nbsp;Gemini 4 Carbon High &and;</span><span style="color:#fff;">👁 Request Review &middot; ılı</span></div>
               </div>
-              <div class="aui-composer"><span>🎙️ Live Voice WebRTC active…</span><span class="aui-voice-bars"><i></i><i></i><i></i><i></i></span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="antigravity-android/">Explore Docs</a>
@@ -290,14 +281,13 @@
                 <span class="tech-tag">Hot-Reload Extensions</span>
               </div>
             </div>
-            <a class="app-ui-preview app-ui-oc" href="opencode-android/" aria-label="OpenCode diff and chat interface">
-              <div class="aui-top"><span>DIFF src/bionic_exec.rs</span><span class="aui-pill" style="color:#38bdf8;">75+ Providers</span></div>
-              <div class="aui-card">
-                <span class="aui-diff-del">- Command::new("proot-distro")</span>
-                <span class="aui-diff-add">+ execve("/system/bin/linker64", args)</span>
-                <span style="color:#94a3b8;">  opencode-pty v8 ring (2 MiB) &middot; 15 MCP ON</span>
+            <a class="app-ui-preview app-ui-oc" style="background:#121214;" href="opencode-android/" aria-label="OpenCode 1:1 UI">
+              <div class="aui-top"><span style="color:#f4f4f5;"><strong>Sesión</strong> &nbsp;|&nbsp; <span style="color:#71717a;">Cambios &nbsp;|&nbsp; More...</span></span><span>com.oc.ide</span></div>
+              <div class="aui-card" style="background:#1b1b1e;border-color:#27272b;">
+                <span style="color:#f4f4f5;">📱 Android nativo ARM64, con libc Bionic (sin PRoot)</span>
+                <span style="color:#a1a1aa;">Pregunta lo que quieras, / para comandos...</span>
               </div>
-              <div class="aui-composer"><span>[Tab: Plan/Build] Type a prompt…</span><span class="aui-send">&uarr;</span></div>
+              <div class="aui-composer" style="border-radius:8px;"><span>Build &or; &nbsp;GLM-5.3-Flash Free &or; &nbsp;Max &or;</span><span style="background:#71717a;color:#09090b;padding:2px 8px;border-radius:5px;font-weight:700;">Enviar &uarr;</span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="opencode-android/">Explore Page</a>
@@ -329,14 +319,13 @@
                 <span class="tech-tag">Skills &amp; MCP Hub</span>
               </div>
             </div>
-            <a class="app-ui-preview app-ui-cc" href="claude-android/" aria-label="Claude Code warm Full-Editor chat interface">
-              <div class="aui-top"><span style="color:#faf9f5;">✻ How can I help, Yhoanes?</span><span class="aui-pill" style="color:#e07a5f;">Keystore GCM</span></div>
-              <div class="aui-card" style="background:#1e1d1b; border-color:rgba(217,119,87,0.35);">
-                <span style="color:#e07a5f;">✻ Thinking deeply…</span>
-                <span style="color:#d6d3d1;">● Bash(cargo build --release) &rarr; 3.14s</span>
-                <span style="color:#a8a29e;">TERMINAL &middot; Esc | Tab | Ctrl+C | bash</span>
+            <a class="app-ui-preview app-ui-cc" style="background:#191918;" href="claude-android/" aria-label="Claude Code 1:1 UI">
+              <div class="aui-top"><span style="color:#e7e5e4;">◫ Modelo y entorno de ejecución</span><span style="color:#a8a29e;">&gt;_</span></div>
+              <div class="aui-card" style="background:#131312;border-color:#2c2b29;">
+                <span><strong style="color:#4ade80;">● Bash</strong> Check Craft Anything &amp; Ghidra install</span>
+                <span style="color:#a8a29e;">OUT /data/user/0/com.cc.ide/files/usr/bin/craft-plus</span>
               </div>
-              <div class="aui-composer" style="border-color:rgba(217,119,87,0.5);"><span>Claude Opus 5.5 ▾ &middot; Reply or 🎙️…</span><span class="aui-send">&uarr;</span></div>
+              <div class="aui-composer" style="border-radius:9px;background:#1f1e1c;border:1.5px solid #8a4f34;"><span>+ &nbsp;[/] &nbsp;Opus 5.5 Medium</span><span style="color:#e7e5e4;">✋ Manual &uarr;</span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="claude-android/">Explore Page</a>
@@ -368,13 +357,13 @@
                 <span class="tech-tag">HMAC Loopback Security</span>
               </div>
             </div>
-            <a class="app-ui-preview app-ui-ce" href="codex-android/" aria-label="OpenAI Codex inline composer interface">
-              <div class="aui-top"><span style="color:#ffffff;">GPT-6 Astra &middot; Code Mode</span><span class="aui-pill" style="color:#34d399;">pak: 1.4 ms</span></div>
-              <div class="aui-card">
-                <span style="color:#2dd4bf;">⚡ grpc+stdio:// craft.target_open (28 ms)</span>
-                <span>Updated 4 files <strong style="color:#34d399;">+214</strong> <strong style="color:#f87171;">-19</strong></span>
+            <a class="app-ui-preview app-ui-ce" style="background:#0e0e10;" href="codex-android/" aria-label="Codex 1:1 UI">
+              <div class="aui-top"><span style="color:#d4d4d8;">💻 Trabajar localmente</span><span style="color:#a1a1aa;">↺ &nbsp;⚙ &nbsp;✎</span></div>
+              <div class="aui-card" style="background:#19191d;border-color:#2c2c32;">
+                <span style="color:#f4f4f5;">✓ <strong>GPT-6 Astra</strong> &middot; 335 herramientas ARM64 activas</span>
+                <span style="color:#71717a;">Dime qué quieres hacer</span>
               </div>
-              <div class="aui-composer"><span style="color:#fbbf24;">! Full access</span><span style="color:#2dd4bf;">📁 codex-app ▾</span><span class="aui-send">&uarr;</span></div>
+              <div class="aui-composer"><span>+ &nbsp;▢ workspace &or; &nbsp;<em style="font-style:normal;color:#fb923c;">① Acceso completo</em></span><span style="color:#f4f4f5;">GPT-6 Astra &or;</span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="codex-android/">Explore Page</a>
@@ -406,13 +395,13 @@
                 <span class="tech-tag">SenseVoice Offline STT</span>
               </div>
             </div>
-            <a class="app-ui-preview app-ui-ds" href="deepseek-android/" aria-label="DeepSeek Desktop Cordis chat interface">
-              <div class="aui-top"><span style="color:#93c5fd;">🐋 DeepSeek Harness Desktop</span><span class="aui-pill" style="background:#4d6bfe;color:#fff;">Creator &middot; Cordis</span></div>
-              <div class="aui-card" style="background:rgba(16,25,46,0.9);">
-                <span style="color:#6ea8fe;">🧠 DeepThink Reasoning &middot; Goal Mode</span>
-                <span style="color:#34d399;">✓ dsh-hmr mounted 15 ARM64 plugins (2.46s boot)</span>
+            <a class="app-ui-preview app-ui-ds" style="background:#141416;border-color:#2c2e35;" href="deepseek-android/" aria-label="DeepSeek 1:1 UI">
+              <div style="text-align:center;padding:4px 0 2px;color:#fff;font-weight:600;font-size:0.84rem;">🐋 Hacia lo desconocido <span class="aui-pill" style="color:#93c5fd;background:rgba(77,107,254,0.2);">Vista previa</span></div>
+              <div style="font-size:0.7rem;color:#d4d4d8;">📁 Documents &or; &nbsp;&nbsp;♺ Modo estándar &or;</div>
+              <div class="aui-card" style="background:#222327;border-color:#2f3137;">
+                <span style="color:#a1a1aa;">Describe lo que quieres construir, / comandos...</span>
+                <div style="display:flex;justify-content:space-between;margin-top:3px;"><span>+ &nbsp;🛡 Acceso completo &or;</span><span style="color:#93c5fd;">DeepSeek-V4.1 High &uarr;</span></div>
               </div>
-              <div class="aui-composer"><span style="color:#dbeafe;">⚛ DeepThink &middot; 🎙️ SenseVoice STT</span><span class="aui-send" style="color:#fff;">&uarr;</span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="deepseek-android/">Explore Page</a>
@@ -444,13 +433,13 @@
                 <span class="tech-tag">Live GitHub Marketplace</span>
               </div>
             </div>
-            <a class="app-ui-preview app-ui-zc" href="zcode-android/" aria-label="ZCode Pure Black OLED chat approval interface">
-              <div class="aui-top"><span style="color:#ffffff;">ZCode v4.0 &middot; OLED #000000</span><span class="aui-pill" style="color:#c084fc;">glm-5.4 Max</span></div>
-              <div class="aui-card" style="background:#09090d; border-color:rgba(168,85,247,0.5);">
-                <span style="color:#e879f9;">🛡️ Permission Required &middot; ARM64 MCP</span>
-                <div class="aui-btn-row"><span class="aui-btn-allow">✓ Allow &amp; Execute</span><span class="aui-btn-sec">Always Allow</span></div>
+            <a class="app-ui-preview app-ui-zc" style="background:#141415;border-color:#2a2a2f;" href="zcode-android/" aria-label="ZCode 1:1 UI">
+              <div style="text-align:center;padding:3px 0 1px;color:#fff;font-weight:600;font-size:0.84rem;">Morning, ready when you are</div>
+              <div class="aui-card" style="background:#232326;border-color:#2e2e33;">
+                <span style="color:#d4d4d8;font-size:0.69rem;">📁 Select project &or;</span>
+                <span style="color:#a1a1aa;">Ask ZCode anything, @ to add context...</span>
+                <div style="display:flex;justify-content:space-between;margin-top:2px;"><span>+ &nbsp;✋ Ask before changes &or;</span><span style="color:#e4e4e7;">GLM-5.4 High &uarr;</span></div>
               </div>
-              <div class="aui-composer" style="border-color:rgba(168,85,247,0.45);"><span>🟣 glm-5.4 Max ▾ &middot; Autonomous…</span><span class="aui-send" style="color:#fff;">&uarr;</span></div>
             </a>
             <div class="ide-actions">
               <a class="btn btn-primary btn-sm" href="zcode-android/">Explore Page</a>
@@ -620,6 +609,6 @@
     </div>
   </footer>
 
-  <script type="module" src="js/live-ui.js?v=4"></script>
+  <script type="module" src="js/live-ui.js?v=5"></script>
 </body>
 </html>

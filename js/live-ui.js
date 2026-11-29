@@ -1,6 +1,5 @@
-import { mountArm64Stage, IDE_THEMES } from './arm64-stage.js?v=4';
+import { mountProductTrailer, TRAILER_SPECS } from './trailer-engine.js?v=5';
 
-// Rich Interactive Simulation Scenarios for all 6 Subpages (0% JPG screenshots, 100% live vector code & telemetry)
 const SUBPAGE_SCENARIOS = {
   antigravity: [
     {
@@ -8,6 +7,7 @@ const SUBPAGE_SCENARIOS = {
       subtitle: 'Decompiling PE/ELF binaries natively on ARM64 in <50 MB RAM',
       cmd: 'craft-anything-cli --deep mcp && analyzeHeadless $PREFIX/tmp/ghidra Warcraft3.exe -process',
       badge: '335 MCP TOOLS · 0 DOWNLOADS',
+      seek: 0.82,
       metrics: [
         { label: 'Tier-1 Rust Disassembler RAM', val: '38.4 MB', pct: 92 },
         { label: 'ARM64 Sleigh Decompile Throughput', val: '1,420 fn/s', pct: 88 }
@@ -25,6 +25,7 @@ const SUBPAGE_SCENARIOS = {
       subtitle: '398 zero-shell bridges & 4-thread parallel Bionic pkg installer',
       cmd: 'pkg update && pkg install clang rust python nodejs && agy-fix-paths',
       badge: '1,222.17 MB/s SEQ READ',
+      seek: 0.16,
       metrics: [
         { label: 'Sequential UFS 4.0 Read', val: '1,222.17 MB/s', pct: 100 },
         { label: 'Random 4K Write (fsync)', val: '84,395 IOPS', pct: 86 }
@@ -37,26 +38,11 @@ const SUBPAGE_SCENARIOS = {
       ]
     },
     {
-      title: 'Gemini 4 & Multi-Agent Swarm',
-      subtitle: 'Parallel subagents, touch reasoning controls & <1s HTTP/2 stream resume',
-      cmd: 'antigravity --model gemini-4-carbon --effort high --subagents parallel',
-      badge: '<1s STREAM RESUME',
-      metrics: [
-        { label: 'Background gRPC-Web Re-sync', val: '310 ms', pct: 95 },
-        { label: 'Parallel Subagent Threads', val: '4 Active', pct: 84 }
-      ],
-      logs: [
-        '[workbench] Model selected: Gemini 4 Carbon (High Reasoning Effort)',
-        '[orchestrator] Spawned parallel research + code verification subagents',
-        '[ws-resume] MainActivity.onResume -> recycled stale HTTP/2 envelope cleanly',
-        '[ota] RSA-4096 GitHub Release verified -> Shizuku 1-tap upgrade ready'
-      ]
-    },
-    {
       title: 'Blender 5.0 3D & GPU Media Studio',
       subtitle: 'Bare-metal Cycles rendering & hardware h264_mediacodec 60 FPS video',
       cmd: 'blender-headless -b scene.blend -E CYCLES -o //frame_#### -f 1..180',
       badge: 'BLENDER 5.0 + MEDIACODEC GPU',
+      seek: 0.48,
       metrics: [
         { label: 'Hardware h264_mediacodec Encode', val: '60 FPS 1080p', pct: 94 },
         { label: 'Live Built-for-Android Plugins', val: '15 Native', pct: 100 }
@@ -131,7 +117,7 @@ const SUBPAGE_SCENARIOS = {
       ],
       logs: [
         '[claude-serve] Loaded official anthropic.claude-code v2.1.331 Full-Editor',
-        '[theme] Warm Claude Dark (#141413 / #D97757) & thinking blocks active',
+        '[theme] Warm Claude Dark (#191918 / #8a4f34) & thinking blocks active',
         '[diff] Multi-file interactive diff review, plan/auto modes & bookmarks ready',
         '[saf] Multi-project sidebar tracking modified session files in real time'
       ]
@@ -197,7 +183,7 @@ const SUBPAGE_SCENARIOS = {
       ],
       logs: [
         '[engine] Static aarch64 codex.elf + codex-code-mode-host initialized',
-        '[model] Active reasoning model: GPT-6 Astra (Full Access workspace)',
+        '[model] Active reasoning model: GPT-6 Astra Alto (Acceso completo)',
         '[code-mode] Executed JS orchestration cell invoking Craft Anything 335 tools',
         '[mcp] config/mcpServer/reload hot-mounted ADB Bridge & Unity 6 Studio'
       ]
@@ -271,9 +257,9 @@ const SUBPAGE_SCENARIOS = {
   ],
   zcode: [
     {
-      title: 'glm-5.4 Max & React 19 ZCode v4.0',
+      title: 'GLM-5.4 & React 19 ZCode v4.0',
       subtitle: 'Authentic @zcode/web + Hono @zcode/server + @zcode/cli on ARM64',
-      cmd: 'node zcode.cjs serve --port 45207 --model glm-5.4-max',
+      cmd: 'node zcode.cjs serve --port 45207 --model glm-5.4',
       badge: 'ZCODE V4.0 · 84 MB APK',
       metrics: [
         { label: 'Cold Rust Zstd JNI Bootstrap', val: '2.38 sec', pct: 97 },
@@ -282,7 +268,7 @@ const SUBPAGE_SCENARIOS = {
       logs: [
         '[libzc_bootstrap] mmap ZIP_STORED zcode-core.tar.zst -> SHA-256 verified',
         '[server] @zcode/server (Hono + WS RPC) + node:sqlite + node-pty online',
-        '[agent] glm-5.4 Max analyzing ARM64 ELF symbols with interactive tool approval',
+        '[agent] GLM-5.4 inspecting Craft Anything MCP session & approval state',
         '[ui] Pure Black OLED (#000000) synced to Android system status & nav bars'
       ]
     },
@@ -352,9 +338,9 @@ function initScrollReveals() {
   });
 }
 
-function mountInteractiveSimulator(container, ideKey, stageApi) {
+function mountInteractiveSimulator(container, ideKey) {
   const scenarios = SUBPAGE_SCENARIOS[ideKey] || SUBPAGE_SCENARIOS.antigravity;
-  const theme = IDE_THEMES[ideKey] || IDE_THEMES.antigravity;
+  const spec = TRAILER_SPECS[ideKey] || TRAILER_SPECS.antigravity;
   let activeIdx = 0;
   let streamTimer = null;
 
@@ -371,7 +357,7 @@ function mountInteractiveSimulator(container, ideKey, stageApi) {
       <div class="sim-console spotlight-surface" role="region" aria-live="polite">
         <div class="sim-header">
           <div class="sim-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-          <code class="sim-port">${theme.pkg} &middot; ${theme.port}</code>
+          <code class="sim-port">${spec.pkg}</code>
           <span class="sim-badge" id="sim-live-badge"></span>
         </div>
         <div class="sim-cmd-bar">
@@ -442,12 +428,6 @@ function mountInteractiveSimulator(container, ideKey, stageApi) {
 
     pushLine();
     streamTimer = setInterval(pushLine, 210);
-
-    if (stageApi) {
-      if (idx === 1) stageApi.setViewMode('exploded');
-      else if (idx === 2) stageApi.setViewMode('orbit');
-      else stageApi.setViewMode('workspace');
-    }
   }
 
   btns.forEach((b) => {
@@ -461,18 +441,16 @@ function mountInteractiveSimulator(container, ideKey, stageApi) {
 }
 
 function initGitHubReleaseSync() {
-  // 1. Hub multi-repo sync
   const hubBadges = document.querySelectorAll('[data-release-badge]');
   if (hubBadges.length > 0) {
-    const repos = [
+    [
       'Yhoanes/antigravity-android',
       'Yhoanes/opencode-android',
       'Yhoanes/claude-android',
       'Yhoanes/codex-android',
       'Yhoanes/deepseek-android',
       'Yhoanes/zcode-android'
-    ];
-    repos.forEach((repo) => {
+    ].forEach((repo) => {
       fetch(`https://api.github.com/repos/${repo}/releases/latest`)
         .then((r) => (r.ok ? r.json() : null))
         .then((rel) => {
@@ -490,7 +468,6 @@ function initGitHubReleaseSync() {
     });
   }
 
-  // 2. Single subpage APK + SHA-256 sync
   const singleRepo = document.body.getAttribute('data-github-repo');
   if (singleRepo) {
     let currentSha = '';
@@ -510,9 +487,7 @@ function initGitHubReleaseSync() {
         }
         const assets = Array.isArray(release.assets) ? release.assets : [];
         const apk = assets.find((a) => a.name && /\.apk$/i.test(a.name));
-        if (apk && apk.browser_download_url && dlBtn) {
-          dlBtn.href = apk.browser_download_url;
-        }
+        if (apk && apk.browser_download_url && dlBtn) dlBtn.href = apk.browser_download_url;
         if (apk && apk.digest && shaBox && shaCode) {
           currentSha = String(apk.digest).replace(/^sha256:/i, '');
           shaCode.textContent = `SHA-256: ${currentSha}`;
@@ -534,21 +509,10 @@ function initGitHubReleaseSync() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  const stageEl = document.getElementById('arm64-3d-stage');
+  const trailerMount = document.getElementById('arm64-3d-stage');
   const initialIde = document.body.getAttribute('data-ide-key') || 'antigravity';
-  const stageApi = mountArm64Stage(stageEl, { initialIde });
+  const trailerApi = mountProductTrailer(trailerMount, { initialIde });
 
-  // Bind 3D View Mode Switcher Buttons ([Workspace] · [Exploded Silicon] · [360° Orbit])
-  const modeBtns = Array.from(document.querySelectorAll('[data-stage-mode]'));
-  modeBtns.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const m = btn.getAttribute('data-stage-mode');
-      modeBtns.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-      if (stageApi) stageApi.setViewMode(m);
-    });
-  });
-
-  // Bind Hub 6-IDE Switcher Pills
   const ideSwitchBtns = Array.from(document.querySelectorAll('[data-select-ide]'));
   const captionTitle = document.getElementById('stage-ide-title');
   const captionMeta = document.getElementById('stage-ide-meta');
@@ -558,20 +522,19 @@ document.addEventListener('DOMContentLoaded', () => {
     btn.addEventListener('click', () => {
       const key = btn.getAttribute('data-select-ide');
       ideSwitchBtns.forEach((b) => b.setAttribute('aria-selected', String(b === btn)));
-      if (stageApi) stageApi.setIde(key);
-      const t = IDE_THEMES[key];
+      if (trailerApi) trailerApi.setIde(key);
+      const t = TRAILER_SPECS[key];
       if (t) {
         if (captionTitle) captionTitle.textContent = t.fullName;
-        if (captionMeta) captionMeta.textContent = `${t.pkg} · ${t.port} · ${t.engine}`;
+        if (captionMeta) captionMeta.textContent = t.pkg;
         if (captionLink) captionLink.href = t.url;
       }
     });
   });
 
-  // Mount Interactive Live Code Walkthrough Simulator on subpages
   const simContainer = document.getElementById('live-walkthrough-sim');
   if (simContainer) {
-    mountInteractiveSimulator(simContainer, initialIde, stageApi);
+    mountInteractiveSimulator(simContainer, initialIde);
   }
 
   initSpotlightCards();
