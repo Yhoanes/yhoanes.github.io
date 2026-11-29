@@ -979,12 +979,16 @@ h2 {
 
 .ledger-row {
   display: grid;
-  grid-template-columns: 230px 110px 1fr;
+  grid-template-columns: 265px 140px 1fr;
   gap: 20px;
   padding: 16px 4px;
   border-bottom: 1px solid var(--line);
   align-items: baseline;
   font-size: 0.89rem;
+}
+
+.ledger-name a:hover {
+  color: var(--accent);
 }
 
 .ledger-name {
