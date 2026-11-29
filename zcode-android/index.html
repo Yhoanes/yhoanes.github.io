@@ -18,12 +18,12 @@
   <meta property="og:title" content="ZCode for Android — Standalone ZCode v4.0 Autonomous IDE &amp; ARM64 APK" />
   <meta property="og:description" content="Authentic ZCode v4.0 (@zcode/web React 19 + Hono + @zcode/cli) running natively on Android ARM64 by Yhoanes. Keystore AES-256-GCM vault, ~2.5s Rust Zstd bootstrap, Pure Black OLED &amp; 15 ARM64 Plugins." />
   <meta property="og:url" content="https://yhoanes.github.io/zcode-android/" />
-  <meta property="og:image" content="https://yhoanes.github.io/zcode-android/assets/home_workspace.jpg" />
+  <meta property="og:image" content="https://yhoanes.github.io/assets/og-suite.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="ZCode for Android (by Yhoanes)" />
   <meta name="twitter:description" content="Standalone ZCode v4.0 autonomous coding IDE &amp; native ARM64 Android APK — hardware Keystore AES-256-GCM, ~2.5s Rust Zstd boot, GLM-5.4 &amp; live 15-Plugin ARM64 Marketplace." />
-  <meta name="twitter:image" content="https://yhoanes.github.io/zcode-android/assets/home_workspace.jpg" />
+  <meta name="twitter:image" content="https://yhoanes.github.io/assets/og-suite.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -57,7 +57,7 @@
         "downloadUrl": "https://github.com/Yhoanes/zcode-android/releases/latest",
         "installUrl": "https://github.com/Yhoanes/zcode-android/releases/latest",
         "releaseNotes": "https://github.com/Yhoanes/zcode-android/releases",
-        "screenshot": "https://yhoanes.github.io/zcode-android/assets/home_workspace.jpg",
+        "screenshot": "https://yhoanes.github.io/assets/og-suite.png",
         "author": { "@id": "https://yhoanes.github.io/#person" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "description": "Standalone ZCode (zai-org/ZCode v4.0.0) autonomous coding agent IDE and native ARM64 Android APK with hardware AndroidKeyStore AES-256-GCM vault, ~2.5s Rust + Zstandard mmap JNI bootstrap (libzc_bootstrap.so), zc-box Bionic userspace, Pure Black OLED mode, and live GitHub-synced 15-plugin ARM64 Marketplace."
@@ -96,7 +96,7 @@
   }
   </script>
 </head>
-<body>
+<body data-ide-key="zcode" data-github-repo="Yhoanes/zcode-android" data-badge-suffix="ZCode v4.0 ARM64 · Engineered by Yhoanes" style="--active-ide-glow: #a855f7;">
 
   <header class="site-header">
     <div class="container header-inner">
@@ -106,7 +106,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#comparison">Architecture</a>
-        <a href="#walkthrough">Interface</a>
+        <a href="#walkthrough">Live Simulator</a>
         <a href="#plugins">15 ARM64 Plugins</a>
         <a href="#faq">FAQ</a>
         <a href="https://yhoanes.github.io/">All 6 IDEs</a>
@@ -177,13 +177,23 @@
         </div>
 
         <div>
-          <div class="device-frame">
-            <div class="device-screen">
-              <img src="assets/home_workspace.jpg" alt="ZCode for Android autonomous coding workspace on ARM64" width="1800" height="2880" />
+          <div class="stage-shell">
+            <div class="stage-topbar">
+              <span class="stage-hint">3D WebGL &middot; Drag to Rotate</span>
+              <div class="stage-modes" role="group" aria-label="3D Hardware View Modes">
+                <button type="button" class="stage-mode-btn" data-stage-mode="workspace" aria-pressed="true">Workspace</button>
+                <button type="button" class="stage-mode-btn" data-stage-mode="exploded" aria-pressed="false">Explode ARM64</button>
+                <button type="button" class="stage-mode-btn" data-stage-mode="orbit" aria-pressed="false">360&deg; Orbit</button>
+              </div>
             </div>
-            <p class="device-caption">
-              Authentic ZCode v4.0 React 19 workspace running locally on 127.0.0.1:45207 inside Android ARM64.
-            </p>
+            <div class="stage-canvas-wrap" id="arm64-3d-stage" aria-label="Interactive 3D Titanium Android device and ARM64 SoC"></div>
+            <div class="stage-hud-footer">
+              <div class="stage-hud-meta">
+                <strong>Interactive 3D Titanium &amp; ARM64 Bionic Rig</strong>
+                <span>com.zc.ide · 127.0.0.1:45207 · GLM-5.4 + SecretStore</span>
+              </div>
+              <a class="btn btn-ghost btn-sm" href="#walkthrough">Live Console &darr;</a>
+            </div>
           </div>
         </div>
       </div>
@@ -270,78 +280,11 @@
     <!-- Interactive Real Device Walkthrough -->
     <section class="section" id="walkthrough">
       <div class="container">
-        <h2>Real device walkthrough</h2>
+        <h2>Interactive native runtime simulator</h2>
         <p class="section-intro">
-          Captured directly on Android ARM64 hardware running <code>com.zc.ide</code> on loopback port <code>45207</code>.
+          Explore live kernel <code>execve()</code> pipelines, cryptographic memory sealing, and native ARM64 MCP orchestration — synchronized directly with the 3D hardware rig above.
         </p>
-
-        <div class="walkthrough-layout">
-          <div class="tab-list" role="tablist" aria-label="ZCode interface captures">
-            <button class="tab-btn" role="tab" aria-selected="true" aria-controls="zc-panel-home" id="zc-tab-home" type="button">
-              <strong>Autonomous Coding Workspace</strong>
-              <span>Full-width React 19 ZCode v4.0 workspace with integrated PTY &amp; mobile sidebar</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="zc-panel-glm" id="zc-tab-glm" type="button">
-              <strong>glm-5.4 Max Binary Analysis</strong>
-              <span>Autonomous ARM64 binary inspection &amp; structured engineering analysis</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="zc-panel-mcp" id="zc-tab-mcp" type="button">
-              <strong>Interactive MCP Approval</strong>
-              <span>Granular native tool permission prompts &amp; autonomous execution modes</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="zc-panel-mkt" id="zc-tab-mkt" type="button">
-              <strong>Live ARM64 Plugin Marketplace</strong>
-              <span>15 native ARM64 Rust MCP plugins synced live from GitHub with SHA-256 verification</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="zc-panel-oled" id="zc-tab-oled" type="button">
-              <strong>Pure Black OLED &amp; Usage Stats</strong>
-              <span>AMOLED appearance sync, model providers &amp; token activity telemetry</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="zc-panel-sub" id="zc-tab-sub" type="button">
-              <strong>Skills &amp; Subagents Manager</strong>
-              <span>Auto-synced SKILL.md bundles, stdio MCP servers &amp; custom subagents</span>
-            </button>
-          </div>
-
-          <div>
-            <div class="device-frame tab-panel" id="zc-panel-home" role="tabpanel" aria-labelledby="zc-tab-home">
-              <div class="device-screen">
-                <img src="assets/home_workspace.jpg" alt="ZCode for Android home workspace" loading="lazy" />
-              </div>
-              <p class="device-caption">ZCode v4.0 autonomous workspace running natively on Android ARM64 without Electron or PRoot.</p>
-            </div>
-            <div class="device-frame tab-panel" id="zc-panel-glm" role="tabpanel" aria-labelledby="zc-tab-glm" hidden>
-              <div class="device-screen">
-                <img src="assets/agent_analysis_glm54.jpg" alt="ZCode glm-5.4 Max native binary analysis output" loading="lazy" />
-              </div>
-              <p class="device-caption">glm-5.4 Max executing native on-device binary inspection and structured reporting.</p>
-            </div>
-            <div class="device-frame tab-panel" id="zc-panel-mcp" role="tabpanel" aria-labelledby="zc-tab-mcp" hidden>
-              <div class="device-screen">
-                <img src="assets/mcp_live_approval.jpg" alt="ZCode live MCP tool approval prompt" loading="lazy" />
-              </div>
-              <p class="device-caption">Interactive permission approval flow before invoking native ARM64 MCP toolchains.</p>
-            </div>
-            <div class="device-frame tab-panel" id="zc-panel-mkt" role="tabpanel" aria-labelledby="zc-tab-mkt" hidden>
-              <div class="device-screen">
-                <img src="assets/plugin_marketplace.jpg" alt="ZCode native Plugin Marketplace showing Android ARM64 plugins" loading="lazy" />
-              </div>
-              <p class="device-caption">Native Plugin Marketplace live-synced against Yhoanes/antigravity-android-plugins.</p>
-            </div>
-            <div class="device-frame tab-panel" id="zc-panel-oled" role="tabpanel" aria-labelledby="zc-tab-oled" hidden>
-              <div class="device-screen">
-                <img src="assets/settings_appearance.jpg" alt="ZCode Appearance settings with Pure Black OLED mode" loading="lazy" />
-              </div>
-              <p class="device-caption">Pure Black Mode (OLED) inside ZCode's native Appearance settings synced to Android bars.</p>
-            </div>
-            <div class="device-frame tab-panel" id="zc-panel-sub" role="tabpanel" aria-labelledby="zc-tab-sub" hidden>
-              <div class="device-screen">
-                <img src="assets/settings_skills.jpg" alt="ZCode Skills and Subagents manager on Android" loading="lazy" />
-              </div>
-              <p class="device-caption">Installed Android ARM64 &amp; document skills automatically synced into ~/.zcode/skills/.</p>
-            </div>
-          </div>
-        </div>
+        <div id="live-walkthrough-sim"></div>
       </div>
     </section>
 
@@ -447,59 +390,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var currentSha = '';
-      var dlBtn = document.getElementById('download-apk-btn');
-      var shaBox = document.getElementById('checksum-box');
-      var shaCode = document.getElementById('apk-sha');
-      var copyBtn = document.getElementById('copy-sha-btn');
-      var badge = document.getElementById('live-release-badge');
-
-      fetch('https://api.github.com/repos/Yhoanes/zcode-android/releases/latest')
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (release) {
-          if (!release) return;
-          if (badge && release.tag_name) {
-            badge.textContent = 'Latest Release (' + release.tag_name + ') \u00b7 ZCode v4.0 ARM64 \u00b7 Engineered by Yhoanes';
-          }
-          var assets = Array.isArray(release.assets) ? release.assets : [];
-          var apk = null;
-          for (var i = 0; i < assets.length; i++) {
-            if (assets[i].name && /\.apk$/i.test(assets[i].name)) { apk = assets[i]; break; }
-          }
-          if (apk && apk.browser_download_url && dlBtn) { dlBtn.href = apk.browser_download_url; }
-          if (apk && apk.digest && shaBox && shaCode) {
-            currentSha = String(apk.digest).replace(/^sha256:/i, '');
-            shaCode.textContent = 'SHA-256: ' + currentSha;
-            shaBox.removeAttribute('hidden');
-          }
-        })
-        .catch(function () {});
-
-      if (copyBtn && navigator.clipboard) {
-        copyBtn.addEventListener('click', function () {
-          if (!currentSha) return;
-          navigator.clipboard.writeText(currentSha).then(function () {
-            copyBtn.textContent = 'Copied';
-            setTimeout(function () { copyBtn.textContent = 'Copy hash'; }, 1800);
-          });
-        });
-      }
-
-      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-      var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
-      tabs.forEach(function (tab) {
-        tab.addEventListener('click', function () {
-          var targetId = tab.getAttribute('aria-controls');
-          tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
-          panels.forEach(function (p) {
-            if (p.id === targetId) { p.removeAttribute('hidden'); }
-            else { p.setAttribute('hidden', ''); }
-          });
-        });
-      });
-    })();
-  </script>
+  <script type="module" src="../js/live-ui.js"></script>
 </body>
 </html>

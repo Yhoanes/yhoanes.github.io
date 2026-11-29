@@ -18,12 +18,12 @@
   <meta property="og:title" content="Claude Code for Android — Official Anthropic Full-Editor UI &amp; Native ARM64 APK" />
   <meta property="og:description" content="Standalone Anthropic Claude Code Full-Editor IDE &amp; native ARM64 Android APK by Yhoanes. Zero PRoot, Keystore AES-256-GCM vault, docked PTY terminal, 1-Tap MCP Plugins &amp; Skills Hub." />
   <meta property="og:url" content="https://yhoanes.github.io/claude-android/" />
-  <meta property="og:image" content="https://yhoanes.github.io/claude-android/assets/hero_session.jpg" />
+  <meta property="og:image" content="https://yhoanes.github.io/assets/og-suite.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Claude Code for Android (by Yhoanes)" />
   <meta name="twitter:description" content="Standalone Anthropic Claude Code Full-Editor IDE &amp; native ARM64 Android APK — Keystore AES-256-GCM, docked PTY, voice dictation &amp; 1-Tap ARM64 MCP Hub." />
-  <meta name="twitter:image" content="https://yhoanes.github.io/claude-android/assets/hero_session.jpg" />
+  <meta name="twitter:image" content="https://yhoanes.github.io/assets/og-suite.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -57,7 +57,7 @@
         "downloadUrl": "https://github.com/Yhoanes/claude-android/releases/latest",
         "installUrl": "https://github.com/Yhoanes/claude-android/releases/latest",
         "releaseNotes": "https://github.com/Yhoanes/claude-android/releases",
-        "screenshot": "https://yhoanes.github.io/claude-android/assets/hero_session.jpg",
+        "screenshot": "https://yhoanes.github.io/assets/og-suite.png",
         "author": { "@id": "https://yhoanes.github.io/#person" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "description": "Standalone Anthropic Claude Code Full-Editor autonomous coding IDE and native ARM64 Android APK with AndroidKeyStore AES-256-GCM secret vault, Bionic cc-box userspace, docked PTY terminal, native voice dictation, and 1-tap ARM64 MCP Plugins & Skills Hub."
@@ -96,7 +96,7 @@
   }
   </script>
 </head>
-<body>
+<body data-ide-key="claude" data-github-repo="Yhoanes/claude-android" data-badge-suffix="Official Full-Editor ARM64 · Engineered by Yhoanes" style="--active-ide-glow: #e07a5f;">
 
   <header class="site-header">
     <div class="container header-inner">
@@ -106,7 +106,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#comparison">Architecture</a>
-        <a href="#walkthrough">Interface</a>
+        <a href="#walkthrough">Live Simulator</a>
         <a href="#plugins">Plugins &amp; Skills</a>
         <a href="#faq">FAQ</a>
         <a href="https://yhoanes.github.io/">All 6 IDEs</a>
@@ -177,13 +177,23 @@
         </div>
 
         <div>
-          <div class="device-frame">
-            <div class="device-screen">
-              <img src="assets/hero_session.jpg" alt="Claude Code for Android live Full-Editor agent session" width="1800" height="2880" />
+          <div class="stage-shell">
+            <div class="stage-topbar">
+              <span class="stage-hint">3D WebGL &middot; Drag to Rotate</span>
+              <div class="stage-modes" role="group" aria-label="3D Hardware View Modes">
+                <button type="button" class="stage-mode-btn" data-stage-mode="workspace" aria-pressed="true">Workspace</button>
+                <button type="button" class="stage-mode-btn" data-stage-mode="exploded" aria-pressed="false">Explode ARM64</button>
+                <button type="button" class="stage-mode-btn" data-stage-mode="orbit" aria-pressed="false">360&deg; Orbit</button>
+              </div>
             </div>
-            <p class="device-caption">
-              Authentic Claude Code Full-Editor UI (warm Claude Dark &amp; Light themes) running natively on Android ARM64.
-            </p>
+            <div class="stage-canvas-wrap" id="arm64-3d-stage" aria-label="Interactive 3D Titanium Android device and ARM64 SoC"></div>
+            <div class="stage-hud-footer">
+              <div class="stage-hud-meta">
+                <strong>Interactive 3D Titanium &amp; ARM64 Bionic Rig</strong>
+                <span>com.cc.ide · 127.0.0.1:45177 · Keystore AES-256-GCM</span>
+              </div>
+              <a class="btn btn-ghost btn-sm" href="#walkthrough">Live Console &darr;</a>
+            </div>
           </div>
         </div>
       </div>
@@ -270,78 +280,11 @@
     <!-- Interactive Real Device Walkthrough -->
     <section class="section" id="walkthrough">
       <div class="container">
-        <h2>Real device walkthrough</h2>
+        <h2>Interactive native runtime simulator</h2>
         <p class="section-intro">
-          Captured directly on Android ARM64 hardware running <code>com.cc.ide</code> on loopback port <code>45177</code>.
+          Explore live kernel <code>execve()</code> pipelines, cryptographic memory sealing, and native ARM64 MCP orchestration — synchronized directly with the 3D hardware rig above.
         </p>
-
-        <div class="walkthrough-layout">
-          <div class="tab-list" role="tablist" aria-label="Claude Code interface captures">
-            <button class="tab-btn" role="tab" aria-selected="true" aria-controls="cc-panel-hero" id="cc-tab-hero" type="button">
-              <strong>Full-Editor Agent Session</strong>
-              <span>Thinking blocks, tool approvals, rich file diffs &amp; warm Claude Dark theme</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="cc-panel-side" id="cc-tab-side" type="button">
-              <strong>Multi-Project Sidebar</strong>
-              <span>Android SAF repositories, per-folder threads &amp; instant session switching</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="cc-panel-term" id="cc-tab-term" type="button">
-              <strong>Docked Native PTY Terminal</strong>
-              <span>Persistent Bionic bash terminal with Esc, Tab, Ctrl+C &amp; arrow modifier bar</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="cc-panel-plug" id="cc-tab-plug" type="button">
-              <strong>1-Tap ARM64 Plugins Hub</strong>
-              <span>Craft Anything + Ghidra, Video Gen/Studio, Godot, Unity 6, ADB Bridge &amp; GitHub</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="cc-panel-skill" id="cc-tab-skill" type="button">
-              <strong>Official &amp; Custom Skills Hub</strong>
-              <span>7 pre-bundled Anthropic skills + 1-tap .zip / .skill package import</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="cc-panel-login" id="cc-tab-login" type="button">
-              <strong>Clean Official Onboarding</strong>
-              <span>Claude.ai OAuth, Console &amp; Keystore API key setup with zero premature popups</span>
-            </button>
-          </div>
-
-          <div>
-            <div class="device-frame tab-panel" id="cc-panel-hero" role="tabpanel" aria-labelledby="cc-tab-hero">
-              <div class="device-screen">
-                <img src="assets/hero_session.jpg" alt="Claude Code for Android Full-Editor session" loading="lazy" />
-              </div>
-              <p class="device-caption">Authentic Anthropic Claude Code v2.1.325 Full-Editor UI running natively on Android ARM64.</p>
-            </div>
-            <div class="device-frame tab-panel" id="cc-panel-side" role="tabpanel" aria-labelledby="cc-tab-side" hidden>
-              <div class="device-screen">
-                <img src="assets/sidebar_projects.jpg" alt="Projects and multi-session sidebar in Claude Code for Android" loading="lazy" />
-              </div>
-              <p class="device-caption">Responsive multi-project workspace sidebar with per-directory conversation history.</p>
-            </div>
-            <div class="device-frame tab-panel" id="cc-panel-term" role="tabpanel" aria-labelledby="cc-tab-term" hidden>
-              <div class="device-screen">
-                <img src="assets/terminal_dock.jpg" alt="Docked native ARM64 PTY terminal in Claude Code for Android" loading="lazy" />
-              </div>
-              <p class="device-caption">Docked xterm.js PTY terminal backed by Bionic bash and touch modifier keys.</p>
-            </div>
-            <div class="device-frame tab-panel" id="cc-panel-plug" role="tabpanel" aria-labelledby="cc-tab-plug" hidden>
-              <div class="device-screen">
-                <img src="assets/plugins_marketplace.jpg" alt="1-Tap native ARM64 MCP Plugins Marketplace in Claude Code" loading="lazy" />
-              </div>
-              <p class="device-caption">1-tap native ARM64 Rust MCP plugins marketplace inside Settings &rarr; Plugins.</p>
-            </div>
-            <div class="device-frame tab-panel" id="cc-panel-skill" role="tabpanel" aria-labelledby="cc-tab-skill" hidden>
-              <div class="device-screen">
-                <img src="assets/skills_hub.jpg" alt="Official and custom Skills Hub in Claude Code for Android" loading="lazy" />
-              </div>
-              <p class="device-caption">Installed official Anthropic document/design skills and custom .skill package manager.</p>
-            </div>
-            <div class="device-frame tab-panel" id="cc-panel-login" role="tabpanel" aria-labelledby="cc-tab-login" hidden>
-              <div class="device-screen">
-                <img src="assets/login_screen.jpg" alt="Official Claude Code sign-in screen on Android" loading="lazy" />
-              </div>
-              <p class="device-caption">Official Claude Code sign-in screen supporting Claude.ai OAuth and Keystore-encrypted API keys.</p>
-            </div>
-          </div>
-        </div>
+        <div id="live-walkthrough-sim"></div>
       </div>
     </section>
 
@@ -437,59 +380,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var currentSha = '';
-      var dlBtn = document.getElementById('download-apk-btn');
-      var shaBox = document.getElementById('checksum-box');
-      var shaCode = document.getElementById('apk-sha');
-      var copyBtn = document.getElementById('copy-sha-btn');
-      var badge = document.getElementById('live-release-badge');
-
-      fetch('https://api.github.com/repos/Yhoanes/claude-android/releases/latest')
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (release) {
-          if (!release) return;
-          if (badge && release.tag_name) {
-            badge.textContent = 'Latest Release (' + release.tag_name + ') \u00b7 Official Full-Editor ARM64 \u00b7 Engineered by Yhoanes';
-          }
-          var assets = Array.isArray(release.assets) ? release.assets : [];
-          var apk = null;
-          for (var i = 0; i < assets.length; i++) {
-            if (assets[i].name && /\.apk$/i.test(assets[i].name)) { apk = assets[i]; break; }
-          }
-          if (apk && apk.browser_download_url && dlBtn) { dlBtn.href = apk.browser_download_url; }
-          if (apk && apk.digest && shaBox && shaCode) {
-            currentSha = String(apk.digest).replace(/^sha256:/i, '');
-            shaCode.textContent = 'SHA-256: ' + currentSha;
-            shaBox.removeAttribute('hidden');
-          }
-        })
-        .catch(function () {});
-
-      if (copyBtn && navigator.clipboard) {
-        copyBtn.addEventListener('click', function () {
-          if (!currentSha) return;
-          navigator.clipboard.writeText(currentSha).then(function () {
-            copyBtn.textContent = 'Copied';
-            setTimeout(function () { copyBtn.textContent = 'Copy hash'; }, 1800);
-          });
-        });
-      }
-
-      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-      var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
-      tabs.forEach(function (tab) {
-        tab.addEventListener('click', function () {
-          var targetId = tab.getAttribute('aria-controls');
-          tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
-          panels.forEach(function (p) {
-            if (p.id === targetId) { p.removeAttribute('hidden'); }
-            else { p.setAttribute('hidden', ''); }
-          });
-        });
-      });
-    })();
-  </script>
+  <script type="module" src="../js/live-ui.js"></script>
 </body>
 </html>

@@ -18,12 +18,12 @@
   <meta property="og:title" content="OpenCode for Android — Pure Bionic ARM64 Autonomous Coding IDE APK" />
   <meta property="og:description" content="100% Pure Android Bionic OpenCode v2.3.0 IDE by Yhoanes. Zero PRoot, zero Glibc shim, 75+ AI providers, Rust opencode-pty v8 + oc-box, and 1-tap ARM64 MCP Extensions." />
   <meta property="og:url" content="https://yhoanes.github.io/opencode-android/" />
-  <meta property="og:image" content="https://yhoanes.github.io/opencode-android/assets/hero_session.jpg" />
+  <meta property="og:image" content="https://yhoanes.github.io/assets/og-suite.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="OpenCode for Android (by Yhoanes)" />
   <meta name="twitter:description" content="Standalone Pure Bionic ARM64 OpenCode v2.3.0 IDE APK — 75+ AI providers, Rust oc-box, opencode-pty v8 &amp; hot-reload ARM64 MCP extensions." />
-  <meta name="twitter:image" content="https://yhoanes.github.io/opencode-android/assets/hero_session.jpg" />
+  <meta name="twitter:image" content="https://yhoanes.github.io/assets/og-suite.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -57,7 +57,7 @@
         "downloadUrl": "https://github.com/Yhoanes/opencode-android/releases/latest",
         "installUrl": "https://github.com/Yhoanes/opencode-android/releases/latest",
         "releaseNotes": "https://github.com/Yhoanes/opencode-android/releases",
-        "screenshot": "https://yhoanes.github.io/opencode-android/assets/hero_session.jpg",
+        "screenshot": "https://yhoanes.github.io/assets/og-suite.png",
         "author": { "@id": "https://yhoanes.github.io/#person" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "description": "Standalone Pure Android Bionic ARM64 autonomous coding IDE powered by OpenCode v2.3.0, linked directly against /system/bin/linker64 with Rust opencode-pty v8, oc-box userspace, 75+ AI providers, and hot-reload ARM64 MCP extensions."
@@ -96,7 +96,7 @@
   }
   </script>
 </head>
-<body>
+<body data-ide-key="opencode" data-github-repo="Yhoanes/opencode-android" data-badge-suffix="Pure Bionic ARM64 · Engineered by Yhoanes" style="--active-ide-glow: #38bdf8;">
 
   <header class="site-header">
     <div class="container header-inner">
@@ -106,7 +106,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#comparison">Architecture</a>
-        <a href="#walkthrough">Interface</a>
+        <a href="#walkthrough">Live Simulator</a>
         <a href="#plugins">MCP Extensions</a>
         <a href="#faq">FAQ</a>
         <a href="https://yhoanes.github.io/">All 6 IDEs</a>
@@ -177,13 +177,23 @@
         </div>
 
         <div>
-          <div class="device-frame">
-            <div class="device-screen">
-              <img src="assets/hero_session.jpg" alt="OpenCode for Android live native ARM64 agent session" width="1800" height="2880" />
+          <div class="stage-shell">
+            <div class="stage-topbar">
+              <span class="stage-hint">3D WebGL &middot; Drag to Rotate</span>
+              <div class="stage-modes" role="group" aria-label="3D Hardware View Modes">
+                <button type="button" class="stage-mode-btn" data-stage-mode="workspace" aria-pressed="true">Workspace</button>
+                <button type="button" class="stage-mode-btn" data-stage-mode="exploded" aria-pressed="false">Explode ARM64</button>
+                <button type="button" class="stage-mode-btn" data-stage-mode="orbit" aria-pressed="false">360&deg; Orbit</button>
+              </div>
             </div>
-            <p class="device-caption">
-              Pure Bionic ARM64 OpenCode v2.3.0 session running natively on Android silicon at physical UFS speeds.
-            </p>
+            <div class="stage-canvas-wrap" id="arm64-3d-stage" aria-label="Interactive 3D Titanium Android device and ARM64 SoC"></div>
+            <div class="stage-hud-footer">
+              <div class="stage-hud-meta">
+                <strong>Interactive 3D Titanium &amp; ARM64 Bionic Rig</strong>
+                <span>com.oc.ide · 127.0.0.1:45167 · /system/bin/linker64</span>
+              </div>
+              <a class="btn btn-ghost btn-sm" href="#walkthrough">Live Console &darr;</a>
+            </div>
           </div>
         </div>
       </div>
@@ -270,68 +280,11 @@
     <!-- Interactive Real Device Walkthrough -->
     <section class="section" id="walkthrough">
       <div class="container">
-        <h2>Real device walkthrough</h2>
+        <h2>Interactive native runtime simulator</h2>
         <p class="section-intro">
-          Captured directly on physical Android ARM64 hardware running <code>com.oc.ide</code> on loopback port <code>45167</code>.
+          Explore live kernel <code>execve()</code> pipelines, cryptographic memory sealing, and native ARM64 MCP orchestration — synchronized directly with the 3D hardware rig above.
         </p>
-
-        <div class="walkthrough-layout">
-          <div class="tab-list" role="tablist" aria-label="OpenCode interface captures">
-            <button class="tab-btn" role="tab" aria-selected="true" aria-controls="oc-panel-hero" id="oc-tab-hero" type="button">
-              <strong>Live Agent Workspace</strong>
-              <span>Multi-session Pure Bionic OpenCode v2.3.0 workspace with live file diffs and subagents</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="oc-panel-ext" id="oc-tab-ext" type="button">
-              <strong>Native Extensions &rarr; Plugins</strong>
-              <span>1-tap ARM64 Rust MCP servers with instant hot-reload into MCP and Skills tabs</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="oc-panel-prov" id="oc-tab-prov" type="button">
-              <strong>75+ AI Providers Hub</strong>
-              <span>Connect OpenAI, Claude, Gemini, Copilot, OpenRouter, DeepSeek &amp; Ollama</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="oc-panel-pref" id="oc-tab-pref" type="button">
-              <strong>Adaptive Mobile &amp; Tablet UX</strong>
-              <span>Top/side tabs, mobile diff line-wrapping, auto-permissions &amp; touch navigation</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="oc-panel-exp" id="oc-tab-exp" type="button">
-              <strong>Full Settings &amp; OTA</strong>
-              <span>Complete parity across Models, Workspaces, Server, Experimental &amp; About OTA</span>
-            </button>
-          </div>
-
-          <div>
-            <div class="device-frame tab-panel" id="oc-panel-hero" role="tabpanel" aria-labelledby="oc-tab-hero">
-              <div class="device-screen">
-                <img src="assets/hero_session.jpg" alt="OpenCode for Android live ARM64 agent session" loading="lazy" />
-              </div>
-              <p class="device-caption">Pure Bionic OpenCode v2.3.0 session executing direct kernel execve() toolchains on Android.</p>
-            </div>
-            <div class="device-frame tab-panel" id="oc-panel-ext" role="tabpanel" aria-labelledby="oc-tab-ext" hidden>
-              <div class="device-screen">
-                <img src="assets/extensions_plugins.jpg" alt="OpenCode native Extensions Plugins catalog" loading="lazy" />
-              </div>
-              <p class="device-caption">Native ARM64 MCP servers mounted directly inside Settings &rarr; Extensions &rarr; Plugins.</p>
-            </div>
-            <div class="device-frame tab-panel" id="oc-panel-prov" role="tabpanel" aria-labelledby="oc-tab-prov" hidden>
-              <div class="device-screen">
-                <img src="assets/providers_hub.jpg" alt="Connected and popular AI providers in OpenCode for Android" loading="lazy" />
-              </div>
-              <p class="device-caption">Multi-provider authentication hub supporting 75+ cloud and local LLM endpoints.</p>
-            </div>
-            <div class="device-frame tab-panel" id="oc-panel-pref" role="tabpanel" aria-labelledby="oc-tab-pref" hidden>
-              <div class="device-screen">
-                <img src="assets/preferences_mobile.jpg" alt="Mobile and tablet interface preferences in OpenCode" loading="lazy" />
-              </div>
-              <p class="device-caption">Adaptive workspace layouts, mobile diff wrapping, and touch navigation controls.</p>
-            </div>
-            <div class="device-frame tab-panel" id="oc-panel-exp" role="tabpanel" aria-labelledby="oc-tab-exp" hidden>
-              <div class="device-screen">
-                <img src="assets/settings_experimental.jpg" alt="Full settings navigation and experimental features in OpenCode" loading="lazy" />
-              </div>
-              <p class="device-caption">Complete settings hierarchy with experimental toggles and live GitHub Releases OTA checks.</p>
-            </div>
-          </div>
-        </div>
+        <div id="live-walkthrough-sim"></div>
       </div>
     </section>
 
@@ -432,59 +385,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var currentSha = '';
-      var dlBtn = document.getElementById('download-apk-btn');
-      var shaBox = document.getElementById('checksum-box');
-      var shaCode = document.getElementById('apk-sha');
-      var copyBtn = document.getElementById('copy-sha-btn');
-      var badge = document.getElementById('live-release-badge');
-
-      fetch('https://api.github.com/repos/Yhoanes/opencode-android/releases/latest')
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (release) {
-          if (!release) return;
-          if (badge && release.tag_name) {
-            badge.textContent = 'Latest Release (' + release.tag_name + ') \u00b7 Pure Bionic ARM64 \u00b7 Engineered by Yhoanes';
-          }
-          var assets = Array.isArray(release.assets) ? release.assets : [];
-          var apk = null;
-          for (var i = 0; i < assets.length; i++) {
-            if (assets[i].name && /\.apk$/i.test(assets[i].name)) { apk = assets[i]; break; }
-          }
-          if (apk && apk.browser_download_url && dlBtn) { dlBtn.href = apk.browser_download_url; }
-          if (apk && apk.digest && shaBox && shaCode) {
-            currentSha = String(apk.digest).replace(/^sha256:/i, '');
-            shaCode.textContent = 'SHA-256: ' + currentSha;
-            shaBox.removeAttribute('hidden');
-          }
-        })
-        .catch(function () {});
-
-      if (copyBtn && navigator.clipboard) {
-        copyBtn.addEventListener('click', function () {
-          if (!currentSha) return;
-          navigator.clipboard.writeText(currentSha).then(function () {
-            copyBtn.textContent = 'Copied';
-            setTimeout(function () { copyBtn.textContent = 'Copy hash'; }, 1800);
-          });
-        });
-      }
-
-      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-      var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
-      tabs.forEach(function (tab) {
-        tab.addEventListener('click', function () {
-          var targetId = tab.getAttribute('aria-controls');
-          tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
-          panels.forEach(function (p) {
-            if (p.id === targetId) { p.removeAttribute('hidden'); }
-            else { p.setAttribute('hidden', ''); }
-          });
-        });
-      });
-    })();
-  </script>
+  <script type="module" src="../js/live-ui.js"></script>
 </body>
 </html>

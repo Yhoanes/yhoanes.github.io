@@ -18,12 +18,12 @@
   <meta property="og:title" content="DeepSeek for Android — Standalone DeepSeek Harness Desktop IDE &amp; ARM64 APK" />
   <meta property="og:description" content="Authentic DeepSeek Harness Desktop (@deepseek-ai/dsh) running natively on Android ARM64 by Yhoanes. ~2.5s Rust Zstd JNI bootstrap, Cordis HMR plugins, offline SenseVoice STT &amp; zero PRoot." />
   <meta property="og:url" content="https://yhoanes.github.io/deepseek-android/" />
-  <meta property="og:image" content="https://yhoanes.github.io/deepseek-android/assets/hero_workspace.jpg" />
+  <meta property="og:image" content="https://yhoanes.github.io/assets/og-suite.png" />
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="DeepSeek for Android (by Yhoanes)" />
   <meta name="twitter:description" content="Standalone DeepSeek Harness Desktop (@deepseek-ai/dsh) autonomous IDE &amp; native ARM64 Android APK — ~2.5s Rust Zstd bootstrap, ds-box &amp; 1-Tap ARM64 MCP Plugins." />
-  <meta name="twitter:image" content="https://yhoanes.github.io/deepseek-android/assets/hero_workspace.jpg" />
+  <meta name="twitter:image" content="https://yhoanes.github.io/assets/og-suite.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -57,7 +57,7 @@
         "downloadUrl": "https://github.com/Yhoanes/deepseek-android/releases/latest",
         "installUrl": "https://github.com/Yhoanes/deepseek-android/releases/latest",
         "releaseNotes": "https://github.com/Yhoanes/deepseek-android/releases",
-        "screenshot": "https://yhoanes.github.io/deepseek-android/assets/hero_workspace.jpg",
+        "screenshot": "https://yhoanes.github.io/assets/og-suite.png",
         "author": { "@id": "https://yhoanes.github.io/#person" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "description": "Standalone DeepSeek Harness Desktop (@deepseek-ai/dsh) autonomous coding IDE and native ARM64 Android APK with ~2.5s Rust + Zstandard mmap JNI bootstrap (libds_bootstrap.so), ds-box v0.3.1 Bionic userspace, PKCE OAuth, offline SenseVoice speech, and Cordis HMR ARM64 MCP plugins."
@@ -96,7 +96,7 @@
   }
   </script>
 </head>
-<body>
+<body data-ide-key="deepseek" data-github-repo="Yhoanes/deepseek-android" data-badge-suffix="DeepSeek Desktop ARM64 · Engineered by Yhoanes" style="--active-ide-glow: #6ea8fe;">
 
   <header class="site-header">
     <div class="container header-inner">
@@ -106,7 +106,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#comparison">Architecture</a>
-        <a href="#walkthrough">Interface</a>
+        <a href="#walkthrough">Live Simulator</a>
         <a href="#plugins">Cordis &amp; MCP</a>
         <a href="#faq">FAQ</a>
         <a href="https://yhoanes.github.io/">All 6 IDEs</a>
@@ -177,13 +177,23 @@
         </div>
 
         <div>
-          <div class="device-frame">
-            <div class="device-screen">
-              <img src="assets/hero_workspace.jpg" alt="DeepSeek Harness Desktop running natively on Android ARM64" width="1800" height="2880" />
+          <div class="stage-shell">
+            <div class="stage-topbar">
+              <span class="stage-hint">3D WebGL &middot; Drag to Rotate</span>
+              <div class="stage-modes" role="group" aria-label="3D Hardware View Modes">
+                <button type="button" class="stage-mode-btn" data-stage-mode="workspace" aria-pressed="true">Workspace</button>
+                <button type="button" class="stage-mode-btn" data-stage-mode="exploded" aria-pressed="false">Explode ARM64</button>
+                <button type="button" class="stage-mode-btn" data-stage-mode="orbit" aria-pressed="false">360&deg; Orbit</button>
+              </div>
             </div>
-            <p class="device-caption">
-              Desktop-identical DeepSeek Harness Desktop workspace running locally on 127.0.0.1:45187 inside Android ARM64.
-            </p>
+            <div class="stage-canvas-wrap" id="arm64-3d-stage" aria-label="Interactive 3D Titanium Android device and ARM64 SoC"></div>
+            <div class="stage-hud-footer">
+              <div class="stage-hud-meta">
+                <strong>Interactive 3D Titanium &amp; ARM64 Bionic Rig</strong>
+                <span>com.ds.ide · 127.0.0.1:45187 · Rust Zstd JNI + Cordis</span>
+              </div>
+              <a class="btn btn-ghost btn-sm" href="#walkthrough">Live Console &darr;</a>
+            </div>
           </div>
         </div>
       </div>
@@ -270,68 +280,11 @@
     <!-- Interactive Real Device Walkthrough -->
     <section class="section" id="walkthrough">
       <div class="container">
-        <h2>Real device walkthrough</h2>
+        <h2>Interactive native runtime simulator</h2>
         <p class="section-intro">
-          Captured directly on Android ARM64 hardware running <code>com.ds.ide</code> on loopback port <code>45187</code>.
+          Explore live kernel <code>execve()</code> pipelines, cryptographic memory sealing, and native ARM64 MCP orchestration — synchronized directly with the 3D hardware rig above.
         </p>
-
-        <div class="walkthrough-layout">
-          <div class="tab-list" role="tablist" aria-label="DeepSeek interface captures">
-            <button class="tab-btn" role="tab" aria-selected="true" aria-controls="ds-panel-hero" id="ds-tab-hero" type="button">
-              <strong>DeepSeek Desktop Workspace</strong>
-              <span>Multi-session threads, file tree, code diffs &amp; integrated PTY terminal</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="ds-panel-plug" id="ds-tab-plug" type="button">
-              <strong>Native ARM64 Plugins &amp; SenseVoice</strong>
-              <span>1-tap Android ARM64 MCP servers, SenseVoice offline STT &amp; Git worktrees</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="ds-panel-set" id="ds-tab-set" type="button">
-              <strong>Desktop General Settings</strong>
-              <span>Permissions, Light/Dark dynamic theme sync, coding view &amp; shortcuts</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="ds-panel-tools" id="ds-tab-tools" type="button">
-              <strong>Built-in Cordis Tools &amp; Skills</strong>
-              <span>Session tools, web search, shell limits &amp; bundled Office/PDF workflows</span>
-            </button>
-            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="ds-panel-pre" id="ds-tab-pre" type="button">
-              <strong>Standard &amp; Creator Agent Presets</strong>
-              <span>Switch between Standard software engineering and Creator Cordis modes</span>
-            </button>
-          </div>
-
-          <div>
-            <div class="device-frame tab-panel" id="ds-panel-hero" role="tabpanel" aria-labelledby="ds-tab-hero">
-              <div class="device-screen">
-                <img src="assets/hero_workspace.jpg" alt="DeepSeek for Android native desktop workspace" loading="lazy" />
-              </div>
-              <p class="device-caption">Authentic DeepSeek Harness Desktop (@deepseek-ai/dsh) running natively on Android ARM64.</p>
-            </div>
-            <div class="device-frame tab-panel" id="ds-panel-plug" role="tabpanel" aria-labelledby="ds-tab-plug" hidden>
-              <div class="device-screen">
-                <img src="assets/plugins_android_arm64.jpg" alt="Built-in, experimental and native Android ARM64 plugins in DeepSeek" loading="lazy" />
-              </div>
-              <p class="device-caption">1-tap Android Native ARM64 MCP Plugins hub hot-mounted via Cordis HMR.</p>
-            </div>
-            <div class="device-frame tab-panel" id="ds-panel-set" role="tabpanel" aria-labelledby="ds-tab-set" hidden>
-              <div class="device-screen">
-                <img src="assets/settings_general.jpg" alt="General settings and appearance in DeepSeek for Android" loading="lazy" />
-              </div>
-              <p class="device-caption">Full desktop settings parity synced with Android system bars and dynamic launcher icons.</p>
-            </div>
-            <div class="device-frame tab-panel" id="ds-panel-tools" role="tabpanel" aria-labelledby="ds-tab-tools" hidden>
-              <div class="device-screen">
-                <img src="assets/builtin_tools.jpg" alt="Built-in Cordis session tools and skills in DeepSeek for Android" loading="lazy" />
-              </div>
-              <p class="device-caption">Built-in Cordis session tools, shell boundaries, and document processing skills.</p>
-            </div>
-            <div class="device-frame tab-panel" id="ds-panel-pre" role="tabpanel" aria-labelledby="ds-tab-pre" hidden>
-              <div class="device-screen">
-                <img src="assets/agent_presets.jpg" alt="Standard and Creator Cordis agent presets in DeepSeek for Android" loading="lazy" />
-              </div>
-              <p class="device-caption">Standard and Creator (Cordis) autonomous agent presets on mobile and tablet.</p>
-            </div>
-          </div>
-        </div>
+        <div id="live-walkthrough-sim"></div>
       </div>
     </section>
 
@@ -422,59 +375,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      var currentSha = '';
-      var dlBtn = document.getElementById('download-apk-btn');
-      var shaBox = document.getElementById('checksum-box');
-      var shaCode = document.getElementById('apk-sha');
-      var copyBtn = document.getElementById('copy-sha-btn');
-      var badge = document.getElementById('live-release-badge');
-
-      fetch('https://api.github.com/repos/Yhoanes/deepseek-android/releases/latest')
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (release) {
-          if (!release) return;
-          if (badge && release.tag_name) {
-            badge.textContent = 'Latest Release (' + release.tag_name + ') \u00b7 DeepSeek Desktop ARM64 \u00b7 Engineered by Yhoanes';
-          }
-          var assets = Array.isArray(release.assets) ? release.assets : [];
-          var apk = null;
-          for (var i = 0; i < assets.length; i++) {
-            if (assets[i].name && /\.apk$/i.test(assets[i].name)) { apk = assets[i]; break; }
-          }
-          if (apk && apk.browser_download_url && dlBtn) { dlBtn.href = apk.browser_download_url; }
-          if (apk && apk.digest && shaBox && shaCode) {
-            currentSha = String(apk.digest).replace(/^sha256:/i, '');
-            shaCode.textContent = 'SHA-256: ' + currentSha;
-            shaBox.removeAttribute('hidden');
-          }
-        })
-        .catch(function () {});
-
-      if (copyBtn && navigator.clipboard) {
-        copyBtn.addEventListener('click', function () {
-          if (!currentSha) return;
-          navigator.clipboard.writeText(currentSha).then(function () {
-            copyBtn.textContent = 'Copied';
-            setTimeout(function () { copyBtn.textContent = 'Copy hash'; }, 1800);
-          });
-        });
-      }
-
-      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
-      var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
-      tabs.forEach(function (tab) {
-        tab.addEventListener('click', function () {
-          var targetId = tab.getAttribute('aria-controls');
-          tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
-          panels.forEach(function (p) {
-            if (p.id === targetId) { p.removeAttribute('hidden'); }
-            else { p.setAttribute('hidden', ''); }
-          });
-        });
-      });
-    })();
-  </script>
+  <script type="module" src="../js/live-ui.js"></script>
 </body>
 </html>
