@@ -1,4 +1,4 @@
-import { mountArm64Stage, IDE_THEMES } from './arm64-stage.js';
+import { mountArm64Stage, IDE_THEMES } from './arm64-stage.js?v=4';
 
 // Rich Interactive Simulation Scenarios for all 6 Subpages (0% JPG screenshots, 100% live vector code & telemetry)
 const SUBPAGE_SCENARIOS = {
