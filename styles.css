@@ -108,7 +108,7 @@ a {
   align-items: center;
   justify-content: space-between;
   height: 60px;
-  gap: 20px;
+  gap: 14px;
 }
 
 .brand-mark {
@@ -137,9 +137,11 @@ a {
 .topbar-suite {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 3px;
   overflow-x: auto;
   scrollbar-width: none;
+  mask-image: linear-gradient(to right, #000 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, #000 92%, transparent 100%);
 }
 
 .topbar-suite::-webkit-scrollbar {
@@ -206,15 +208,16 @@ a {
 }
 
 .icon-pill--support {
-  color: #fcd34d;
-  border-color: rgba(245, 185, 66, 0.28);
-  background: rgba(245, 185, 66, 0.08);
+  color: #dce8ff;
+  border-color: rgba(94, 158, 255, 0.3);
+  background: linear-gradient(180deg, rgba(94, 158, 255, 0.14) 0%, rgba(94, 158, 255, 0.05) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
 }
 
 .icon-pill--support:hover {
-  background: rgba(245, 185, 66, 0.18);
-  border-color: rgba(251, 191, 36, 0.5);
-  color: #fffbeb;
+  background: linear-gradient(180deg, rgba(94, 158, 255, 0.24) 0%, rgba(94, 158, 255, 0.1) 100%);
+  border-color: rgba(130, 182, 255, 0.55);
+  color: #ffffff;
 }
 
 /* Centered Spacious Editorial Hero */
@@ -1123,10 +1126,10 @@ p code, li code, .ledger-desc code {
   content: "";
   position: absolute;
   top: 0;
-  left: 18%;
-  right: 18%;
+  left: 16%;
+  right: 16%;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(252, 211, 77, 0.65), transparent);
+  background: linear-gradient(90deg, transparent, var(--accent), rgba(255, 255, 255, 0.7), var(--accent), transparent);
 }
 
 .support-close {
@@ -1155,10 +1158,14 @@ p code, li code, .ledger-desc code {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 0.75rem;
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(94, 158, 255, 0.26);
+  background: rgba(94, 158, 255, 0.09);
+  font-size: 0.73rem;
   font-weight: 500;
-  color: #fcd34d;
-  margin-bottom: 8px;
+  color: #cfe0ff;
+  margin-bottom: 12px;
 }
 
 .support-modal h3 {
@@ -1190,17 +1197,27 @@ p code, li code, .ledger-desc code {
 }
 
 .support-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   border: none;
   background: transparent;
   color: var(--fg-secondary);
   font-family: var(--font-sans);
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 500;
   padding: 8px 6px;
   border-radius: 9px;
   cursor: pointer;
   transition: all 0.18s ease;
   white-space: nowrap;
+}
+
+.support-tab svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
 }
 
 .support-tab:hover {
@@ -1217,35 +1234,40 @@ p code, li code, .ledger-desc code {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 10px;
+  gap: 11px;
   margin-bottom: 18px;
 }
 
 .qr-tile {
-  width: 172px;
-  height: 172px;
-  padding: 12px;
+  width: 188px;
+  height: 188px;
+  padding: 10px;
   border-radius: 18px;
   background: #ffffff;
-  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.48);
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.16);
+  display: block;
+  overflow: hidden;
 }
 
-.qr-tile svg {
+.qr-panel {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.qr-panel svg {
   width: 100%;
   height: 100%;
   display: block;
 }
 
 .qr-panel[hidden] {
-  display: none;
+  display: none !important;
 }
 
 .support-net-badge {
   font-size: 0.76rem;
-  color: var(--fg-muted);
+  color: var(--fg-secondary);
 }
 
 /* Integrated Address + Copy Pill Bar */
@@ -1254,7 +1276,7 @@ p code, li code, .ledger-desc code {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 7px 7px 7px 14px;
+  padding: 7px 7px 7px 13px;
   border-radius: 13px;
   background: rgba(255, 255, 255, 0.035);
   border: 1px solid var(--line-strong);
@@ -1262,12 +1284,15 @@ p code, li code, .ledger-desc code {
 
 .support-code {
   font-family: var(--font-mono);
-  font-size: 0.77rem;
+  font-size: 0.73rem;
   color: var(--fg);
   overflow-x: auto;
   white-space: nowrap;
   scrollbar-width: none;
   text-align: left;
+  mask-image: linear-gradient(to right, #000 90%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, #000 90%, transparent 100%);
+  padding-right: 8px;
 }
 
 .support-code::-webkit-scrollbar {
