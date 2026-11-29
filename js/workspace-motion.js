@@ -386,44 +386,113 @@ function copyTextSafe(val) {
 }
 
 function initSupportWidget() {
-  document.querySelectorAll('[data-copy-val]').forEach((btn) => {
-    const orig = btn.innerHTML;
-    btn.addEventListener('click', () => {
-      const val = btn.getAttribute('data-copy-val');
-      if (!val) return;
-      copyTextSafe(val).then(() => {
-        btn.classList.add('is-copied');
-        btn.textContent = 'Copied';
-        setTimeout(() => {
-          btn.classList.remove('is-copied');
-          btn.innerHTML = orig;
-        }, 1600);
-      });
-    });
-  });
+  const backdrop = document.getElementById('support-backdrop');
+  if (!backdrop) return;
 
-  const qrTriggers = Array.from(document.querySelectorAll('[data-qr-target]'));
-  const qrPanels = Array.from(document.querySelectorAll('[data-qr-panel]'));
-  const qrLabel = document.getElementById('support-qr-caption');
-  const labels = {
-    trc20: 'USDT · Tron (TRC20)',
-    bep20: 'USDT · BNB Smart Chain (BEP20)',
-    bpay: 'Binance Pay UID · 391355570'
+  const closeBtn = document.getElementById('support-close-btn');
+  const tabs = Array.from(backdrop.querySelectorAll('[data-support-tab]'));
+  const qrPanels = Array.from(backdrop.querySelectorAll('[data-qr-panel]'));
+  const badgeEl = document.getElementById('support-net-badge');
+  const codeEl = document.getElementById('support-active-code');
+  const copyBtn = document.getElementById('support-copy-btn');
+
+  const METHODS = {
+    trc20: {
+      badge: 'Tron Network (TRC20) · Universal & low fee',
+      display: 'TPvYveBT3WxUiY4MphELkuvFrC2KLhLPEJ',
+      raw: 'TPvYveBT3WxUiY4MphELkuvFrC2KLhLPEJ',
+      cta: 'Copy Address'
+    },
+    bep20: {
+      badge: 'BNB Smart Chain (BEP20 · ERC20 · Arbitrum · Polygon)',
+      display: '0x58e5810bfb07bf2bb2c7f4ef22766743082a6354',
+      raw: '0x58e5810bfb07bf2bb2c7f4ef22766743082a6354',
+      cta: 'Copy Address'
+    },
+    bpay: {
+      badge: 'Binance Pay UID · 0% fee instant transfer',
+      display: 'UID: 391355570',
+      raw: '391355570',
+      cta: 'Copy UID'
+    }
   };
 
-  qrTriggers.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const target = btn.getAttribute('data-qr-target');
-      qrTriggers.forEach((b) => b.setAttribute('aria-pressed', String(b.getAttribute('data-qr-target') === target)));
-      qrPanels.forEach((p) => {
-        if (p.getAttribute('data-qr-panel') === target) {
-          p.removeAttribute('hidden');
-        } else {
-          p.setAttribute('hidden', '');
-        }
-      });
-      if (qrLabel && labels[target]) qrLabel.textContent = labels[target];
+  const copyIcon = '<svg class="svg-ic" style="width:13px;height:13px;" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>';
+  const checkIcon = '<svg class="svg-ic" style="width:13px;height:13px;" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>';
+
+  let activeKey = 'trc20';
+  let copyTimer = null;
+
+  function selectTab(key) {
+    if (!METHODS[key]) return;
+    activeKey = key;
+    const m = METHODS[key];
+    tabs.forEach((t) => t.setAttribute('aria-selected', String(t.getAttribute('data-support-tab') === key)));
+    qrPanels.forEach((p) => {
+      if (p.getAttribute('data-qr-panel') === key) p.removeAttribute('hidden');
+      else p.setAttribute('hidden', '');
     });
+    if (badgeEl) badgeEl.textContent = m.badge;
+    if (codeEl) codeEl.textContent = m.display;
+    if (copyBtn) {
+      if (copyTimer) clearTimeout(copyTimer);
+      copyBtn.classList.remove('is-copied');
+      copyBtn.innerHTML = `${copyIcon} <span>${m.cta}</span>`;
+    }
+  }
+
+  function openModal(e) {
+    if (e) e.preventDefault();
+    backdrop.classList.add('is-open');
+    backdrop.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    backdrop.classList.remove('is-open');
+    backdrop.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (window.location.hash === '#support' && window.history && window.history.replaceState) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+  }
+
+  document.querySelectorAll('[data-open-support], a[href="#support"]').forEach((el) => {
+    el.addEventListener('click', openModal);
+  });
+
+  if (closeBtn) closeBtn.addEventListener('click', closeModal);
+  backdrop.addEventListener('click', (e) => {
+    if (e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && backdrop.classList.contains('is-open')) closeModal();
+  });
+
+  tabs.forEach((btn) => {
+    btn.addEventListener('click', () => selectTab(btn.getAttribute('data-support-tab')));
+  });
+
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      const m = METHODS[activeKey];
+      copyTextSafe(m.raw).then(() => {
+        copyBtn.classList.add('is-copied');
+        copyBtn.innerHTML = `${checkIcon} <span>Copied</span>`;
+        if (copyTimer) clearTimeout(copyTimer);
+        copyTimer = setTimeout(() => {
+          copyBtn.classList.remove('is-copied');
+          copyBtn.innerHTML = `${copyIcon} <span>${m.cta}</span>`;
+        }, 1700);
+      });
+    });
+  }
+
+  if (window.location.hash === '#support') {
+    openModal();
+  }
+  window.addEventListener('hashchange', () => {
+    if (window.location.hash === '#support') openModal();
   });
 }
 
