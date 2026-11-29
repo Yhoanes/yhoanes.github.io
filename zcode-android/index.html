@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="google-site-verification" content="DgvjRDzGBHEDhDBqfUjo9qhoZBdBrGkTyBmM5uWyEOc" />
+  <title>ZCode for Android (APK) — Native ZCode v4.0 Autonomous Coding IDE on ARM64 by Yhoanes</title>
+  <meta name="description" content="Download ZCode for Android by Yhoanes: standalone ZCode (zai-org/ZCode v4.0.0) autonomous coding agent IDE &amp; native ARM64 Android APK with AndroidKeyStore AES-256-GCM vault, ~2.5s Rust Zstd JNI bootstrap (libzc_bootstrap.so), GLM-5.4, Pure Black OLED, and live GitHub 15-Plugin ARM64 Marketplace." />
+  <meta name="author" content="Yhoanes Ander Mendoza Rodriguez (Yhoanes)" />
+  <meta name="keywords" content="ZCode for Android, ZCode APK, zai-org ZCode Android, Z.ai GLM-5.4 Android IDE, Yhoanes, zc-box Rust, libzc_bootstrap, AndroidKeyStore ZCode, Craft Anything MCP" />
+  <link rel="canonical" href="https://yhoanes.github.io/zcode-android/" />
+  <link rel="alternate" type="text/plain" title="LLM Documentation" href="https://yhoanes.github.io/llms.txt" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ZCode for Android — Yhoanes" />
+  <meta property="og:title" content="ZCode for Android — Standalone ZCode v4.0 Autonomous IDE &amp; ARM64 APK" />
+  <meta property="og:description" content="Authentic ZCode v4.0 (@zcode/web React 19 + Hono + @zcode/cli) running natively on Android ARM64 by Yhoanes. Keystore AES-256-GCM vault, ~2.5s Rust Zstd bootstrap, Pure Black OLED &amp; 15 ARM64 Plugins." />
+  <meta property="og:url" content="https://yhoanes.github.io/zcode-android/" />
+  <meta property="og:image" content="https://yhoanes.github.io/zcode-android/assets/home_workspace.jpg" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ZCode for Android (by Yhoanes)" />
+  <meta name="twitter:description" content="Standalone ZCode v4.0 autonomous coding IDE &amp; native ARM64 Android APK — hardware Keystore AES-256-GCM, ~2.5s Rust Zstd boot, GLM-5.4 &amp; live 15-Plugin ARM64 Marketplace." />
+  <meta name="twitter:image" content="https://yhoanes.github.io/zcode-android/assets/home_workspace.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://yhoanes.github.io/#person",
+        "name": "Yhoanes Ander Mendoza Rodriguez",
+        "alternateName": "Yhoanes",
+        "url": "https://yhoanes.github.io/",
+        "sameAs": ["https://github.com/Yhoanes", "https://discord.gg/BuMGkGCtBv"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://yhoanes.github.io/zcode-android/#software",
+        "name": "ZCode for Android",
+        "alternateName": [
+          "ZCode Android APK",
+          "Z.ai ZCode v4 Native Android IDE",
+          "Yhoanes ZCode Android"
+        ],
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Android 9.0+ (ARM64 / AArch64)",
+        "url": "https://yhoanes.github.io/zcode-android/",
+        "downloadUrl": "https://github.com/Yhoanes/zcode-android/releases/latest",
+        "installUrl": "https://github.com/Yhoanes/zcode-android/releases/latest",
+        "releaseNotes": "https://github.com/Yhoanes/zcode-android/releases",
+        "screenshot": "https://yhoanes.github.io/zcode-android/assets/home_workspace.jpg",
+        "author": { "@id": "https://yhoanes.github.io/#person" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Standalone ZCode (zai-org/ZCode v4.0.0) autonomous coding agent IDE and native ARM64 Android APK with hardware AndroidKeyStore AES-256-GCM vault, ~2.5s Rust + Zstandard mmap JNI bootstrap (libzc_bootstrap.so), zc-box Bionic userspace, Pure Black OLED mode, and live GitHub-synced 15-plugin ARM64 Marketplace."
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://yhoanes.github.io/zcode-android/#faq-schema",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does ZCode for Android replace desktop Linux libsecret credential storage?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ZCode for Android replaces desktop D-Bus/libsecret (@napi-rs/keyring) natively with SecretStore.java, sealing a persistent 32-byte master key inside hardware-backed AndroidKeyStore AES-256-GCM and passing it solely in memory via ZCODE_CREDENTIAL_SECRET with zero plaintext secrets on disk."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does ZCode for Android require Root, Termux, or PRoot?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ZCode for Android runs 100% natively in Android userspace inside its own 10-byte prefix-aligned sandbox (com.zc.ide) via direct Linux kernel execve() with zero PRoot overhead and zero Termux dependency."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does ZCode's live ARM64 Plugin Marketplace work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ZCode's native Plugin Marketplace syncs directly against Yhoanes/antigravity-android-plugins/main/catalog.json with SHA-256 verification and offline fallback, wiring 15 native ARM64 Rust MCP plugins into ~/.zcode/cli/config.json and syncing SKILL.md bundles into ~/.zcode/skills/."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://yhoanes.github.io/zcode-android/">
+        <img src="assets/logo.png" alt="ZCode for Android icon" width="32" height="32" />
+        <span>ZCode for Android</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#comparison">Architecture</a>
+        <a href="#walkthrough">Interface</a>
+        <a href="#plugins">15 ARM64 Plugins</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://yhoanes.github.io/">All 6 IDEs</a>
+        <a class="nav-social-pill nav-social-pill--discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Discord</a>
+        <a class="nav-social-pill" href="https://github.com/Yhoanes/zcode-android" target="_blank" rel="noopener"><svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> GitHub</a>
+      </nav>
+    </div>
+    <div class="suite-bar">
+      <div class="container suite-bar-inner" aria-label="Android ARM64 IDE Suite">
+        <span class="suite-label">ARM64 Suite:</span>
+        <a class="suite-pill" href="../">Overview</a>
+        <a class="suite-pill" href="../antigravity-android/">
+          <img src="../antigravity-android/assets/logo.png" alt="" width="18" height="18" />
+          Antigravity
+        </a>
+        <a class="suite-pill" href="../opencode-android/">
+          <img src="../opencode-android/assets/logo.png" alt="" width="18" height="18" />
+          OpenCode
+        </a>
+        <a class="suite-pill" href="../claude-android/">
+          <img src="../claude-android/assets/logo.png" alt="" width="18" height="18" />
+          Claude Code
+        </a>
+        <a class="suite-pill" href="../codex-android/">
+          <img src="../codex-android/assets/logo.png" alt="" width="18" height="18" />
+          Codex
+        </a>
+        <a class="suite-pill" href="../deepseek-android/">
+          <img src="../deepseek-android/assets/logo.png" alt="" width="18" height="18" />
+          DeepSeek
+        </a>
+        <a class="suite-pill" href="../zcode-android/" aria-current="page">
+          <img src="../zcode-android/assets/logo.png" alt="" width="18" height="18" />
+          ZCode
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="version-pill">
+            <span class="version-dot" aria-hidden="true"></span>
+            <span id="live-release-badge">Latest Release &middot; ZCode v4.0 ARM64 &middot; Engineered by Yhoanes</span>
+          </div>
+          <h1>ZCode for Android</h1>
+          <p class="hero-lead">
+            Standalone <strong>ZCode (<code>zai-org/ZCode v4.0.0</code>)</strong> autonomous coding agent IDE and native <strong>ARM64 Android</strong> APK (<code>com.zc.ide</code>). Pairs <code>@zcode/web</code> (React 19) + <code>@zcode/server</code> (Hono) + <code>@zcode/cli</code> with hardware-backed <code>AndroidKeyStore AES-256-GCM</code> vault, a <code>~2.5s</code> Rust + Zstandard JNI bootstrap (<code>libzc_bootstrap.so</code>), Pure Black OLED mode, and a live GitHub-synced 15-plugin ARM64 Marketplace.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" id="download-apk-btn" href="https://github.com/Yhoanes/zcode-android/releases/latest">
+              Download Latest APK
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/Yhoanes/zcode-android">
+              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> View Source
+            </a>
+            <a class="btn btn-discord" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">
+              <svg class="icon-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Join Discord
+            </a>
+          </div>
+          <div class="checksum-box" id="checksum-box" hidden aria-label="APK SHA-256 checksum">
+            <code id="apk-sha"></code>
+            <button type="button" class="copy-btn" id="copy-sha-btn">Copy hash</button>
+          </div>
+        </div>
+
+        <div>
+          <div class="device-frame">
+            <div class="device-screen">
+              <img src="assets/home_workspace.jpg" alt="ZCode for Android autonomous coding workspace on ARM64" width="1800" height="2880" />
+            </div>
+            <p class="device-caption">
+              Authentic ZCode v4.0 React 19 workspace running locally on 127.0.0.1:45207 inside Android ARM64.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture Comparison -->
+    <section class="section" id="comparison">
+      <div class="container">
+        <h2>Hardware Keystore vault, Rust Zstd bootstrap &amp; zero overlays</h2>
+        <p class="section-intro">
+          Executes ZCode's Node <code>v24.22.3 LTS</code> + <code>node:sqlite</code> + <code>@lydell/node-pty-linux-arm64</code> runtime directly via Linux kernel <code>execve()</code> inside a 10-byte prefix-aligned Bionic userspace (<code>/data/user/0/com.zc.ide/files/usr</code> == <code>com.termux</code>).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Subsystem</th>
+                <th>ZCode for Android (by Yhoanes)</th>
+                <th>Desktop Electron / PRoot Setups</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Credential keyring</strong></td>
+                <td class="highlight-col">Hardware <code>AndroidKeyStore AES-256-GCM</code> (<code>SecretStore.java</code>) injecting <code>ZCODE_CREDENTIAL_SECRET</code> in RAM only</td>
+                <td>Desktop Linux D-Bus / <code>libsecret</code> crashes or plaintext fallback files</td>
+              </tr>
+              <tr>
+                <td><strong>Cold install bootstrap</strong></td>
+                <td class="highlight-col">Native Rust JNI <code>libzc_bootstrap.so</code>: <code>mmap</code> <code>ZIP_STORED</code> <code>.tar.zst</code> + SHA-256 + 31-byte ELF fixup in <strong>~2–3s</strong> (<code>&lt; 1 ms</code> daily boot)</td>
+                <td>Slow shell extraction and userspace <code>ptrace</code> penalties</td>
+              </tr>
+              <tr>
+                <td><strong>Native UI fusion</strong></td>
+                <td class="highlight-col">OTA in <em>Settings &rarr; General</em>, Pure Black OLED in <em>Settings &rarr; Appearance</em> &amp; ARM64 plugins in native <em>Plugin Marketplace</em> (0 floating clutter)</td>
+                <td>Foreign floating buttons or broken Electron menus</td>
+              </tr>
+              <tr>
+                <td><strong>Live plugin sync</strong></td>
+                <td class="highlight-col">Live SHA-256 sync against <code>antigravity-android-plugins/catalog.json</code> into <code>~/.zcode/cli/config.json</code> &amp; <code>~/.zcode/skills/</code></td>
+                <td>Manual JSON/CLI wiring</td>
+              </tr>
+              <tr>
+                <td><strong>OAuth &amp; Bionic shell</strong></td>
+                <td class="highlight-col">Chrome Custom Tabs OAuth (<code>zcode://oauth-success</code>) for Z.ai, BigModel, Google &amp; GitHub + Rust <code>zc-box</code> userspace</td>
+                <td>Loopback browser redirect failures in containers</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Engineering Pillars -->
+    <section class="section">
+      <div class="container">
+        <h2>Core engineering pillars</h2>
+        <p class="section-intro">
+          Packaged in a self-contained ~84 MB APK compiled via a 12-phase Gradle-free deterministic pipeline directly on Android ARM64 or Linux.
+        </p>
+
+        <div class="spec-grid">
+          <div class="spec-block">
+            <h3><code>GLM-5.4</code> / <code>GLM-5.3-Flash</code> &amp; BYOK</h3>
+            <p>Full desktop parity with Z.ai Coding Plan, BigModel, Google, GitHub, and custom OpenAI/Anthropic-compatible endpoints, interactive permission approvals, subagents, automations, and token analytics.</p>
+          </div>
+          <div class="spec-block">
+            <h3>Hardware <code>AndroidKeyStore</code> secret engine</h3>
+            <p>Seals a 32-byte master key inside Android's hardware keystore so provider credentials are never stored unencrypted on disk while remaining seamlessly unlocked across sessions.</p>
+          </div>
+          <div class="spec-block">
+            <h3>Pure-Bionic Rust <code>zc-box</code> userspace</h3>
+            <p>10-byte package parity (<code>com.zc.ide</code>) enables native <code>execve()</code> of <code>clang</code>, <code>rust</code>, <code>python</code>, <code>nodejs</code>, <code>ffmpeg</code>, <code>ghidra</code>, and <code>openjdk-21</code> via 4-thread parallel <code>pkg</code>.</p>
+          </div>
+          <div class="spec-block">
+            <h3>Pure Black OLED &amp; RSA-4096 GitHub OTA</h3>
+            <p>True `#000000` OLED appearance synced to Android status/navigation bars, paired with certificate-pinned in-place APK upgrades inside <em>Settings &rarr; General &rarr; App Updates</em>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Real Device Walkthrough -->
+    <section class="section" id="walkthrough">
+      <div class="container">
+        <h2>Real device walkthrough</h2>
+        <p class="section-intro">
+          Captured directly on Android ARM64 hardware running <code>com.zc.ide</code> on loopback port <code>45207</code>.
+        </p>
+
+        <div class="walkthrough-layout">
+          <div class="tab-list" role="tablist" aria-label="ZCode interface captures">
+            <button class="tab-btn" role="tab" aria-selected="true" aria-controls="zc-panel-home" id="zc-tab-home" type="button">
+              <strong>Autonomous Coding Workspace</strong>
+              <span>Full-width React 19 ZCode v4.0 workspace with integrated PTY &amp; mobile sidebar</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="zc-panel-glm" id="zc-tab-glm" type="button">
+              <strong>glm-5.4 Max Binary Analysis</strong>
+              <span>Autonomous ARM64 binary inspection &amp; structured engineering analysis</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="zc-panel-mcp" id="zc-tab-mcp" type="button">
+              <strong>Interactive MCP Approval</strong>
+              <span>Granular native tool permission prompts &amp; autonomous execution modes</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="zc-panel-mkt" id="zc-tab-mkt" type="button">
+              <strong>Live ARM64 Plugin Marketplace</strong>
+              <span>15 native ARM64 Rust MCP plugins synced live from GitHub with SHA-256 verification</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="zc-panel-oled" id="zc-tab-oled" type="button">
+              <strong>Pure Black OLED &amp; Usage Stats</strong>
+              <span>AMOLED appearance sync, model providers &amp; token activity telemetry</span>
+            </button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="zc-panel-sub" id="zc-tab-sub" type="button">
+              <strong>Skills &amp; Subagents Manager</strong>
+              <span>Auto-synced SKILL.md bundles, stdio MCP servers &amp; custom subagents</span>
+            </button>
+          </div>
+
+          <div>
+            <div class="device-frame tab-panel" id="zc-panel-home" role="tabpanel" aria-labelledby="zc-tab-home">
+              <div class="device-screen">
+                <img src="assets/home_workspace.jpg" alt="ZCode for Android home workspace" loading="lazy" />
+              </div>
+              <p class="device-caption">ZCode v4.0 autonomous workspace running natively on Android ARM64 without Electron or PRoot.</p>
+            </div>
+            <div class="device-frame tab-panel" id="zc-panel-glm" role="tabpanel" aria-labelledby="zc-tab-glm" hidden>
+              <div class="device-screen">
+                <img src="assets/agent_analysis_glm54.jpg" alt="ZCode glm-5.4 Max native binary analysis output" loading="lazy" />
+              </div>
+              <p class="device-caption">glm-5.4 Max executing native on-device binary inspection and structured reporting.</p>
+            </div>
+            <div class="device-frame tab-panel" id="zc-panel-mcp" role="tabpanel" aria-labelledby="zc-tab-mcp" hidden>
+              <div class="device-screen">
+                <img src="assets/mcp_live_approval.jpg" alt="ZCode live MCP tool approval prompt" loading="lazy" />
+              </div>
+              <p class="device-caption">Interactive permission approval flow before invoking native ARM64 MCP toolchains.</p>
+            </div>
+            <div class="device-frame tab-panel" id="zc-panel-mkt" role="tabpanel" aria-labelledby="zc-tab-mkt" hidden>
+              <div class="device-screen">
+                <img src="assets/plugin_marketplace.jpg" alt="ZCode native Plugin Marketplace showing Android ARM64 plugins" loading="lazy" />
+              </div>
+              <p class="device-caption">Native Plugin Marketplace live-synced against Yhoanes/antigravity-android-plugins.</p>
+            </div>
+            <div class="device-frame tab-panel" id="zc-panel-oled" role="tabpanel" aria-labelledby="zc-tab-oled" hidden>
+              <div class="device-screen">
+                <img src="assets/settings_appearance.jpg" alt="ZCode Appearance settings with Pure Black OLED mode" loading="lazy" />
+              </div>
+              <p class="device-caption">Pure Black Mode (OLED) inside ZCode's native Appearance settings synced to Android bars.</p>
+            </div>
+            <div class="device-frame tab-panel" id="zc-panel-sub" role="tabpanel" aria-labelledby="zc-tab-sub" hidden>
+              <div class="device-screen">
+                <img src="assets/settings_skills.jpg" alt="ZCode Skills and Subagents manager on Android" loading="lazy" />
+              </div>
+              <p class="device-caption">Installed Android ARM64 &amp; document skills automatically synced into ~/.zcode/skills/.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 15 Native ARM64 Plugins Table -->
+    <section class="section" id="plugins">
+      <div class="container">
+        <h2>15 live-synced native ARM64 MCP plugins</h2>
+        <p class="section-intro">
+          Pulled live from <a href="https://github.com/Yhoanes/antigravity-android-plugins">Yhoanes/antigravity-android-plugins</a> inside ZCode's native <em>Plugin Marketplace</em> with automatic MCP &amp; skill registration.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Native ARM64 Plugin</th>
+                <th>Version</th>
+                <th>Capabilities on Android ARM64</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>AGY Video Studio 3D (Rust)</strong></td>
+                <td><code>v3.0.2</code></td>
+                <td>18 Rust MCP tools + <strong>Blender 5.0.0 Headless</strong> (<code>Cycles</code> + <code>OpenImageDenoise</code>), <code>blender-3d-director</code> skill, 48 kHz DSP, 60 FPS <code>h264_mediacodec</code> GPU &amp; CapCut bridge</td>
+              </tr>
+              <tr>
+                <td><strong>PeakCut Pro: Live &amp; AI Clipper</strong></td>
+                <td><code>v1.0.0</code></td>
+                <td>12 Rust MCP tools for hot live-stream clipping (YouTube, Twitch &amp; Kick while live) &amp; <code>9:16</code> Shorts with <code>auto_face</code> tracking, karaoke captions &amp; offline Bionic <code>sherpa-onnx</code></td>
+              </tr>
+              <tr>
+                <td><strong>Remotion Studio Android</strong></td>
+                <td><code>v1.0.1</code></td>
+                <td>10 Rust MCP tools + ported <strong>Remotion 4.0.544</strong> (<code>musl</code> Rust compositor + Headless Chromium + <code>h264_mediacodec</code> GPU) for 60 FPS React/TypeScript video rendering</td>
+              </tr>
+              <tr>
+                <td><strong>Craft Anything + Ghidra</strong></td>
+                <td><code>v0.5.0</code></td>
+                <td>335 native Rust MCP tools (<code>&lt; 50 MB</code> RAM) for ELF/PE/Mach-O, APK/DEX, .NET/NativeAOT, WASM, ESP32/UF2, Godot <code>.pck</code>, Unity IL2CPP &amp; Wii <code>.dol</code> + ARM64 <strong>Ghidra 12.1.4</strong></td>
+              </tr>
+              <tr>
+                <td><strong>CLI-Anything Studio &amp; Hub</strong></td>
+                <td><code>v1.0.0</code></td>
+                <td>10 Rust MCP tools + <code>cli-hub v0.4.1</code> to stream-install <strong>103+ agent-native CLIs</strong> in <code>&lt; 3s</code>, Capability Matrices &amp; PEP 420 <code>52/52</code> harness validator</td>
+              </tr>
+              <tr>
+                <td><strong>ARTEX Security Suite (3 Plugins)</strong></td>
+                <td><code>v1.0.0</code></td>
+                <td><code>artex-audit</code> (Dual-Graph SQLite WAL + <code>:8787</code> console), <code>artex-recon</code> (SPA RBAC &amp; Shadow API recon), and <code>artex-defense</code> (Sigma, Suricata &amp; MITRE ATT&amp;CK v16)</td>
+              </tr>
+              <tr>
+                <td><strong>Game Studio 2D/3D &amp; Unity Studio</strong></td>
+                <td><code>v2.0 / v1.0</code></td>
+                <td>Godot 4.7 Vulkan + C++/Rust <code>GDExtension</code> + 100% local signed <code>.apk</code> builder, plus Unity 6.3 LTS URP + ported official <code>unity-cli v1.0.0</code></td>
+              </tr>
+              <tr>
+                <td><strong>AGY ADB Bridge, GitHub &amp; Chromium</strong></td>
+                <td><code>v1.0.1+</code></td>
+                <td>Standalone 6-digit wireless ADB (<code>127.0.0.1:5555</code> <code>uid=2000</code> without external Shizuku), 91-tool GitHub MCP, Headless ARM64 Chromium, Android CLI &amp; 28 Science skills</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <h2>Frequently asked questions</h2>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Does ZCode for Android require Root, Termux, or PRoot?</summary>
+            <p>No. It runs 100% natively in Android userspace inside its own standalone sandbox (<code>com.zc.ide</code>) with zero Termux dependency and zero <code>PRoot</code> overhead.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How are my API keys and OAuth tokens stored on Android?</summary>
+            <p><code>SecretStore.java</code> seals a 32-byte master key inside hardware-backed <code>AndroidKeyStore AES-256-GCM</code> and passes it only in memory to ZCode's credential store — replacing desktop Linux <code>libsecret</code> with zero plaintext keys on disk.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do newly published Android ARM64 plugins appear?</summary>
+            <p>ZCode's native <em>Plugin Marketplace</em> syncs live with <code>Yhoanes/antigravity-android-plugins/main/catalog.json</code>. Tapping refresh immediately lists newly released plugins with verified SHA-256 downloads without rebuilding the APK.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ZCode for Android</strong> &middot; Created &amp; engineered by <a href="https://github.com/Yhoanes">Yhoanes (Yhoanes Ander Mendoza Rodriguez)</a>.<br />
+        Licensed under Non-Commercial &amp; Mandatory Attribution (BY-NC) &middot; Upstream ZCode base: <a href="https://github.com/zai-org/ZCode">Apache 2.0</a>.
+      </div>
+      <div class="footer-links">
+        <a href="../">All 6 IDEs</a> &middot;
+        <a href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">Discord</a> &middot;
+        <a href="https://github.com/Yhoanes/zcode-android">Repository</a> &middot;
+        <a href="https://github.com/Yhoanes/zcode-android/releases">Releases</a> &middot;
+        <a href="https://yhoanes.github.io/llms.txt">llms.txt</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var currentSha = '';
+      var dlBtn = document.getElementById('download-apk-btn');
+      var shaBox = document.getElementById('checksum-box');
+      var shaCode = document.getElementById('apk-sha');
+      var copyBtn = document.getElementById('copy-sha-btn');
+      var badge = document.getElementById('live-release-badge');
+
+      fetch('https://api.github.com/repos/Yhoanes/zcode-android/releases/latest')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (release) {
+          if (!release) return;
+          if (badge && release.tag_name) {
+            badge.textContent = 'Latest Release (' + release.tag_name + ') \u00b7 ZCode v4.0 ARM64 \u00b7 Engineered by Yhoanes';
+          }
+          var assets = Array.isArray(release.assets) ? release.assets : [];
+          var apk = null;
+          for (var i = 0; i < assets.length; i++) {
+            if (assets[i].name && /\.apk$/i.test(assets[i].name)) { apk = assets[i]; break; }
+          }
+          if (apk && apk.browser_download_url && dlBtn) { dlBtn.href = apk.browser_download_url; }
+          if (apk && apk.digest && shaBox && shaCode) {
+            currentSha = String(apk.digest).replace(/^sha256:/i, '');
+            shaCode.textContent = 'SHA-256: ' + currentSha;
+            shaBox.removeAttribute('hidden');
+          }
+        })
+        .catch(function () {});
+
+      if (copyBtn && navigator.clipboard) {
+        copyBtn.addEventListener('click', function () {
+          if (!currentSha) return;
+          navigator.clipboard.writeText(currentSha).then(function () {
+            copyBtn.textContent = 'Copied';
+            setTimeout(function () { copyBtn.textContent = 'Copy hash'; }, 1800);
+          });
+        });
+      }
+
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var targetId = tab.getAttribute('aria-controls');
+          tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
+          panels.forEach(function (p) {
+            if (p.id === targetId) { p.removeAttribute('hidden'); }
+            else { p.setAttribute('hidden', ''); }
+          });
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

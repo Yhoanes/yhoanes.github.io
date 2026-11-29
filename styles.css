@@ -506,6 +506,7 @@ h2 {
 .ide-card--claude { --ide-accent: #e07a5f; }
 .ide-card--codex { --ide-accent: #2dd4bf; }
 .ide-card--deepseek { --ide-accent: #6ea8fe; }
+.ide-card--zcode { --ide-accent: #a855f7; }
 
 .ide-card-head {
   display: flex;

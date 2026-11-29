@@ -1,6 +1,6 @@
 # Yhoanes (Yhoanes Ander Mendoza Rodriguez) — Software & AI Systems Engineering
 
-> Creator of the **Native ARM64 Android Agentic IDE Suite**: standalone bare-metal Android `Bionic` autonomous coding IDEs and reverse-engineering APKs for **Google Antigravity**, **OpenCode**, **Anthropic Claude Code**, **OpenAI Codex**, and **DeepSeek Harness Desktop** — engineered with native Rust userspace engines (`agy-box`, `oc-box`, `cc-box`, `ce-box`, `ds-box`), 335-tool Rust MCP binary triage (`Craft Anything`), and native ARM64 `Ghidra 12.1.4` without PRoot, QEMU, or root.
+> Creator of the **Native ARM64 Android Agentic IDE Suite (6 Standalone APKs)**: bare-metal Android `Bionic` autonomous coding IDEs and reverse-engineering environments for **Google Antigravity**, **OpenCode**, **Anthropic Claude Code**, **OpenAI Codex**, **DeepSeek Harness Desktop**, and **ZCode** — engineered with native Rust userspace engines (`agy-box`, `oc-box`, `cc-box`, `ce-box`, `ds-box`, `zc-box`), **15 Native ARM64 MCP Plugins** (`Blender 5.0 Headless 3D`, `Craft Anything` 335 binary tools, `Ghidra 12.1.4`, `ARTEX Security`, `Godot 4`, `Unity 6`), and zero PRoot/QEMU overhead.
 
 ## Canonical Profiles & Official Documentation Pages
 - Main Engineering Hub: https://yhoanes.github.io/
@@ -9,46 +9,35 @@
 - Claude Code for Android: https://yhoanes.github.io/claude-android/
 - Codex for Android: https://yhoanes.github.io/codex-android/
 - DeepSeek for Android (Harness Desktop): https://yhoanes.github.io/deepseek-android/
+- ZCode for Android: https://yhoanes.github.io/zcode-android/
 - GitHub Profile: https://github.com/Yhoanes
 - Official Discord Community (Yhoanes · ARM64 & AI Lab): https://discord.gg/BuMGkGCtBv
 
-## Native ARM64 Android Agentic IDE Suite (5 Standalone APKs)
+## Native ARM64 Android Agentic IDE Suite (6 Standalone APKs)
 
-### 1. Antigravity for Android (`com.agy`, port `45157`)
-- Repository: https://github.com/Yhoanes/antigravity-android
-- Latest Signed APK: https://github.com/Yhoanes/antigravity-android/releases/latest
-- Official Page: https://yhoanes.github.io/antigravity-android/
-- Highlights: Standalone Google Antigravity IDE (`v2.32.1`, Android 7.0+ ARM64), binary-patched `liblanguage_server.so` (`seccomp`/`CLONE_NEWUSER` bypass), `liblse_compat.so` ARMv8.0-A atomics emulation, single-binary Rust `agy-box` (`398` direct `execve` symlinks, `1,222.17 MB/s` UFS reads, `84,395 IOPS`), Gemini 4 (Carbon/Argon/Hydrogen) + Claude 5.5 + Orchestrator, bidirectional WebRTC Live Voice, and the fused *Built for Android* OTA Marketplace.
+1. **Antigravity for Android (`com.agy`, `:45157`)** — https://github.com/Yhoanes/antigravity-android · [Official Page](https://yhoanes.github.io/antigravity-android/)
+   Standalone Google Antigravity IDE, binary-patched `seccomp`/`CLONE_NEWUSER` bypass, `liblse_compat.so` ARMv8.0-A atomics emulation, Rust `agy-box` (`398` direct `execve` symlinks, `1,222.17 MB/s` UFS reads, `84,395 IOPS`), Gemini 4 + Claude 5.5 + Orchestrator, WebRTC Live Voice, and the fused 15-plugin *Built for Android* Marketplace.
 
-### 2. OpenCode for Android (`com.oc.ide`, port `45167`)
-- Repository: https://github.com/Yhoanes/opencode-android
-- Latest Signed APK: https://github.com/Yhoanes/opencode-android/releases/latest
-- Official Page: https://yhoanes.github.io/opencode-android/
-- Highlights: 100% Pure Android Bionic `OpenCode v2.3.0` (`ELF 64-bit PIE` linked directly against `/system/bin/linker64`, zero Glibc shim, zero PRoot), 10-byte prefix parity (`com.oc.ide` == `com.termux`), `<200 ms` `CookieManager` session pairing, 75+ AI providers, persistent Rust `opencode-pty v8` + `oc-box v0.3.0`, and zero-restart hot-reloading ARM64 MCP extensions inside *Settings -> Extensions -> Plugins*.
+2. **OpenCode for Android (`com.oc.ide`, `:45167`)** — https://github.com/Yhoanes/opencode-android · [Official Page](https://yhoanes.github.io/opencode-android/)
+   100% Pure Android Bionic OpenCode (`ELF 64-bit PIE` linked directly against `/system/bin/linker64`, zero Glibc shim), 10-byte prefix parity, `<200 ms` `CookieManager` session pairing, 75+ AI providers, Rust `opencode-pty v8` + `oc-box`, and hot-reloading ARM64 MCP extensions.
 
-### 3. Claude Code for Android (`com.cc.ide`, port `45177`)
-- Repository: https://github.com/Yhoanes/claude-android
-- Latest Signed APK: https://github.com/Yhoanes/claude-android/releases/latest
-- Official Page: https://yhoanes.github.io/claude-android/
-- Highlights: Official Anthropic Claude Code Full-Editor UI (`v2.1.325`) paired with native ARM64 `claude.elf` and Bionic Node Extension Host, Claude.ai Subscription OAuth + hardware-backed `AndroidKeyStore AES-256-GCM` secret vault (`SecretStore`), per-boot 256-bit `CC_HOST_TOKEN`, multi-project Android SAF sidebar, docked `xterm.js` PTY terminal (`cc-box`), on-demand native `AudioRecord` voice dictation, and 1-Tap ARM64 MCP Plugins & `.skill` Hub.
+3. **Claude Code for Android (`com.cc.ide`, `:45177`)** — https://github.com/Yhoanes/claude-android · [Official Page](https://yhoanes.github.io/claude-android/)
+   Official Anthropic Claude Code Full-Editor UI + native ARM64 `claude.elf`, Claude.ai OAuth + hardware `AndroidKeyStore AES-256-GCM` vault, multi-project SAF sidebar, docked `xterm.js` PTY (`cc-box`), voice dictation, and 1-Tap ARM64 Plugins & Skills Hub.
 
-### 4. Codex for Android (`com.ce.ide`, port `45197`)
-- Repository: https://github.com/Yhoanes/codex-android
-- Latest Signed APK: https://github.com/Yhoanes/codex-android/releases/latest
-- Official Page: https://yhoanes.github.io/codex-android/
-- Highlights: Official OpenAI Codex VS Code Extension UI (`v26.51111`) paired with static ARM64 `codex.elf` (`0.169.0`) and `codex-code-mode-host` (`~30 ms` GPT-6 Code Mode `grpc+stdio://` MCP orchestration), `O(1)` byte-indexed `webview-bundle.pak` serving 15,350 modules in `<2 ms`, ChatGPT & GitHub Copilot OAuth, GPT-6.1 Sol / GPT-6 Astra / GPT-5.6 models, inline composer mobile workspace switcher, `HMAC-SHA256` loopback security, and live `config/mcpServer/reload` MCP Marketplace.
+4. **Codex for Android (`com.ce.ide`, `:45197`)** — https://github.com/Yhoanes/codex-android · [Official Page](https://yhoanes.github.io/codex-android/)
+   Official OpenAI Codex Extension UI + static ARM64 `codex.elf` & `codex-code-mode-host` (`~30 ms` GPT-6 Code Mode `grpc+stdio://` MCP orchestration), `O(1)` `webview-bundle.pak` (`<2 ms` for 15,350 modules), inline SAF workspace bar, and `HMAC-SHA256` loopback security.
 
-### 5. DeepSeek for Android (`com.ds.ide`, port `45187`)
-- Repository: https://github.com/Yhoanes/deepseek-android
-- Latest Signed APK: https://github.com/Yhoanes/deepseek-android/releases/latest
-- Official Page: https://yhoanes.github.io/deepseek-android/
-- Highlights: Authentic **DeepSeek Harness Desktop (`@deepseek-ai/dsh`)** workspace in a self-contained ~99 MB APK, native Rust + Zstandard `mmap` JNI cold-install bootstrap (`libds_bootstrap.so` extracting in `~2.5s`, `<1 ms` daily boot), pure-Bionic Rust `ds-box v0.3.1`, 1-click DeepSeek PKCE OAuth, offline `sherpa-onnx` SenseVoice speech input, Standard & Creator (`cordis`) agent presets, and zero-restart `dsh-hmr` ARM64 MCP plugins.
+5. **DeepSeek for Android (`com.ds.ide`, `:45187`)** — https://github.com/Yhoanes/deepseek-android · [Official Page](https://yhoanes.github.io/deepseek-android/)
+   Authentic DeepSeek Harness Desktop (`@deepseek-ai/dsh`), `~2.5s` Rust + Zstandard `mmap` JNI bootstrap (`libds_bootstrap.so`), `ds-box`, PKCE OAuth, offline `sherpa-onnx` SenseVoice STT, and zero-restart Cordis HMR ARM64 plugins.
 
-## Shared Native ARM64 MCP Plugin Ecosystem
+6. **ZCode for Android (`com.zc.ide`, `:45207`)** — https://github.com/Yhoanes/zcode-android · [Official Page](https://yhoanes.github.io/zcode-android/)
+   Standalone `zai-org/ZCode v4.0.0` (`@zcode/web` React 19 + Hono + `@zcode/cli`) with `GLM-5.4` / `GLM-5.3-Flash` & BYOK, hardware `AndroidKeyStore AES-256-GCM` keyring (`SecretStore.java`), `~2.5s` Rust Zstd JNI bootstrap (`libzc_bootstrap.so`), `zc-box` Bionic userspace, Pure Black OLED mode, and live GitHub `catalog.json` ARM64 Plugin Marketplace sync.
+
+## 15-Plugin Native ARM64 MCP Ecosystem (`Yhoanes/antigravity-android-plugins`)
 - Repository: https://github.com/Yhoanes/antigravity-android-plugins
-- Included Native ARM64 Toolchains: **Craft Anything + Ghidra 12.1.4** (`v0.5.0`, 335 Rust MCP tools + native ARM64 Ghidra `decompile`/`sleigh`), **AGY Video Studio** (`h264_mediacodec` GPU), **AGY Video Gen** (Rust AI video diffusion), **Game Studio 2D/3D** (`v2.0.0`, Godot 4 Vulkan + `GDExtension` + local `.apk` builder), **Unity Studio Android** (`v1.0.0`, Unity 6.3 LTS + ported `unity-cli v1.0.0`), **AGY ADB Bridge** (`v1.0.1`, wireless 6-digit `uid=2000` TCP `127.0.0.1:5555`), **GitHub MCP** (91 tools), **Chrome DevTools** (headless ARM64 Chromium), and **Android CLI & Science Suite**.
+- Catalog: **AGY Video Studio 3D** (`v3.0.2`, Blender 5.0.0 Headless `Cycles` + `h264_mediacodec` GPU), **PeakCut Pro** (live Kick/Twitch/YouTube clipper + `auto_face`), **Remotion Studio 4.0**, **Craft Anything + Ghidra 12.1.4** (335 Rust MCP tools), **CLI-Anything Studio & Hub** (103+ agent CLIs), **ARTEX Security Suite** (`artex-audit`, `artex-recon`, `artex-defense`), **Game Studio 2D/3D** (Godot 4.7 Vulkan + `GDExtension` + local `.apk` builder), **Unity Studio Android** (Unity 6.3 LTS + `unity-cli`), **AGY ADB Bridge** (6-digit wireless `uid=2000`), **GitHub MCP** (91 tools), **Chrome DevTools** (headless ARM64 Chromium), **Android CLI**, and **Science (Android Clean)**.
 
 ## Other Open-Source Repositories by Yhoanes
-- **AI Engineering Harness**: https://github.com/Yhoanes/ai-engineering-harness — Deterministic governance, JSON-Schema Task Contracts, RBAC authority matrices, secret scanning, and context packing framework for AI coding agents (`Python 3.11+`, 684 automated tests).
-- **Ferretería 7 Hermanos ERP**: https://github.com/Yhoanes/ferreteria-7-hermanos — Enterprise hardware store ERP, multi-warehouse inventory ledger, and POS system (`Django 6.0`, `PostgreSQL`, `ReportLab`, `OpenPyXL`).
-- **Albion Online Flip Finder**: https://github.com/Yhoanes/albion-flip-finder — Real-time NATS stream market arbitrage scanner and profit calculator for Android (`Kotlin 2.0`, `MVVM`, `Coroutines`).
+- **AI Engineering Harness**: https://github.com/Yhoanes/ai-engineering-harness
+- **Ferretería 7 Hermanos ERP**: https://github.com/Yhoanes/ferreteria-7-hermanos
+- **Albion Online Flip Finder**: https://github.com/Yhoanes/albion-flip-finder
