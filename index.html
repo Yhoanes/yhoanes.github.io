@@ -4,16 +4,16 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="DgvjRDzGBHEDhDBqfUjo9qhoZBdBrGkTyBmM5uWyEOc" />
-  <title>Yhoanes — Native ARM64 Android Agentic IDEs</title>
-  <meta name="description" content="Six standalone bare-metal Android ARM64 coding IDEs engineered by Yhoanes: Antigravity, OpenCode, Claude Code, Codex, DeepSeek, and ZCode. Zero PRoot, Rust Bionic runtimes, and 15 ARM64 MCP plugins." />
+  <title>Yhoanes — 10 Native ARM64 Android Agentic IDEs &amp; Gateways</title>
+  <meta name="description" content="Ten standalone bare-metal Android ARM64 coding IDEs and AI Gateways engineered by Yhoanes: Antigravity, OpenCode, Claude Code, Codex, DeepSeek, ZCode, OpenClaw, Hermes, Qwen Code, and Kimi Code. Zero PRoot and 17 Rust MCP plugins." />
   <meta name="author" content="Yhoanes Ander Mendoza Rodriguez" />
   <link rel="canonical" href="https://yhoanes.github.io/" />
   <link rel="alternate" type="text/plain" title="LLM Documentation" href="https://yhoanes.github.io/llms.txt" />
   <link rel="icon" type="image/png" href="assets/yhoanes-avatar.png" />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Yhoanes — Native ARM64 Android Agentic IDEs" />
-  <meta property="og:description" content="Standalone Android ARM64 APKs for Antigravity, OpenCode, Claude Code, Codex, DeepSeek &amp; ZCode. Direct kernel execve() with zero PRoot." />
+  <meta property="og:title" content="Yhoanes — 10 Native ARM64 Android Agentic IDEs &amp; Gateways" />
+  <meta property="og:description" content="Standalone Android ARM64 APKs for Antigravity, OpenCode, Claude Code, Codex, DeepSeek, ZCode, OpenClaw, Hermes, Qwen Code &amp; Kimi Code. Direct kernel execve() with zero PRoot." />
   <meta property="og:url" content="https://yhoanes.github.io/" />
   <meta property="og:image" content="https://yhoanes.github.io/assets/og-suite.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=11" />
+  <link rel="stylesheet" href="styles.css?v=12" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -42,7 +42,7 @@
     },
     {
       "@type": "ItemList",
-      "name": "Native ARM64 Android IDEs & MCP Plugin Marketplace by Yhoanes",
+      "name": "10 Native ARM64 Android Agentic IDEs & 17 MCP Plugins by Yhoanes",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -83,8 +83,32 @@
         {
           "@type": "ListItem",
           "position": 7,
+          "url": "https://yhoanes.github.io/openclaw-android/",
+          "name": "OpenClaw for Android"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "url": "https://yhoanes.github.io/hermes-android/",
+          "name": "Hermes Agent for Android"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "url": "https://yhoanes.github.io/qwen-android/",
+          "name": "Qwen Code for Android"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "url": "https://yhoanes.github.io/kimi-android/",
+          "name": "Kimi Code for Android"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
           "url": "https://github.com/Yhoanes/antigravity-android-plugins",
-          "name": "15 Native ARM64 MCP Plugins Marketplace"
+          "name": "17 Native ARM64 MCP Plugins Marketplace"
         }
       ]
     }
@@ -108,6 +132,10 @@
         <a class="topbar-link" href="codex-android/">Codex</a>
         <a class="topbar-link" href="deepseek-android/">DeepSeek</a>
         <a class="topbar-link" href="zcode-android/">ZCode</a>
+        <a class="topbar-link" href="openclaw-android/">OpenClaw</a>
+        <a class="topbar-link" href="hermes-android/">Hermes</a>
+        <a class="topbar-link" href="qwen-android/">Qwen</a>
+        <a class="topbar-link" href="kimi-android/">Kimi</a>
       </nav>
       <div class="topbar-actions">
         <a class="icon-pill icon-pill--support" href="#support" data-open-support><svg class="svg-fill" style="width:14px;height:14px;" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3h11l4.2 5.4-9.7 12.6L2.3 8.4 6.5 3zm1.3 2.2L5.3 8.4h13.4l-2.5-3.2H7.8zm4.2 12.6 5.9-7.6H6.1l5.9 7.6z"/></svg> <span>Sponsor</span></a>
@@ -123,14 +151,14 @@
       <div class="container">
         <div class="eyebrow">
           <span class="eyebrow-dot" aria-hidden="true"></span>
-          <span>Native ARM64 Android Suite &middot; Zero PRoot</span>
+          <span>10 Native ARM64 Android Environments &middot; Zero PRoot</span>
         </div>
         <h1>Autonomous coding IDEs, native on Android silicon.</h1>
         <p class="hero-sub">
-          Engineered by <strong>Yhoanes</strong>. Six standalone Bionic APKs executing directly via Linux kernel <code>execve()</code> with Rust userspace engines and 15 native ARM64 MCP toolchains.
+          Engineered by <strong>Yhoanes</strong>. Ten standalone Bionic &amp; Glibc APKs executing directly via Linux kernel <code>execve()</code> with Rust userspace engines and 17 native ARM64 MCP toolchains.
         </p>
         <div class="hero-ctas">
-          <a class="btn btn-light" href="#suite">Explore the Suite</a>
+          <a class="btn btn-light" href="#suite">Explore the 10 IDEs</a>
           <a class="btn btn-blurple" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Join Discord</a>
           <a class="btn btn-dark" href="https://github.com/Yhoanes" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> @Yhoanes</a>
         </div>
@@ -143,6 +171,10 @@
             <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="codex"><img src="codex-android/assets/logo.png" alt="" /> Codex</button>
             <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="deepseek"><img src="deepseek-android/assets/logo.png" alt="" /> DeepSeek</button>
             <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="zcode"><img src="zcode-android/assets/logo.png" alt="" /> ZCode</button>
+            <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="openclaw"><img src="openclaw-android/assets/logo.png" alt="" /> OpenClaw</button>
+            <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="hermes"><img src="hermes-android/assets/logo.png" alt="" /> Hermes</button>
+            <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="qwen"><img src="qwen-android/assets/logo.png" alt="" /> Qwen Code</button>
+            <button type="button" class="dock-item" role="tab" aria-selected="false" data-ws-select="kimi"><img src="kimi-android/assets/logo.png" alt="" /> Kimi Code</button>
           </div>
 
           <div id="seamless-workspace" class="landscape-canvas"></div>
@@ -154,7 +186,7 @@
     <div class="container">
       <div class="metrics-band">
         <div class="metric-cell">
-          <div class="metric-num">6 IDEs</div>
+          <div class="metric-num">10 IDEs</div>
           <div class="metric-label">Standalone side-by-side ARM64 APKs</div>
         </div>
         <div class="metric-cell">
@@ -162,8 +194,8 @@
           <div class="metric-label">Sequential UFS read throughput</div>
         </div>
         <div class="metric-cell">
-          <div class="metric-num">15 Plugins</div>
-          <div class="metric-label">Blender 5, Ghidra 12.1 &amp; ARTEX</div>
+          <div class="metric-num">17 Plugins</div>
+          <div class="metric-label">Blender 5, Ghidra 12.1 &amp; Device Hub</div>
         </div>
         <div class="metric-cell">
           <div class="metric-num">0% PRoot</div>
@@ -172,12 +204,12 @@
       </div>
     </div>
 
-    <!-- Clean Hairline 6-IDE Matrix -->
+    <!-- Clean Hairline 10-IDE Matrix (Symmetrical 2x5 Grid) -->
     <section class="section-clean" id="suite">
       <div class="container">
         <div class="section-head">
-          <h2>Six environments. One bare-metal foundation.</h2>
-          <p class="section-sub">Each IDE runs in an isolated 10-byte Bionic userspace with dedicated loopback ports, RSA-4096 OTA updates, and zero Termux dependency.</p>
+          <h2>Ten environments. One bare-metal foundation.</h2>
+          <p class="section-sub">Every IDE and AI Gateway runs in an isolated 10-byte Bionic userspace with dedicated loopback ports, Keystore vaults, RSA-4096 OTA updates, and zero Termux dependency.</p>
         </div>
 
         <div class="ide-matrix">
@@ -185,7 +217,7 @@
             <div>
               <div class="ide-tile-top">
                 <img class="ide-tile-icon" src="antigravity-android/assets/logo.png" alt="Antigravity" width="36" height="36" />
-                <span class="ide-ver" data-release-badge="Yhoanes/antigravity-android">v2.36.1</span>
+                <span class="ide-ver" data-release-badge="Yhoanes/antigravity-android">v2.37.0</span>
               </div>
               <h3><a href="antigravity-android/">Antigravity</a></h3>
               <p>Google Antigravity IDE with Rust <code>agy-box</code>, Gemini 4 / Claude 5.5, WebRTC Live Voice, and headless Ghidra 12.1.4.</p>
@@ -203,7 +235,7 @@
                 <span class="ide-ver" data-release-badge="Yhoanes/opencode-android">v2.4.2-r1</span>
               </div>
               <h3><a href="opencode-android/">OpenCode</a></h3>
-              <p>100% Pure Android Bionic <code>/system/bin/linker64</code> engine with zero Glibc shim, 75+ AI providers, and <code>opencode-pty v8</code>.</p>
+              <p>100% Pure Android Bionic <code>/system/bin/linker64</code> engine with zero Glibc shim, 75+ AI providers, and <code>opencode-pty v9</code>.</p>
             </div>
             <div class="ide-tile-foot">
               <a class="link-arrow" href="opencode-android/">Explore <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
@@ -270,6 +302,66 @@
               <a class="link-muted" data-release-dl="Yhoanes/zcode-android" href="https://github.com/Yhoanes/zcode-android/releases/latest">Download APK</a>
             </div>
           </article>
+
+          <article class="ide-tile">
+            <div>
+              <div class="ide-tile-top">
+                <img class="ide-tile-icon" src="openclaw-android/assets/logo.png" alt="OpenClaw" width="36" height="36" />
+                <span class="ide-ver" data-release-badge="Yhoanes/openclaw-android">v2026.11.13-r2</span>
+              </div>
+              <h3><a href="openclaw-android/">OpenClaw</a></h3>
+              <p>Complete on-device OpenClaw Gateway, Control UI, WhatsApp/Telegram/Discord channels, <code>sqlite-vec</code> memory, and <code>ow-box</code>.</p>
+            </div>
+            <div class="ide-tile-foot">
+              <a class="link-arrow" href="openclaw-android/">Explore <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+              <a class="link-muted" data-release-dl="Yhoanes/openclaw-android" href="https://github.com/Yhoanes/openclaw-android/releases/latest">Download APK</a>
+            </div>
+          </article>
+
+          <article class="ide-tile">
+            <div>
+              <div class="ide-tile-top">
+                <img class="ide-tile-icon" src="hermes-android/assets/logo.png" alt="Hermes" width="36" height="36" />
+                <span class="ide-ver" data-release-badge="Yhoanes/hermes-android">v2026.9.24-r1</span>
+              </div>
+              <h3><a href="hermes-android/">Hermes</a></h3>
+              <p>Nous Research Hermes Agent Webapp &amp; <code>GatewayRunner</code> on isolated <code>CPython 3.14.9</code> (118 ARM64 wheels + <code>uv 0.13.5</code>).</p>
+            </div>
+            <div class="ide-tile-foot">
+              <a class="link-arrow" href="hermes-android/">Explore <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+              <a class="link-muted" data-release-dl="Yhoanes/hermes-android" href="https://github.com/Yhoanes/hermes-android/releases/latest">Download APK</a>
+            </div>
+          </article>
+
+          <article class="ide-tile">
+            <div>
+              <div class="ide-tile-top">
+                <img class="ide-tile-icon" src="qwen-android/assets/logo.png" alt="Qwen Code" width="36" height="36" />
+                <span class="ide-ver" data-release-badge="Yhoanes/qwen-android">v0.29.1-r4</span>
+              </div>
+              <h3><a href="qwen-android/">Qwen Code</a></h3>
+              <p>Official <code>QwenLM/qwen-code</code> React Web Shell &amp; <code>qwen serve</code> daemon in a 93 MB APK with zero-restart MCP hot-reload.</p>
+            </div>
+            <div class="ide-tile-foot">
+              <a class="link-arrow" href="qwen-android/">Explore <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+              <a class="link-muted" data-release-dl="Yhoanes/qwen-android" href="https://github.com/Yhoanes/qwen-android/releases/latest">Download APK</a>
+            </div>
+          </article>
+
+          <article class="ide-tile">
+            <div>
+              <div class="ide-tile-top">
+                <img class="ide-tile-icon" src="kimi-android/assets/logo.png" alt="Kimi Code" width="36" height="36" />
+                <span class="ide-ver" data-release-badge="Yhoanes/kimi-android">v2.8.1-r2</span>
+              </div>
+              <h3><a href="kimi-android/">Kimi Code</a></h3>
+              <p>Moonshot AI <code>kap-server</code> + Vue 3 Desktop UI + docked <code>xterm.js</code> WebSocket PTY in a 75 MB APK (<code>~1.3s</code> cold boot).</p>
+            </div>
+            <div class="ide-tile-foot">
+              <a class="link-arrow" href="kimi-android/">Explore <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+              <a class="link-muted" data-release-dl="Yhoanes/kimi-android" href="https://github.com/Yhoanes/kimi-android/releases/latest">Download APK</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -294,37 +386,39 @@
             <text x="40" y="92" fill="#8a929e" font-family="JetBrains Mono, monospace" font-size="11.5">aarch64 · Zero PRoot</text>
 
             <rect x="365" y="28" width="230" height="94" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(94,158,255,0.4)"/>
-            <text x="389" y="66" fill="#f7f8fa" font-family="Inter, sans-serif" font-size="14" font-weight="600">Rust Bionic Runtime</text>
-            <text x="389" y="92" fill="#8a929e" font-family="JetBrains Mono, monospace" font-size="11.5">agy/oc/cc/ce/ds/zc-box</text>
+            <text x="389" y="66" fill="#f7f8fa" font-family="Inter, sans-serif" font-size="14" font-weight="600">10 Rust Bionic Engines</text>
+            <text x="389" y="92" fill="#8a929e" font-family="JetBrains Mono, monospace" font-size="11.5">10-byte prefix · mmap Zstd</text>
 
             <rect x="710" y="28" width="234" height="94" rx="12" fill="rgba(255,255,255,0.02)" stroke="rgba(255,255,255,0.11)"/>
-            <text x="734" y="66" fill="#f7f8fa" font-family="Inter, sans-serif" font-size="14" font-weight="600">15 Native MCP Engines</text>
-            <text x="734" y="92" fill="#8a929e" font-family="JetBrains Mono, monospace" font-size="11.5">Ghidra · Blender 5 · Godot 4</text>
+            <text x="734" y="66" fill="#f7f8fa" font-family="Inter, sans-serif" font-size="14" font-weight="600">17 Native MCP Engines</text>
+            <text x="734" y="92" fill="#8a929e" font-family="JetBrains Mono, monospace" font-size="11.5">Ghidra · Blender 5 · Office</text>
           </svg>
         </div>
       </div>
     </section>
 
-    <!-- Minimalist Hairline Ledger: Complete 15-Plugin Native ARM64 Catalog -->
+    <!-- Minimalist Hairline Ledger: Complete 17-Plugin Native ARM64 Catalog -->
     <section class="section-clean" id="ecosystem">
       <div class="container">
         <div class="section-head">
-          <h2>15 Native ARM64 MCP Plugins.</h2>
-          <p class="section-sub">Live OTA catalog of compiled Rust &amp; Bionic toolchains shared across all six Android IDEs &mdash; <a class="link-arrow" href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">View Catalog on GitHub <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></p>
+          <h2>17 Native ARM64 MCP Plugins.</h2>
+          <p class="section-sub">Live OTA catalog of compiled Rust &amp; Bionic toolchains shared across all ten Android environments &mdash; <a class="link-arrow" href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">View Catalog on GitHub <svg class="svg-ic" style="width:14px;height:14px;" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a></p>
         </div>
 
         <div class="clean-ledger">
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">Craft Anything + Ghidra 12.1.4</a></div><div class="ledger-ver">v0.5.0 · 335 tools</div><div class="ledger-desc">Native ARM64 Rust MCP binary reverse-engineering suite (ELF, PE, Mach-O, APK/DEX, .NET/NativeAOT, WASM, CUDA/PTX, ESP32/UF2, Godot <code>.pck</code>, Unity IL2CPP, Wii <code>.dol</code>) plus on-demand headless Ghidra 12.1.4 decompilation.</div></div>
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">AGY Video Studio 3D (Rust)</a></div><div class="ledger-ver">v3.0.2 · 18 tools</div><div class="ledger-desc">Bare-metal Blender 5.0.0 Headless (<code>Cycles</code> + <code>OpenImageDenoise</code>), 48 kHz stereo DSP, 60 FPS hardware GPU <code>h264_mediacodec</code> rendering, and rootless CapCut bridge.</div></div>
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">Game Studio 2D/3D</a></div><div class="ledger-ver">v2.0.0 · 16 tools</div><div class="ledger-desc">Godot 4.7 Vulkan engine with native ARM64 C++/Rust <code>GDExtension</code> compiler, 100% local offline signed <code>.apk</code> builder, and live 120–144 FPS profiler.</div></div>
+          <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">AGY Device Hub (Rescue Bridge)</a></div><div class="ledger-ver">v1.0.0 · 14 tools</div><div class="ledger-desc">Cross-device IT diagnostics &amp; repair for Windows, macOS &amp; Linux PCs (LAN, Tailscale, USB Tethering), external Android phones over USB-C OTG (<code>127.0.0.1:45159</code>), and USB-Serial UART.</div></div>
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">Unity Studio Android</a></div><div class="ledger-ver">v1.0.0 · 13 tools</div><div class="ledger-desc">Ported official <code>unity-cli v1.0.0</code> for Unity 6.3 LTS URP 2D/3D scaffolding, deterministic YAML/<code>.meta</code> auditing, $0 GameCI builds, and live <code>rish</code> debugging.</div></div>
+          <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">AGY Office Studio (Rust ARM64)</a></div><div class="ledger-ver">v1.0.0 · 12 tools</div><div class="ledger-desc">Zero-Python/LibreOffice offline Office engine generating &amp; auditing Word (<code>.docx</code> APA 7, IEEE, Vancouver), Excel (<code>.xlsx</code> live formulas), PowerPoint (<code>.pptx</code>), and PDF 1.4.</div></div>
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">PeakCut Pro: Live &amp; AI Clipper</a></div><div class="ledger-ver">v1.0.0 · 12 tools</div><div class="ledger-desc">Hot live-stream clipping (YouTube Live, Twitch, Kick) and 9:16 Shorts with active-speaker <code>auto_face</code> tracking, karaoke captions, and offline Bionic <code>sherpa-onnx</code>.</div></div>
+          <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">ARTEX Audit Core &amp; Dual-Graph</a></div><div class="ledger-ver">v1.0.0 · 12 tools</div><div class="ledger-desc">Authorized security auditing engine on SQLite 3.54 WAL featuring Asset + Exploration Dual-Graphs, <code>artex-guard</code> scope gates, and local <code>127.0.0.1:8787</code> console.</div></div>
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">Remotion Studio Android</a></div><div class="ledger-ver">v1.0.1 · 10 tools</div><div class="ledger-desc">Ported Remotion 4.0.544 engine (<code>musl</code> ARM64 Rust compositor, Headless Chromium, and <code>h264_mediacodec</code> GPU) for deterministic 60 FPS React/TypeScript video.</div></div>
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">CLI-Anything Studio &amp; Hub</a></div><div class="ledger-ver">v1.0.0 · 10 tools</div><div class="ledger-desc">Streams 103+ agent-native CLIs from CLI-Hub in under 3s, with multi-tool Capability Matrices and 52/52 PEP 420 harness validation.</div></div>
-          <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">ARTEX Audit Core &amp; Dual-Graph</a></div><div class="ledger-ver">v1.0.0 · 12 tools</div><div class="ledger-desc">Authorized security auditing engine on SQLite 3.54 WAL featuring Asset + Exploration Dual-Graphs, <code>artex-guard</code> scope gates, and local <code>127.0.0.1:8787</code> console.</div></div>
+          <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">AGY ADB Bridge</a></div><div class="ledger-ver">v1.0.1 · 7 tools</div><div class="ledger-desc">Standalone 6-digit Wireless Debugging pairing keeping <code>127.0.0.1:5555</code> <code>uid=2000</code> shell active offline without external Shizuku, guarded by a 2s MIUI watchdog.</div></div>
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">ARTEX API &amp; Surface Recon</a></div><div class="ledger-ver">v1.0.0 · 6 tools</div><div class="ledger-desc">Non-destructive JS chunk harvesting, SPA <code>route_map</code> and RBAC permission-tree reconstruction, source route scanning, and OpenAPI shadow-API diffing.</div></div>
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">ARTEX Blue-Team Defense</a></div><div class="ledger-ver">v1.0.0 · 6 tools</div><div class="ledger-desc">Detection engineering and log triage evaluating 9 Sigma rules, Suricata IDS SIDs (<code>1000001</code>–<code>1000003</code>), MISP/CSV IoC export, and MITRE ATT&amp;CK v16 coverage.</div></div>
-          <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">AGY ADB Bridge</a></div><div class="ledger-ver">v1.0.1 · 7 tools</div><div class="ledger-desc">Standalone 6-digit Wireless Debugging pairing keeping <code>127.0.0.1:5555</code> <code>uid=2000</code> shell active offline without external Shizuku, guarded by a 2s MIUI watchdog.</div></div>
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">GitHub (Local ARM64 MCP)</a></div><div class="ledger-ver">v2.1.1-android</div><div class="ledger-desc">91 native ARM64 GitHub MCP tools (<code>github-mcp-server v2.1.0</code> without Docker) paired with a 1-command Bionic <code>git</code>/<code>gh</code> OAuth bridge.</div></div>
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">Chrome DevTools (Android)</a></div><div class="ledger-ver">v1.10.4-android</div><div class="ledger-desc">Headless ARM64 Chromium (<code>--no-sandbox</code>) MCP launcher paired with 6 official DOM, network, memory-leak, LCP, and accessibility skills.</div></div>
           <div class="ledger-row"><div class="ledger-name"><a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">Android CLI (On-Device)</a></div><div class="ledger-ver">v1.0.16-android</div><div class="ledger-desc">On-device <code>android</code> CLI bridge (status, devices, layout, screen capture, install, and shell via <code>rish</code>) with official Android and Jetpack Compose skills.</div></div>
@@ -337,7 +431,7 @@
     <section class="community-band" id="community">
       <div class="container">
         <h2>Yhoanes &middot; ARM64 &amp; AI Lab</h2>
-        <p>Join the official engineering community for live GitHub release webhooks, ARM64 plugin releases, and direct support across all six Android IDEs.</p>
+        <p>Join the official engineering community for live GitHub release webhooks, ARM64 plugin releases, and direct support across all ten Android IDEs &amp; Gateways.</p>
         <div class="hero-ctas">
           <a class="btn btn-blurple" href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg> Join Discord Community</a>
           <a class="btn btn-dark" href="https://github.com/Yhoanes" target="_blank" rel="noopener"><svg class="svg-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg> Follow on GitHub</a>
@@ -351,16 +445,20 @@
     <div class="container footer-row">
       <div>&copy; 2026 Yhoanes Ander Mendoza Rodriguez (@Yhoanes)</div>
       <nav class="footer-nav" aria-label="Footer">
-        <a href="#support" data-open-support>Donate</a>
+        <a href="#support" data-open-support>Sponsor</a>
         <a href="https://discord.gg/BuMGkGCtBv" target="_blank" rel="noopener">Discord</a>
         <a href="https://github.com/Yhoanes" target="_blank" rel="noopener">GitHub</a>
         <a href="https://github.com/Yhoanes/antigravity-android-plugins" target="_blank" rel="noopener">Plugins</a>
         <a href="antigravity-android/">Antigravity</a>
         <a href="opencode-android/">OpenCode</a>
-        <a href="claude-android/">Claude Code</a>
+        <a href="claude-android/">Claude</a>
         <a href="codex-android/">Codex</a>
         <a href="deepseek-android/">DeepSeek</a>
         <a href="zcode-android/">ZCode</a>
+        <a href="openclaw-android/">OpenClaw</a>
+        <a href="hermes-android/">Hermes</a>
+        <a href="qwen-android/">Qwen</a>
+        <a href="kimi-android/">Kimi</a>
         <a href="llms.txt">llms.txt</a>
         <a href="sitemap.xml">Sitemap</a>
       </nav>
@@ -374,8 +472,8 @@
       <p class="support-modal-sub">Every Android IDE and native Rust MCP plugin is free. Contributions directly fund physical test devices and builds.</p>
 
       <div class="support-tabs" role="tablist" aria-label="Select payment network">
-        <button type="button" class="support-tab" role="tab" aria-selected="true" data-support-tab="trc20"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L3 7.2v9.6L12 22l9-5.2V7.2L12 2zm4.6 7.4h-3.4v1.4c2.1.1 3.7.5 3.7 1.1 0 .6-1.6 1-3.7 1.1v3.8h-2.4V13c-2.1-.1-3.7-.5-3.7-1.1 0-.6 1.6-1 3.7-1.1V9.4H7.4V7.3h9.2v2.1z"/></svg> <span>TRC20</span></button>
-        <button type="button" class="support-tab" role="tab" aria-selected="false" data-support-tab="bep20"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L3 7.2v9.6L12 22l9-5.2V7.2L12 2zm4.6 7.4h-3.4v1.4c2.1.1 3.7.5 3.7 1.1 0 .6-1.6 1-3.7 1.1v3.8h-2.4V13c-2.1-.1-3.7-.5-3.7-1.1 0-.6 1.6-1 3.7-1.1V9.4H7.4V7.3h9.2v2.1z"/></svg> <span>BEP20</span></button>
+        <button type="button" class="support-tab" role="tab" aria-selected="true" data-support-tab="trc20"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L3 7.2v9.6L12 22l9-5.2V7.2L12 2zm4.6 7.4h-3.4v1.4c2.1.1 3.7.5 3.7 1.1 0 .6-1.6 1-3.7 1.1v3.8h-2.4V13c-2.1-.1-3.7-.5-3.7-1.1 0 .6 1.6-1 3.7-1.1V9.4H7.4V7.3h9.2v2.1z"/></svg> <span>TRC20</span></button>
+        <button type="button" class="support-tab" role="tab" aria-selected="false" data-support-tab="bep20"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2L3 7.2v9.6L12 22l9-5.2V7.2L12 2zm4.6 7.4h-3.4v1.4c2.1.1 3.7.5 3.7 1.1 0 .6-1.6 1-3.7 1.1v3.8h-2.4V13c-2.1-.1-3.7-.5-3.7-1.1 0 .6 1.6-1 3.7-1.1V9.4H7.4V7.3h9.2v2.1z"/></svg> <span>BEP20</span></button>
         <button type="button" class="support-tab" role="tab" aria-selected="false" data-support-tab="bpay"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l3.4 3.4-2.1 2.1L12 7.2l-1.3 1.3-2.1-2.1L12 3zm-5.6 5.6L8.5 10.7 6.4 12.8 4.3 10.7 6.4 8.6zm11.2 0l2.1 2.1-2.1 2.1-2.1-2.1 2.1-2.1zM12 9.9l2.1 2.1-2.1 2.1-2.1-2.1L12 9.9zm-3.4 5.6L12 18.9l3.4-3.4 2.1 2.1L12 23.1l-5.5-5.5 2.1-2.1z"/></svg> <span>Binance</span></button>
       </div>
 
@@ -394,6 +492,6 @@
       </div>
     </div>
   </div>
-  <script type="module" src="js/workspace-motion.js?v=11"></script>
+  <script type="module" src="js/workspace-motion.js?v=12"></script>
 </body>
 </html>

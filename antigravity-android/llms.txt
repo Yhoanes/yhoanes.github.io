@@ -1,6 +1,6 @@
-# Yhoanes (Yhoanes Ander Mendoza Rodriguez) — Native ARM64 Android Agentic IDEs & MCP Ecosystem
+# Yhoanes (Yhoanes Ander Mendoza Rodriguez) — Native ARM64 Android Agentic IDEs, Gateways & MCP Ecosystem
 
-> Creator of the **Native ARM64 Android Agentic IDE Suite (6 Standalone APKs)**: bare-metal Android `Bionic` autonomous coding IDEs and reverse-engineering environments for **Google Antigravity**, **OpenCode**, **Anthropic Claude Code**, **OpenAI Codex**, **DeepSeek Harness Desktop**, and **ZCode** — engineered with native Rust userspace engines (`agy-box`, `oc-box`, `cc-box`, `ce-box`, `ds-box`, `zc-box`), **15 Native ARM64 MCP Plugins** (`Blender 5.0 Headless 3D`, `Craft Anything` 335 binary tools, `Ghidra 12.1.4`, `ARTEX Security`, `Godot 4.7`, `Unity 6.3`), and zero PRoot/QEMU overhead.
+> Creator of the **Native ARM64 Android Agentic IDE & Gateway Suite (10 Standalone APKs)**: bare-metal Android `Bionic` autonomous coding environments and multi-channel AI gateways for **Google Antigravity**, **OpenCode**, **Anthropic Claude Code**, **OpenAI Codex**, **DeepSeek Harness Desktop**, **ZCode**, **OpenClaw**, **Nous Research Hermes Agent**, **Qwen Code**, and **Moonshot AI Kimi Code** — engineered with native Rust userspace engines (`agy-box`, `oc-box`, `cc-box`, `ce-box`, `ds-box`, `zc-box`, `ow-box`, `hm-box`, `qw-box`, `km-box`), **17 Native ARM64 MCP Plugins** (`Blender 5.0 Headless 3D`, `Craft Anything` 335 binary tools, `Ghidra 12.1.4`, `AGY Device Hub`, `AGY Office Studio`, `ARTEX Security`, `Godot 4.7`, `Unity 6.3`), and zero PRoot/QEMU overhead.
 
 ## Canonical Profiles & Official Documentation Pages
 - Main Engineering Hub: https://yhoanes.github.io/
@@ -10,48 +10,13 @@
 - Codex for Android: https://yhoanes.github.io/codex-android/
 - DeepSeek for Android (Harness Desktop): https://yhoanes.github.io/deepseek-android/
 - ZCode for Android: https://yhoanes.github.io/zcode-android/
-- Official 15-Plugin ARM64 Marketplace: https://github.com/Yhoanes/antigravity-android-plugins
+- OpenClaw for Android: https://yhoanes.github.io/openclaw-android/
+- Hermes Agent for Android: https://yhoanes.github.io/hermes-android/
+- Qwen Code for Android: https://yhoanes.github.io/qwen-android/
+- Kimi Code for Android: https://yhoanes.github.io/kimi-android/
+- Official 17-Plugin ARM64 Marketplace: https://github.com/Yhoanes/antigravity-android-plugins
 - GitHub Profile: https://github.com/Yhoanes
 - Official Discord Community (Yhoanes · ARM64 & AI Lab): https://discord.gg/BuMGkGCtBv
-
-## Native ARM64 Android Agentic IDE Suite (6 Standalone APKs)
-
-1. **Antigravity for Android (`com.agy`, `:45157`)** — https://github.com/Yhoanes/antigravity-android · [Official Page](https://yhoanes.github.io/antigravity-android/)
-   Standalone Google Antigravity IDE, binary-patched `seccomp`/`CLONE_NEWUSER` bypass, `liblse_compat.so` ARMv8.0-A atomics emulation, Rust `agy-box` (`398` direct `execve` symlinks, `1,222.17 MB/s` UFS reads, `84,395 IOPS`), Gemini 4 + Claude 5.5 + Orchestrator, WebRTC Live Voice, and the fused 15-plugin *Built for Android* Marketplace.
-
-2. **OpenCode for Android (`com.oc.ide`, `:45167`)** — https://github.com/Yhoanes/opencode-android · [Official Page](https://yhoanes.github.io/opencode-android/)
-   100% Pure Android Bionic OpenCode (`ELF 64-bit PIE` linked directly against `/system/bin/linker64`, zero Glibc shim), 10-byte prefix parity, `<200 ms` `CookieManager` session pairing, 75+ AI providers, Rust `opencode-pty v8` + `oc-box`, and hot-reloading ARM64 MCP extensions.
-
-3. **Claude Code for Android (`com.cc.ide`, `:45177`)** — https://github.com/Yhoanes/claude-android · [Official Page](https://yhoanes.github.io/claude-android/)
-   Official Anthropic Claude Code Full-Editor UI + native ARM64 `claude.elf`, Claude.ai OAuth + hardware `AndroidKeyStore AES-256-GCM` vault, multi-project SAF sidebar, docked `xterm.js` PTY (`cc-box`), voice dictation, and 1-Tap ARM64 Plugins & Skills Hub.
-
-4. **Codex for Android (`com.ce.ide`, `:45197`)** — https://github.com/Yhoanes/codex-android · [Official Page](https://yhoanes.github.io/codex-android/)
-   Official OpenAI Codex Extension UI + static ARM64 `codex.elf` & `codex-code-mode-host` (`~28 ms` GPT-6 Code Mode `grpc+stdio://` MCP orchestration), `O(1)` `webview-bundle.pak` (`<2 ms` for 15,350 modules), inline SAF workspace bar, and `HMAC-SHA256` loopback security.
-
-5. **DeepSeek for Android (`com.ds.ide`, `:45187`)** — https://github.com/Yhoanes/deepseek-android · [Official Page](https://yhoanes.github.io/deepseek-android/)
-   Authentic DeepSeek Harness Desktop (`@deepseek-ai/dsh`), `~2.5s` Rust + Zstandard `mmap` JNI bootstrap (`libds_bootstrap.so`), `ds-box`, PKCE OAuth, offline `sherpa-onnx` SenseVoice STT, and zero-restart Cordis HMR ARM64 plugins.
-
-6. **ZCode for Android (`com.zc.ide`, `:45207`)** — https://github.com/Yhoanes/zcode-android · [Official Page](https://yhoanes.github.io/zcode-android/)
-   Standalone `zai-org/ZCode v4.0.0` (`@zcode/web` React 19 + Hono + `@zcode/cli`) with `GLM-5.4` / `GLM-5.3-Flash` & BYOK, hardware `AndroidKeyStore AES-256-GCM` keyring (`SecretStore.java`), `~2.4s` Rust Zstd JNI bootstrap (`libzc_bootstrap.so`), `zc-box` Bionic userspace, Pure Black OLED mode, and live GitHub `catalog.json` ARM64 Plugin Marketplace sync.
-
-## Official 15-Plugin Native ARM64 MCP Catalog (`Yhoanes/antigravity-android-plugins`)
-Repository: https://github.com/Yhoanes/antigravity-android-plugins
-
-1. **Craft Anything + Ghidra 12.1.4 (`v0.5.0`)** — 335 native ARM64 Rust MCP binary reverse-engineering tools (ELF, PE, Mach-O, APK/DEX, .NET/NativeAOT, WASM, CUDA/PTX, ESP32/UF2, Godot `.pck`, Unity IL2CPP, Wii `.dol`) + on-demand headless ARM64 Ghidra 12.1.4 (`decompile` & `sleigh`).
-2. **AGY Video Studio 3D (Rust) (`v3.0.2`)** — 18 Rust MCP tools + bare-metal Blender 5.0.0 Headless (`Cycles` + `OpenImageDenoise`), 48 kHz stereo DSP, 60 FPS GPU `h264_mediacodec` rendering, and rootless CapCut bridge.
-3. **Game Studio 2D/3D (`v2.0.0`)** — 16 Rust MCP tools + Godot 4.7 Vulkan engine, native ARM64 C++/Rust `GDExtension` compiler, 100% local offline signed `.apk` builder, and 120–144 FPS profiler.
-4. **Unity Studio Android (`v1.0.0`)** — 13 Rust MCP tools + ported official `unity-cli v1.0.0` for Unity 6.3 LTS URP 2D/3D scaffolding, deterministic YAML/`.meta` auditing, `$0` GameCI builds, and live `rish` debugging.
-5. **PeakCut Pro: Live & AI Clipper (`v1.0.0`)** — 12 Rust MCP tools for hot live-stream clipping (YouTube Live, Twitch, Kick) and 9:16 Shorts with active-speaker `auto_face` tracking, karaoke captions, and offline Bionic `sherpa-onnx`.
-6. **Remotion Studio Android (`v1.0.1`)** — 10 Rust MCP tools + ported Remotion 4.0.544 engine (`musl` ARM64 Rust compositor, Headless Chromium, and `h264_mediacodec` GPU) for 60 FPS React/TypeScript video.
-7. **CLI-Anything Studio & Hub (`v1.0.0`)** — 10 Rust MCP tools + `cli-hub v0.4.1` streaming 103+ agent-native CLIs in under 3s, Capability Matrices, and 52/52 PEP 420 harness validation.
-8. **ARTEX Audit Core & Dual-Graph (`v1.0.0`)** — 12 Rust MCP tools + SQLite 3.54 WAL authorized security auditing engine (Asset + Exploration Dual-Graphs, `artex-guard` scope gates, and local `127.0.0.1:8787` web console).
-9. **ARTEX API & Surface Recon (`v1.0.0`)** — 6 Rust MCP tools for recursive JS chunk harvesting, SPA `route_map` & RBAC permission-tree reconstruction, source route scanning, and OpenAPI shadow-API diffing.
-10. **ARTEX Blue-Team Defense (`v1.0.0`)** — 6 Rust MCP tools evaluating 9 Sigma rules, Suricata IDS SIDs (`1000001`–`1000003`), MISP/CSV IoC export, MITRE ATT&CK v16 coverage, and read-only host triage.
-11. **AGY ADB Bridge (`v1.0.1`)** — 7 Rust MCP tools + standalone 6-digit Wireless Debugging pairing (`127.0.0.1:5555` persistent offline `uid=2000` shell without external Shizuku) and 2s MIUI watchdog.
-12. **GitHub (Local ARM64 MCP) (`v2.1.1-android`)** — 91 native ARM64 GitHub MCP tools (`github-mcp-server v2.1.0` without Docker) + 1-command Bionic `git`/`gh` OAuth bridge.
-13. **Chrome DevTools (Android) (`v1.10.4-android`)** — Headless ARM64 Chromium (`--no-sandbox`) MCP launcher + 6 official DOM, network, memory-leak, LCP, and accessibility skills.
-14. **Android CLI (On-Device) (`v1.0.16-android`)** — On-device `android` CLI bridge (`status`, `devices`, `layout`, `screen capture`, `install`, `shell` via `rish`) + official Android & Jetpack Compose skills.
-15. **Science (Android Clean) (`v1.3.2-android`)** — 28 official scientific computing skills (AlphaFold, ChEMBL, PubMed, RDKit, genomics) pre-cleaned for Android ARM64 without desktop sidecars.
 
 ## Support & Open-Source Sponsorship
 - Official Support Page: https://yhoanes.github.io/#support

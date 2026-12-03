@@ -384,19 +384,20 @@ h1 {
   perspective: 1600px;
 }
 
-/* Subtle IDE switcher floating effortlessly above the horizon line */
+/* Subtle IDE switcher floating effortlessly above the horizon line (10 IDEs) */
 .ide-dock {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
   gap: 4px;
-  padding: 4px;
-  border-radius: 999px;
+  padding: 5px;
+  border-radius: 18px;
   border: 1px solid var(--line);
-  background: rgba(12, 14, 20, 0.75);
+  background: rgba(12, 14, 20, 0.78);
   backdrop-filter: blur(14px);
   margin-bottom: 22px;
-  max-width: 100%;
-  overflow-x: auto;
+  max-width: 780px;
   scrollbar-width: none;
 }
 
@@ -781,8 +782,12 @@ h1 {
 }
 
 /* Subtle Per-IDE Palette Nuances (Never garish, always authentic) */
-.lw-theme-claude { background: linear-gradient(180deg, rgba(25, 24, 22, 0.95) 0%, rgba(15, 14, 13, 0.96) 72%, rgba(5, 5, 7, 0) 100%); --composer-border: rgba(168, 95, 62, 0.55); }
-.lw-theme-zcode  { background: linear-gradient(180deg, rgba(14, 14, 16, 0.96) 0%, rgba(6, 6, 8, 0.98) 72%, rgba(5, 5, 7, 0) 100%); }
+.lw-theme-claude   { background: linear-gradient(180deg, rgba(25, 24, 22, 0.95) 0%, rgba(15, 14, 13, 0.96) 72%, rgba(5, 5, 7, 0) 100%); --composer-border: rgba(168, 95, 62, 0.55); }
+.lw-theme-zcode    { background: linear-gradient(180deg, rgba(14, 14, 16, 0.96) 0%, rgba(6, 6, 8, 0.98) 72%, rgba(5, 5, 7, 0) 100%); }
+.lw-theme-openclaw { background: linear-gradient(180deg, rgba(24, 14, 16, 0.95) 0%, rgba(11, 8, 10, 0.97) 72%, rgba(5, 5, 7, 0) 100%); --composer-border: rgba(239, 68, 68, 0.42); }
+.lw-theme-hermes   { background: linear-gradient(180deg, rgba(18, 20, 24, 0.96) 0%, rgba(8, 9, 12, 0.98) 72%, rgba(5, 5, 7, 0) 100%); --composer-border: rgba(203, 213, 225, 0.35); }
+.lw-theme-qwen     { --composer-border: rgba(59, 130, 246, 0.45); }
+.lw-theme-kimi     { --composer-border: rgba(14, 165, 233, 0.45); }
 
 /* ============================================================================
    CLEAN EDITORIAL SECTIONS (Hairline Dividers · Minimal Copy · Zero Prison Boxes)
@@ -848,10 +853,10 @@ h2 {
   color: var(--fg-secondary);
 }
 
-/* Clean Hairline 6-IDE Directory Matrix (Open, Breathable, Zero Heavy Cards) */
+/* Clean Hairline 10-IDE Directory Matrix (Symmetrical 2x5 Grid, Zero Orphan Cells) */
 .ide-matrix {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   border-top: 1px solid var(--line);
   border-left: 1px solid var(--line);
 }
@@ -1379,6 +1384,7 @@ p code, li code, .ledger-desc code {
   .lw-frame { grid-template-columns: 1fr; }
   .lw-sidebar { display: none; }
   .lw-main { padding: 20px 18px 64px; }
+  .ide-dock { flex-wrap: nowrap; justify-content: flex-start; border-radius: 999px; max-width: 100%; overflow-x: auto; }
   .ide-matrix { grid-template-columns: repeat(2, 1fr); }
   .metrics-band { grid-template-columns: repeat(2, 1fr); }
   .metric-cell:nth-child(2) { border-right: none; }
