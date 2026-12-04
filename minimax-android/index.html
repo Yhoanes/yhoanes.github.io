@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="google-site-verification" content="DgvjRDzGBHEDhDBqfUjo9qhoZBdBrGkTyBmM5uWyEOc" />
   <title>MiniMax Code for Android (APK) — Native ARM64 Android IDE by Yhoanes</title>
-  <meta name="description" content="Standalone @mmx-agent/electron v3.1.23, @mavis/local-runtime-v2, Next.js /archon Workbench, 17 native ARM64 MCP plugins, and Keystore vault — direct kernel execve() with zero PRoot." />
+  <meta name="description" content="Standalone @mmx-agent/electron v3.1.23 and @mavis/local-runtime-v2 Next.js /archon workbench on native ARM64 Android — 16 KB page-aligned mmap Zstd boot, xterm.js PTY, and 17 MCP plugins." />
   <meta name="author" content="Yhoanes Ander Mendoza Rodriguez" />
   <link rel="canonical" href="https://yhoanes.github.io/minimax-android/" />
   <link rel="alternate" type="text/plain" title="LLM Documentation" href="https://yhoanes.github.io/llms.txt" />
@@ -13,7 +13,7 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="MiniMax Code for Android — Native ARM64 Android APK" />
-  <meta property="og:description" content="Standalone @mmx-agent/electron v3.1.23, @mavis/local-runtime-v2, Next.js /archon Workbench, 17 native ARM64 MCP plugins, and Keystore vault — direct kernel execve() with zero PRoot." />
+  <meta property="og:description" content="Standalone @mmx-agent/electron v3.1.23 and @mavis/local-runtime-v2 Next.js /archon workbench on native ARM64 Android — 16 KB page-aligned mmap Zstd boot, xterm.js PTY, and 17 MCP plugins." />
   <meta property="og:url" content="https://yhoanes.github.io/minimax-android/" />
   <meta property="og:image" content="https://yhoanes.github.io/assets/og-suite.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../styles.css?v=13" />
+  <link rel="stylesheet" href="../styles.css?v=14" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -57,7 +57,7 @@
         "price": "0",
         "priceCurrency": "USD"
       },
-      "description": "Standalone @mmx-agent/electron v3.1.23, @mavis/local-runtime-v2, Next.js /archon Workbench, 17 native ARM64 MCP plugins, and Keystore vault — direct kernel execve() with zero PRoot."
+      "description": "Standalone @mmx-agent/electron v3.1.23 and @mavis/local-runtime-v2 Next.js /archon workbench on native ARM64 Android \u2014 16 KB page-aligned mmap Zstd boot, xterm.js PTY, and 17 MCP plugins."
     },
     {
       "@type": "FAQPage",
@@ -65,26 +65,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does MiniMax Code for Android require Root, Termux, or PRoot?",
+          "name": "Does MiniMax Code for Android rely on PRoot or remote shells?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It runs 100% natively in Android userspace inside com.mm.ide (port 45247) via direct Linux kernel execve() with zero PRoot overhead and zero Termux dependency."
+            "text": "No. Both the Desktop main process and Mavis utilityProcess host execute directly via Linux kernel execve() on 127.0.0.1:45247 inside com.mm.ide."
           }
         },
         {
           "@type": "Question",
-          "name": "Where are the 17 ARM64 plugins and OTA updates managed?",
+          "name": "Which models and workspaces are supported?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Natively inside MiniMax Code's own Plugins · Skills marketplace, Settings -> Appearance (OLED Pure Black), and Settings -> App version -> Check for updates."
+            "text": "Sign in via minimax:// OAuth handoff to access flagship M4, M3.1-Flash, and MiniMax-M2.7 models across both Local on-device and Cloud tasks."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I run Craft Anything + Ghidra directly inside MiniMax Code?",
+          "name": "How do OTA updates work?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Installing Craft Anything + Ghidra with one tap unlocks all 335 native ARM64 Rust MCP binary reversing tools immediately, plus optional headless Ghidra 12.1.4 via craft-ghidra-setup."
+            "text": "Settings -> App version -> Check for updates verifies remote GitHub Releases against the installed RSA-4096 signing certificate SHA-256."
           }
         }
       ]
@@ -130,8 +130,8 @@
           <span class="eyebrow-dot" aria-hidden="true"></span>
           <span id="live-release-badge">v3.1.23-r4 &middot; Native ARM64 APK</span>
         </div>
-        <h1>MiniMax Code Desktop IDE, native on ARM64.</h1>
-        <p class="hero-sub">Standalone @mmx-agent/electron v3.1.23, @mavis/local-runtime-v2, Next.js /archon workbench, interactive node-pty, and 17 native ARM64 Rust MCP plugins &mdash; direct kernel execve() with zero PRoot.</p>
+        <h1>MiniMax Code Desktop, bare-metal on Android.</h1>
+        <p class="hero-sub">Standalone @mmx-agent/electron v3.1.23 and @mavis/local-runtime-v2 Next.js /archon workbench on native ARM64 Android — 16 KB page-aligned mmap Zstd boot, xterm.js PTY, and 17 MCP plugins.</p>
 
         <div class="hero-ctas">
           <a class="btn btn-light" id="download-apk-btn" href="https://github.com/Yhoanes/minimax-android/releases/latest"><svg class="svg-ic" style="width:15px;height:15px;" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> Download APK</a>
@@ -155,18 +155,18 @@
         <div class="pillars-row">
           <div class="pillar">
             <span class="pillar-icon"><svg class="svg-ic" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg></span>
-            <h3>Full Electron + Mavis Host</h3>
-            <p>Runs @mmx-agent/electron v3.1.23 and @mavis/local-runtime-v2 over MessageChannelMain on 127.0.0.1:45247 with better-sqlite3 WAL and pptx-core WASM.</p>
+            <h3>Electron Main + Mavis Host</h3>
+            <p>Runs authentic @mmx-agent/electron v3.1.23 and @mavis/local-runtime-v2 via electron-shim.cjs, MessageChannelMain, better-sqlite3, and node-pty.</p>
           </div>
           <div class="pillar">
             <span class="pillar-icon"><svg class="svg-ic" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
-            <h3>Native ARM64 Marketplace</h3>
-            <p>Extends PluginDesktopFacade directly in memory to fuse official MiniMax Cloud plugins and 17 native ARM64 Rust MCP servers in Plugins &middot; Skills.</p>
+            <h3>Fused 17-Plugin Marketplace</h3>
+            <p>android-arm64-marketplace.mjs hooks PluginDesktopFacade to merge all 17 ARM64 Rust MCP servers into MiniMax's native Plugins & Skills UI.</p>
           </div>
           <div class="pillar">
             <span class="pillar-icon"><svg class="svg-ic" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
-            <h3>16KB-aligned Rust bootstrap</h3>
-            <p>libmm_bootstrap.so streams zero-copy Zstd archives via mmap() alongside 10-byte Bionic mm-box, hardware Keystore AES-256-GCM, and RSA-4096 OTA.</p>
+            <h3>Zero-copy 16KB mmap & OLED</h3>
+            <p>libmm_bootstrap.so streams Zstd archives directly from the APK (ARMv8.0+ & Android 16 ready) with Keystore AES-256-GCM and Pure Black OLED.</p>
           </div>
         </div>
       </div>
@@ -207,16 +207,16 @@
         </div>
         <div class="faq-clean">
           <details open>
-            <summary>Does MiniMax Code for Android require Root, Termux, or PRoot?</summary>
-            <p>No. It runs 100% natively in Android userspace inside com.mm.ide (port 45247) via direct Linux kernel execve() with zero PRoot overhead and zero Termux dependency.</p>
+            <summary>Does MiniMax Code for Android rely on PRoot or remote shells?</summary>
+            <p>No. Both the Desktop main process and Mavis utilityProcess host execute directly via Linux kernel execve() on 127.0.0.1:45247 inside com.mm.ide.</p>
           </details>
           <details>
-            <summary>Where are the 17 ARM64 plugins and OTA updates managed?</summary>
-            <p>Natively inside MiniMax Code's own Plugins &middot; Skills marketplace, Settings -&gt; Appearance (OLED Pure Black), and Settings -&gt; App version -&gt; Check for updates.</p>
+            <summary>Which models and workspaces are supported?</summary>
+            <p>Sign in via minimax:// OAuth handoff to access flagship M4, M3.1-Flash, and MiniMax-M2.7 models across both Local on-device and Cloud tasks.</p>
           </details>
           <details>
-            <summary>Can I run Craft Anything + Ghidra directly inside MiniMax Code?</summary>
-            <p>Yes. Installing Craft Anything + Ghidra with one tap unlocks all 335 native ARM64 Rust MCP binary reversing tools immediately, plus optional headless Ghidra 12.1.4 via craft-ghidra-setup.</p>
+            <summary>How do OTA updates work?</summary>
+            <p>Settings -> App version -> Check for updates verifies remote GitHub Releases against the installed RSA-4096 signing certificate SHA-256.</p>
           </details>
         </div>
       </div>
@@ -275,7 +275,7 @@
       </div>
     </div>
   </div>
-  <script type="module" src="../js/workspace-motion.js?v=13"></script>
+  <script type="module" src="../js/workspace-motion.js?v=14"></script>
   <!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f61449d7f9fd4ab5a4a55d09aa681884"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
