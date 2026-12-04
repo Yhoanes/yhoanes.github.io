@@ -1,6 +1,6 @@
 # Yhoanes (Yhoanes Ander Mendoza Rodriguez) — Native ARM64 Android Agentic IDEs, Gateways & MCP Ecosystem
 
-> Creator of the **Native ARM64 Android Agentic IDE & Gateway Suite (11 Standalone APKs)**: bare-metal Android `Bionic` autonomous coding environments and multi-channel AI gateways for **Google Antigravity**, **OpenCode**, **Anthropic Claude Code**, **OpenAI Codex**, **DeepSeek Harness Desktop**, **ZCode**, **OpenClaw**, **Nous Research Hermes Agent**, **Qwen Code**, **Moonshot AI Kimi Code**, and **MiniMax Code** — engineered with native Rust userspace engines (`agy-box`, `oc-box`, `cc-box`, `ce-box`, `ds-box`, `zc-box`, `ow-box`, `hm-box`, `qw-box`, `km-box`, `mm-box`), **17 Native ARM64 MCP Plugins** (`Blender 5.0 Headless 3D`, `Craft Anything` 335 binary tools, `Ghidra 12.1.4`, `AGY Device Hub`, `AGY Office Studio`, `ARTEX Security`, `Godot 4.7`, `Unity 6.3`), and zero PRoot/QEMU overhead.
+> Creator of the **Native ARM64 Android Agentic IDE & Gateway Suite (12 Standalone APKs)**: bare-metal Android `Bionic` autonomous coding environments and multi-channel AI gateways for **Google Antigravity**, **OpenCode**, **Anthropic Claude Code**, **OpenAI Codex**, **DeepSeek Harness Desktop**, **ZCode**, **OpenClaw**, **Nous Research Hermes Agent**, **Qwen Code**, **Moonshot AI Kimi Code**, **MiniMax Code**, and **Kilo** — engineered with native Rust userspace engines (`agy-box`, `oc-box`, `cc-box`, `ce-box`, `ds-box`, `zc-box`, `ow-box`, `hm-box`, `qw-box`, `km-box`, `mm-box`, `kl-box`), **17 Native ARM64 MCP Plugins** (`Blender 5.0 Headless 3D`, `Craft Anything` 335 binary tools, `Ghidra 12.1.4`, `AGY Device Hub`, `AGY Office Studio`, `ARTEX Security`, `Godot 4.7`, `Unity 6.3`), and zero PRoot/QEMU overhead.
 
 ## Canonical Profiles & Official Documentation Pages
 - Main Engineering Hub: https://yhoanes.github.io/
@@ -15,11 +15,12 @@
 - Qwen Code for Android: https://yhoanes.github.io/qwen-android/
 - Kimi Code for Android: https://yhoanes.github.io/kimi-android/
 - MiniMax Code for Android: https://yhoanes.github.io/minimax-android/
+- Kilo for Android: https://yhoanes.github.io/kilo-android/
 - Official 17-Plugin ARM64 Marketplace: https://github.com/Yhoanes/antigravity-android-plugins
 - GitHub Profile: https://github.com/Yhoanes
 - Official Discord Community (Yhoanes · ARM64 & AI Lab): https://discord.gg/BuMGkGCtBv
 
-## Native ARM64 Android Agentic IDE & Gateway Suite (11 Standalone APKs)
+## Native ARM64 Android Agentic IDE & Gateway Suite (12 Standalone APKs)
 
 1. **Antigravity for Android (`com.agy`, `:45157`, `v2.37.0`)** — https://github.com/Yhoanes/antigravity-android · [Official Page](https://yhoanes.github.io/antigravity-android/)
    Standalone Google Antigravity IDE, binary-patched `seccomp`/`CLONE_NEWUSER` bypass, `liblse_compat.so` ARMv8.0-A atomics emulation, Rust `agy-box` (`398` direct `execve` symlinks, `1,222.17 MB/s` UFS reads, `84,395 IOPS`), Gemini 4 + Claude 5.5 + Orchestrator, WebRTC Live Voice, and the fused 17-plugin *Built for Android* Marketplace.
@@ -53,6 +54,9 @@
 
 11. **MiniMax Code for Android (`com.mm.ide`, `:45247`, `v3.1.23-r4`)** — https://github.com/Yhoanes/minimax-android · [Official Page](https://yhoanes.github.io/minimax-android/)
     Standalone MiniMax Code Desktop (`@mmx-agent/electron v3.1.23` + `@mavis/local-runtime-v2` + Next.js `/archon` workbench) with `M4` / `M3.1-Flash`, interactive 3D Mini Apps, `better-sqlite3` WAL, `node-pty`, `pptx-core` WASM, zero-copy Rust Zstd JNI bootstrap (`libmm_bootstrap.so`), `mm-box` Bionic userspace, Keystore `AES-256-GCM` vault, native 17-plugin `PluginDesktopFacade` ARM64 Marketplace, and RSA-4096 GitHub OTA.
+
+12. **Kilo for Android (`com.kl.ide`, `:45257`, `v1.0.0-r1`)** — https://github.com/Yhoanes/kilo-android · [Official Page](https://yhoanes.github.io/kilo-android/)
+    Standalone Kilo Desktop 13-plugin React 19 workbench (`android-kernel.mjs` + `kilo-serve.mjs`) paired with official `@kilocode/cli-linux-arm64 v7.8.40` (`kilo.elf`), Ghostty WASM PTY, private on-device GGUF inference (`kilo.local-inference`), 500+ frontier/free models, 16 KB page-aligned Rust Zstd `mmap` bootstrap (`libkl_bootstrap.so`), `kl-box` Bionic userspace, Keystore `AES-256-GCM` vault, native 17-plugin ARM64 Marketplace (`kilo.marketplace`), and RSA-4096 GitHub OTA.
 
 ## Official 17-Plugin Native ARM64 MCP Catalog (`Yhoanes/antigravity-android-plugins`)
 Repository: https://github.com/Yhoanes/antigravity-android-plugins

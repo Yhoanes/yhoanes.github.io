@@ -239,6 +239,26 @@ export const WORKSPACES = {
     toolCall: 'craft-plus-mcp · native_functions_decompile(libdota_gdext.so)',
     toolTime: '335 tools · 0 PRoot',
     summary: 'Recovered <strong>1,000 AArch64 functions</strong> and pseudo-C control flow inside <code>com.mm.ide</code> via native Rust MCP and <code>mm-box</code> userspace.'
+  },
+  kilo: {
+    key: 'kilo',
+    name: 'Kilo',
+    glow: '#eab308',
+    themeClass: 'lw-theme-kilo',
+    logoRel: 'kilo-android/assets/logo.png',
+    pkg: 'com.kl.ide · 127.0.0.1:45257',
+    sessions: ['13-Plugin Workbench', 'Ghostty WASM PTY', 'Local GGUF Models'],
+    plugins: ['craft-anything · 335', 'agy-video-3d', 'agy-office · 12'],
+    greetingTitle: 'What should we work on?',
+    greetingSub: 'Kilo Desktop Kernel · @kilocode/cli-linux-arm64 v7.8.40 · Local GGUF',
+    placeholder: 'Send a message, @ to mention files, or / for commands...',
+    modelPill: 'Auto Frontier · 500+',
+    modePill: 'Code · Manual',
+    prompt: 'Audit libengine.so with Craft Anything and open Ghostty WASM terminal',
+    thought: 'Verified 16 KB mmap Zstd boot and hot-reloaded ~/.config/kilo/kilo.json',
+    toolCall: 'kilo.elf v7.8.40 · craft-anything (335 Rust tools)',
+    toolTime: '0 PRoot · kl-box',
+    summary: 'Running all <strong>13 Kilo Desktop plugins</strong> and <code>@kilocode/cli-linux-arm64</code> natively on <code>127.0.0.1:45257</code> with Ghostty WASM PTY and private GGUF inference.'
   }
 };
 

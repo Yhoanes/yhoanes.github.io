@@ -384,7 +384,7 @@ h1 {
   perspective: 1600px;
 }
 
-/* Subtle IDE switcher floating effortlessly above the horizon line (10 IDEs) */
+/* Subtle IDE switcher floating effortlessly above the horizon line (12 IDEs) */
 .ide-dock {
   display: inline-flex;
   align-items: center;
@@ -397,7 +397,7 @@ h1 {
   background: rgba(12, 14, 20, 0.78);
   backdrop-filter: blur(14px);
   margin-bottom: 22px;
-  max-width: 780px;
+  max-width: 820px;
   scrollbar-width: none;
 }
 
@@ -789,6 +789,7 @@ h1 {
 .lw-theme-qwen     { --composer-border: rgba(59, 130, 246, 0.45); }
 .lw-theme-kimi     { --composer-border: rgba(14, 165, 233, 0.45); }
 .lw-theme-minimax  { --composer-border: rgba(0, 184, 255, 0.45); }
+.lw-theme-kilo     { background: linear-gradient(180deg, rgba(22, 22, 20, 0.96) 0%, rgba(10, 10, 9, 0.98) 72%, rgba(5, 5, 7, 0) 100%); --composer-border: rgba(234, 179, 8, 0.42); }
 
 /* ============================================================================
    CLEAN EDITORIAL SECTIONS (Hairline Dividers · Minimal Copy · Zero Prison Boxes)
