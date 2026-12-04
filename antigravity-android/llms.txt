@@ -1,6 +1,6 @@
 # Yhoanes (Yhoanes Ander Mendoza Rodriguez) — Native ARM64 Android Agentic IDEs, Gateways & MCP Ecosystem
 
-> Creator of the **Native ARM64 Android Agentic IDE & Gateway Suite (10 Standalone APKs)**: bare-metal Android `Bionic` autonomous coding environments and multi-channel AI gateways for **Google Antigravity**, **OpenCode**, **Anthropic Claude Code**, **OpenAI Codex**, **DeepSeek Harness Desktop**, **ZCode**, **OpenClaw**, **Nous Research Hermes Agent**, **Qwen Code**, and **Moonshot AI Kimi Code** — engineered with native Rust userspace engines (`agy-box`, `oc-box`, `cc-box`, `ce-box`, `ds-box`, `zc-box`, `ow-box`, `hm-box`, `qw-box`, `km-box`), **17 Native ARM64 MCP Plugins** (`Blender 5.0 Headless 3D`, `Craft Anything` 335 binary tools, `Ghidra 12.1.4`, `AGY Device Hub`, `AGY Office Studio`, `ARTEX Security`, `Godot 4.7`, `Unity 6.3`), and zero PRoot/QEMU overhead.
+> Creator of the **Native ARM64 Android Agentic IDE & Gateway Suite (11 Standalone APKs)**: bare-metal Android `Bionic` autonomous coding environments and multi-channel AI gateways for **Google Antigravity**, **OpenCode**, **Anthropic Claude Code**, **OpenAI Codex**, **DeepSeek Harness Desktop**, **ZCode**, **OpenClaw**, **Nous Research Hermes Agent**, **Qwen Code**, **Moonshot AI Kimi Code**, and **MiniMax Code** — engineered with native Rust userspace engines (`agy-box`, `oc-box`, `cc-box`, `ce-box`, `ds-box`, `zc-box`, `ow-box`, `hm-box`, `qw-box`, `km-box`, `mm-box`), **17 Native ARM64 MCP Plugins** (`Blender 5.0 Headless 3D`, `Craft Anything` 335 binary tools, `Ghidra 12.1.4`, `AGY Device Hub`, `AGY Office Studio`, `ARTEX Security`, `Godot 4.7`, `Unity 6.3`), and zero PRoot/QEMU overhead.
 
 ## Canonical Profiles & Official Documentation Pages
 - Main Engineering Hub: https://yhoanes.github.io/
@@ -14,6 +14,7 @@
 - Hermes Agent for Android: https://yhoanes.github.io/hermes-android/
 - Qwen Code for Android: https://yhoanes.github.io/qwen-android/
 - Kimi Code for Android: https://yhoanes.github.io/kimi-android/
+- MiniMax Code for Android: https://yhoanes.github.io/minimax-android/
 - Official 17-Plugin ARM64 Marketplace: https://github.com/Yhoanes/antigravity-android-plugins
 - GitHub Profile: https://github.com/Yhoanes
 - Official Discord Community (Yhoanes · ARM64 & AI Lab): https://discord.gg/BuMGkGCtBv

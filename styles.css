@@ -788,6 +788,7 @@ h1 {
 .lw-theme-hermes   { background: linear-gradient(180deg, rgba(18, 20, 24, 0.96) 0%, rgba(8, 9, 12, 0.98) 72%, rgba(5, 5, 7, 0) 100%); --composer-border: rgba(203, 213, 225, 0.35); }
 .lw-theme-qwen     { --composer-border: rgba(59, 130, 246, 0.45); }
 .lw-theme-kimi     { --composer-border: rgba(14, 165, 233, 0.45); }
+.lw-theme-minimax  { --composer-border: rgba(0, 184, 255, 0.45); }
 
 /* ============================================================================
    CLEAN EDITORIAL SECTIONS (Hairline Dividers · Minimal Copy · Zero Prison Boxes)
@@ -859,6 +860,12 @@ h2 {
   grid-template-columns: repeat(2, 1fr);
   border-top: 1px solid var(--line);
   border-left: 1px solid var(--line);
+}
+
+@media (min-width: 601px) {
+  .ide-matrix > .ide-tile:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
 }
 
 .ide-tile {

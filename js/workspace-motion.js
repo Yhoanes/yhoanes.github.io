@@ -219,6 +219,26 @@ export const WORKSPACES = {
     toolCall: 'kap-server · agent-core-v2 + tree-sitter-bash (:45227)',
     toolTime: '1.3s cold · <1ms warm',
     summary: 'Authentic <strong>Moonshot AI Kimi Code</strong> workbench running locally inside <code>com.km.ide</code> with interactive <code>xterm.js</code> PTY and OLED Moon dark mode.'
+  },
+  minimax: {
+    key: 'minimax',
+    name: 'MiniMax Code',
+    glow: '#00b8ff',
+    themeClass: 'lw-theme-minimax',
+    logoRel: 'minimax-android/assets/logo.png',
+    pkg: 'com.mm.ide · 127.0.0.1:45247',
+    sessions: ['/archon 3D Workbench', 'Mavis Local Runtime', '17 ARM64 MCP Plugins'],
+    plugins: ['craft-anything · 335', 'agy-video-3d', 'peakcut-live'],
+    greetingTitle: "I'm here and ready to jump in.",
+    greetingSub: 'MiniMax Code v3.1.23 (@mavis/local-runtime-v2) · Direct Kernel execve()',
+    placeholder: 'Type / for search modes or skills',
+    modelPill: 'M4 · M3.1-Flash',
+    modePill: 'Smart authorization',
+    prompt: 'Decompile libdota_gdext.so to ARM64 pseudo-C with Craft Anything v0.5.0 Plus',
+    thought: 'TTFT 8.1s · Cache hit 96% · Verified android-aarch64 ELF64 symbols',
+    toolCall: 'craft-plus-mcp · native_functions_decompile(libdota_gdext.so)',
+    toolTime: '335 tools · 0 PRoot',
+    summary: 'Recovered <strong>1,000 AArch64 functions</strong> and pseudo-C control flow inside <code>com.mm.ide</code> via native Rust MCP and <code>mm-box</code> userspace.'
   }
 };
 
